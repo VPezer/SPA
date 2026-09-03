@@ -1,0 +1,3 @@
+Ovo je tekst za vjezbu. U ovom tekstu se rijec tekst pojavljuje vise puta.
+Tekst, tekst i opet tekst! Zabranjena rijec je banana, ali jabuka nije zabranjena.
+Da li se banana spominje jos jednom? Da, banana se spominje.

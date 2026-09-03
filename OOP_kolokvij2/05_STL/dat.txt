@@ -1,0 +1,3 @@
+Programiranje u C++ je zabavno, a STL je mocan alat. Vektori, liste i mape su spremnici.
+Algoritmi kao sto su sort, copy i transform rade s iteratorima. Kad se nauci, STL je jednostavan;
+a kad se ne nauci, sve je tesko. Je li to tako? Da, to je tako. Programiranje je vjestina.

@@ -56,9 +56,15 @@ public:
         return Currency(amount * tecaj, novaOznaka);
     }
 
-    // ispis npr. "1500.00 EUR"; friend jer je lijevi operand ostream
+    // ispis npr. "1500.00 EUR"; friend jer je lijevi operand ostream.
+    // fixed/setprecision su "ljepljivi" (ostaju na streamu), pa stanje
+    // spremimo i vratimo da ispis ne mijenja format kasnijih double-ova.
     friend ostream& operator<<(ostream& os, const Currency& c) {
+        ios::fmtflags stareZastavice = os.flags();
+        streamsize staraPreciznost = os.precision();
         os << fixed << setprecision(2) << c.amount << " " << c.code;
+        os.flags(stareZastavice);
+        os.precision(staraPreciznost);
         return os;
     }
 };
@@ -98,6 +104,10 @@ int main() {
     } catch (const invalid_argument& e) {
         cout << "Greska: " << e.what() << endl;
     }
+
+    // operator<< ne smije promijeniti format cout-a: obican double se
+    // i dalje ispisuje kao 1500, a ne 1500.00
+    cout << "Iznos place kao broj: " << placa.getAmount() << endl;
 
     return 0;
 }

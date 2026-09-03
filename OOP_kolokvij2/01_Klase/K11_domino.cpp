@@ -30,6 +30,11 @@ public:
     //  ali zadatak trazi da ga napisemo)
     Domino(const Domino& d) : left(d.left), right(d.right) {}
 
+    // pridruzivanje ostavljamo generirano (clanovi su obicni int-ovi), ali
+    // ga eksplicitno navodimo: kad sami pisemo kopirajuci konstruktor,
+    // implicitno generirano pridruzivanje je "deprecated" (pravilo tri)
+    Domino& operator=(const Domino& d) = default;
+
     // unarni minus: vraca NOVU, okrenutu plocicu; ovu ne mijenja (const)
     Domino operator-() const { return Domino(right, left); }
 

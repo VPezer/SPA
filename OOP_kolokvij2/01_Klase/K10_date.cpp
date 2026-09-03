@@ -155,9 +155,12 @@ int main() {
     cout << "31.12.2023. + 1 dan = " << staraGodina
          << ", == 1.1.2024. : " << (staraGodina == novaGodina) << endl;                   // true
 
-    // Postfiksni ++ za usporedbu: izraz vraca staru vrijednost, objekt se ipak poveca
+    // Postfiksni ++ za usporedbu: izraz vraca staru vrijednost, objekt se ipak poveca.
+    // Rezultat p++ spremamo u varijablu umjesto da p++ i p pisemo u istom cout
+    // izrazu: redoslijed evaluacije operanada od << propisan je tek od C++17.
     Date p(2024, 12, 31);
-    cout << "p++ vraca " << p++ << ", p je sada " << p << endl;   // 31.12.2024., 1.1.2025.
+    const Date vraceno = p++;
+    cout << "p++ vraca " << vraceno << ", p je sada " << p << endl;   // 31.12.2024., 1.1.2025.
 
     return 0;
 }

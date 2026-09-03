@@ -34,6 +34,8 @@ public:
     double signedLongitude() const { return lonHem == 'E' ? longitude : -longitude; }
 
     // jednake su tocke s istom (predznacenom) geografskom duzinom
+    // (usporedba double-ova s == ovdje je u redu jer vrijednosti dolaze
+    //  izravno iz konstruktora, a ne iz racunanja; inace bi trebao epsilon)
     bool operator==(const GeoPoint& other) const {
         return signedLongitude() == other.signedLongitude();
     }

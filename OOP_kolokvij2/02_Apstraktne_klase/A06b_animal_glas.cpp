@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A06b - Animal / Dog / Cat (ime i glas)   (Apstraktne klase i interface, zadatak 6b)
-// Tezina: * (lako)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualna funkcija, polimorfizam, pokazivac na baznu klasu, override
 // ------------------------------------------------------------
 // Apstraktna klasa Animal ima ime i cisto virtualnu funkciju glas().

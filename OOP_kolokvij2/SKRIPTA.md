@@ -8,8 +8,8 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 | Oznaka | Težina | Što znači | Broj zadataka |
 |---|---|---|---|
 | ★☆☆ | **lako** | jedna klasa ili funkcija, 1–2 koncepta, bez rubnih slučajeva; ~10–15 min na kolokviju | 32 |
-| ★★☆ | **srednje** | više klasa ili operatora, nasljeđivanje s virtualnim funkcijama, template s iznimkama, kombinacija više STL algoritama, datoteke uz iznimke; ~20–30 min | 53 |
-| ★★★ | **teško** | zahtjevna semantika ili više povezanih zahtjeva: parsiranje i validacija, normalizacija, dijamantno nasljeđivanje, kružni buffer, zadani `main` koji mora raditi bez izmjena, sortiranje po više kriterija, specijalizacija predloška; 30+ min | 7 |
+| ★★☆ | **srednje** | više klasa ili operatora, nasljeđivanje s virtualnim funkcijama, template s iznimkama, kombinacija više STL algoritama, datoteke uz iznimke; ~20–30 min | 54 |
+| ★★★ | **teško** | zahtjevna semantika ili više povezanih zahtjeva: parsiranje i validacija, normalizacija, dijamantno nasljeđivanje, kružni buffer, zadani `main` koji mora raditi bez izmjena, sortiranje po više kriterija, specijalizacija predloška; 30+ min | 6 |
 
 ### Kako koristiti
 
@@ -57,7 +57,7 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 | [A04b](#a04b) | BankAccount / SavingsAccount / CheckingAccount | ★★☆ | apstraktna klasa, čisto virtualne metode, polimorfizam preko pokazivača na baznu klasu, virtualni destruktor |
 | [A05](#a05) | Storage / CloudStorage / LocalStorage | ★★☆ | apstraktna klasa, virtualna metoda s podrazumijevanom implementacijom (override), std::map, iznimke (runtime_error, out_of_range, invalid_argument) |
 | [A06a](#a06a) | Employee / Engineer / Manager (for_each) | ★★☆ | apstraktna klasa, čisto virtualna metoda, upcasting, std::for_each + lambda |
-| [A06b](#a06b) | Animal / Dog / Cat (ime i glas) | ★☆☆ | apstraktna klasa, čisto virtualna funkcija, polimorfizam, pokazivač na baznu klasu |
+| [A06b](#a06b) | Animal / Dog / Cat (ime i glas) | ★★☆ | apstraktna klasa, čisto virtualna funkcija, polimorfizam, pokazivač na baznu klasu |
 | [A07](#a07) | Vehicle / Car (range, refuel, consume) | ★★☆ | apstraktna klasa (interface), čisto virtualne metode + override, friend operator<<, iznimke (invalid_argument, runtime_error) |
 | [A08](#a08) | Device / Laptop / Desktop | ★★☆ | apstraktna klasa, operator<< preko virtualne print(ostream&), polimorfizam, std::invalid_argument |
 | [A09](#a09) | Measurement (unique_ptr, sort) | ★★☆ | apstraktna klasa (sučelje), friend operator<< preko virtualnog print(), unique_ptr i make_unique, std::sort s lambdom |
@@ -83,7 +83,7 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 | [T09](#t09) | Matrix (+, -, *) | ★★☆ | template klasa, preopterećenje operatora +, -, *, friend operator<< unutar predloška, iznimke (invalid_argument, out_of_range) |
 | [T10](#t10) | Queue | ★★☆ | template klasa, jednostruko vezana lista (head/tail), pravilo trojke, iznimke (std::out_of_range) |
 | [T11](#t11) | BoundedQueue<T, N> (kružni red) | ★★★ | template s ne-tipskim parametrom (size_t N), kružni buffer / modulo indeksiranje, std::overflow_error i std::underflow_error, front() vraća referencu (T&) |
-| [T12](#t12) | Red s ograničenom veličinom | ★★★ | template klasa, kružni buffer (modulo indeksiranje), vlastite klase iznimaka (nasljeđivanje std::runtime_error), friend operator<< |
+| [T12](#t12) | Red s ograničenom veličinom | ★★☆ | template klasa, kružni buffer (modulo indeksiranje), vlastite klase iznimaka (nasljeđivanje std::runtime_error), friend operator<< |
 | [T13](#t13) | point i tangens | ★☆☆ | template struktura, instanciranje predloška (point<double>), bacanje iznimke, std::domain_error |
 | [T14](#t14) | double_gt_k (specijalizacija za char) | ★★☆ | template funkcija, eksplicitna specijalizacija templata (template<>), std::find, std::for_each + lambda |
 | [T15](#t15) | maxElement (iteratori) | ★☆☆ | template funkcija nad iteratorima, std::max_element, std::iterator_traits, genericnost prema spremniku (vector, list, polje) |
@@ -109,7 +109,7 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 | [S04](#s04) | Riječi iz datoteke u novu datoteku | ★★☆ | istream_iterator + std::copy, erase-remove idiom (std::remove_if), std::transform (ugniježđeni), ostream_iterator nad ofstream |
 | [S05](#s05) | fill, count_if, sort, replace_if | ★☆☆ | std::fill, std::count_if, std::sort s komparatorom (std::greater<int>), std::replace_if |
 | [S06a](#s06a) | Proizvodi iz datoteke (filtriranje po cijeni) | ★★☆ | struct s operator>> i operator<<, istream_iterator + std::copy, std::copy_if s lambdom, ostream_iterator |
-| [S06b](#s06b) | Imena studenata (replace, find_if, transform) | ★★☆ | std::replace, std::find_if + provjera end(), std::transform (ugniježđeni), toupper i unsigned char |
+| [S06b](#s06b) | Imena studenata (replace, find_if, transform) | ★☆☆ | std::replace, std::find_if + provjera end(), std::transform (ugniježđeni), toupper i unsigned char |
 | [S07](#s07) | Lista brojeva (remove_if, sort, count) | ★☆☆ | erase-remove idiom (std::remove_if + erase), std::sort, std::count, lambda predikat |
 | [S08](#s08) | Zbroj neparnih, zbroj različitih, množenje | ★☆☆ | std::accumulate s vlastitom binarnom operacijom, std::transform na mjestu, lambda s hvatanjem varijable, const referenca |
 | [S09a](#s09a) | Brojevi iz datoteke (istream_iterator, ostream_iterator) | ★★☆ | istream_iterator + std::copy + back_inserter, ostream_iterator, std::remove_if + erase (erase-remove idiom), std::transform |
@@ -157,7 +157,6 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 - [K17](#k17) StudentManager — *Klase*
 - [K19](#k19) ResourceManager (RAII, unique_ptr) — *Klase*
 - [K21](#k21) Rectangle / Manager (statička metoda) — *Klase*
-- [A06b](#a06b) Animal / Dog / Cat (ime i glas) — *Apstraktne klase i interface*
 - [T01](#t01) Vektor (2D, skalarni produkt) — *Template*
 - [T06a](#t06a) MatLista — *Template*
 - [T13](#t13) point i tangens — *Template*
@@ -171,6 +170,7 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 - [S01](#s01) remove_if, transform, copy — *STL*
 - [S03](#s03) replace_if, count_if, for_each — *STL*
 - [S05](#s05) fill, count_if, sort, replace_if — *STL*
+- [S06b](#s06b) Imena studenata (replace, find_if, transform) — *STL*
 - [S07](#s07) Lista brojeva (remove_if, sort, count) — *STL*
 - [S08](#s08) Zbroj neparnih, zbroj različitih, množenje — *STL*
 - [S10](#s10) FillAscending (generate, funkcijski objekt) — *STL*
@@ -184,7 +184,7 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 - [S21](#s21) Okretanje znakova svake riječi — *STL*
 - [O01](#o01) Document (unique_ptr) — *Ostale teme*
 
-### ★★☆ Srednje (53)
+### ★★☆ Srednje (54)
 
 - [K01](#k01) Razlomak (operator+, operator<<) — *Klase*
 - [K02](#k02) Fraction — *Klase*
@@ -204,6 +204,7 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 - [A04b](#a04b) BankAccount / SavingsAccount / CheckingAccount — *Apstraktne klase i interface*
 - [A05](#a05) Storage / CloudStorage / LocalStorage — *Apstraktne klase i interface*
 - [A06a](#a06a) Employee / Engineer / Manager (for_each) — *Apstraktne klase i interface*
+- [A06b](#a06b) Animal / Dog / Cat (ime i glas) — *Apstraktne klase i interface*
 - [A07](#a07) Vehicle / Car (range, refuel, consume) — *Apstraktne klase i interface*
 - [A08](#a08) Device / Laptop / Desktop — *Apstraktne klase i interface*
 - [A09](#a09) Measurement (unique_ptr, sort) — *Apstraktne klase i interface*
@@ -221,11 +222,11 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 - [T08](#t08) Matrix<T> (at, transpose, operator<<) — *Template*
 - [T09](#t09) Matrix (+, -, *) — *Template*
 - [T10](#t10) Queue — *Template*
+- [T12](#t12) Red s ograničenom veličinom — *Template*
 - [T14](#t14) double_gt_k (specijalizacija za char) — *Template*
 - [S02](#s02) Riječi iz datoteke (copy, remove_if, transform) — *STL*
 - [S04](#s04) Riječi iz datoteke u novu datoteku — *STL*
 - [S06a](#s06a) Proizvodi iz datoteke (filtriranje po cijeni) — *STL*
-- [S06b](#s06b) Imena studenata (replace, find_if, transform) — *STL*
 - [S09a](#s09a) Brojevi iz datoteke (istream_iterator, ostream_iterator) — *STL*
 - [S14](#s14) Riječi (sortiranje po duljini, funkcijski objekti) — *STL*
 - [S16](#s16) Izbacivanje prostih, kopiranje parnih — *STL*
@@ -240,14 +241,13 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 - [D07](#d07) Brojanje riječi u tekstu (posebna riječ) — *Datoteke*
 - [O02](#o02) Cijene proizvoda (copy_if, max_element) — *Ostale teme*
 
-### ★★★ Teško (7)
+### ★★★ Teško (6)
 
 - [K07](#k07) ZaposleniStudent (ukupni sati, vektor pokazivača na baznu klasu) — *Klase*
 - [K08](#k08) TimeSpan — *Klase*
 - [K10](#k10) Date — *Klase*
 - [K11](#k11) Domino — *Klase*
 - [T11](#t11) BoundedQueue<T, N> (kružni red) — *Template*
-- [T12](#t12) Red s ograničenom veličinom — *Template*
 - [S09b](#s09b) Riječi iz datoteke (interpunkcija, duplikati, sortiranje po duljini) — *STL*
 
 ## 1. Klase
@@ -5271,10 +5271,10 @@ Zadatak ne zadaje main niti konkretne podatke; odabrani su podaci s jednim zapos
 
 <a id="a06b"></a>
 
-### A06b · Animal / Dog / Cat (ime i glas)  <span class="badge d1">★ lako</span>
+### A06b · Animal / Dog / Cat (ime i glas)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Apstraktne klase i interface, 6b.) · **Težina:** ★☆☆ lako
- — Najjednostavnija varijanta Animal/Dog/Cat: jedan član (ime), jedna čisto virtualna funkcija i jedna slobodna funkcija koja prima pokazivač na bazu. Nema ručnog upravljanja memorijom ni rubnih slučajeva.
+**Zadatak** (Apstraktne klase i interface, 6b.) · **Težina:** ★★☆ srednje
+ — Isti obrazac kao A12/A13 (apstraktna baza s čisto virtualnom funkcijom, dvije izvedene klase i polimorfni poziv preko pokazivača na bazu), a rubrika nasljeđivanje s virtualnim funkcijama tipa Animal/Dog/Cat izričito svrstava u **; radi konzistentnosti sa svim ostalim Animal-varijantama ostaje 2.
 
 <blockquote markdown="1">
 
@@ -5298,7 +5298,7 @@ Demonstrirajte polimorfizam kroz funkciju koja prima pokazivač na baznu klasu i
 ```cpp
 // ============================================================
 // Zadatak A06b - Animal / Dog / Cat (ime i glas)   (Apstraktne klase i interface, zadatak 6b)
-// Tezina: * (lako)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualna funkcija, polimorfizam, pokazivac na baznu klasu, override
 // ------------------------------------------------------------
 // Apstraktna klasa Animal ima ime i cisto virtualnu funkciju glas().
@@ -8870,10 +8870,10 @@ Zadatak ne kaže što `front()` radi nad praznim redom – odabrano je bacanje `
 
 <a id="t12"></a>
 
-### T12 · Red s ograničenom veličinom  <span class="badge d3">★★★ teško</span>
+### T12 · Red s ograničenom veličinom  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Template, 12.) · **Težina:** ★★★ teško
- — Kružni buffer s modulo indeksiranjem, dvije vrste iznimaka (pun/prazan red) kao vlastite klase, `friend operator<<` koji mora ispravno obilaziti buffer preko granice polja – više međusobno povezanih zahtjeva.
+**Zadatak** (Template, 12.) · **Težina:** ★★☆ srednje
+ — Tekst zadatka ne traži kružni buffer (za razliku od T11), nego samo red s maksimalnom veličinom, enqueue/dequeue i iznimku kad je pun – to je razina Stack/Queue s iznimkama (T04/T10), pa je ** a ne ***.
 
 <blockquote markdown="1">
 
@@ -8892,7 +8892,7 @@ Maksimalna veličina zadaje se u konstruktoru (označen `explicit` da se `int` n
 ```cpp
 // ============================================================
 // Zadatak T12 - Red s ogranicenom velicinom   (Template, zadatak 12)
-// Tezina: *** (tesko)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa, kruzni buffer (modulo indeksiranje), vlastite klase
 //          iznimaka (nasljedjivanje std::runtime_error), friend operator<<,
 //          explicit konstruktor, const metode
@@ -11142,10 +11142,10 @@ Zadatak ne kaže koja je granična cijena, pa je u `main` konstanta `granica = 2
 
 <a id="s06b"></a>
 
-### S06b · Imena studenata (replace, find_if, transform)  <span class="badge d2">★★ srednje</span>
+### S06b · Imena studenata (replace, find_if, transform)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 6b.) · **Težina:** ★★☆ srednje
- — Tri STL algoritma nad vektorom stringova, svaki s malom zamkom: dedukcija tipa u `replace`, provjera `end()` kod `find_if` i ugniježđeni `transform` s `toupper` nad `unsigned char`. Nema klasa ni datoteka.
+**Zadatak** (STL, 6b.) · **Težina:** ★☆☆ lako
+ — Tri neovisna jednolinijska poziva algoritama (replace, find_if, transform) nad vektorom stringova bez datoteka i bez iznimaka – ista razina kao S03, S05 i S08 koji su ocijenjeni s *.
 
 <blockquote markdown="1">
 
@@ -11168,7 +11168,7 @@ Vektor imena obrađuje se redom kako zadatak traži. `replace(begin, end, string
 ```cpp
 // ============================================================
 // Zadatak S06b - Imena studenata (replace, find_if, transform)   (STL, zadatak 6b)
-// Tezina: ** (srednje)
+// Tezina: * (lako)
 // Pojmovi: vector<string>, std::replace, std::find_if, std::transform,
 //          lambda predikat s hvatanjem, toupper (unsigned char),
 //          std::distance, ostream_iterator

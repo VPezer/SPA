@@ -56,7 +56,7 @@ Programi koji čitaju datoteke pokreću se iz mape svoje cjeline. U Visual Studi
 | A04b | BankAccount / SavingsAccount / CheckingAccount | ★★☆ | [A04b_bank_account.cpp](02_Apstraktne_klase/A04b_bank_account.cpp) |
 | A05 | Storage / CloudStorage / LocalStorage | ★★☆ | [A05_storage.cpp](02_Apstraktne_klase/A05_storage.cpp) |
 | A06a | Employee / Engineer / Manager (for_each) | ★★☆ | [A06a_employee_for_each.cpp](02_Apstraktne_klase/A06a_employee_for_each.cpp) |
-| A06b | Animal / Dog / Cat (ime i glas) | ★☆☆ | [A06b_animal_glas.cpp](02_Apstraktne_klase/A06b_animal_glas.cpp) |
+| A06b | Animal / Dog / Cat (ime i glas) | ★★☆ | [A06b_animal_glas.cpp](02_Apstraktne_klase/A06b_animal_glas.cpp) |
 | A07 | Vehicle / Car (range, refuel, consume) | ★★☆ | [A07_vehicle_range.cpp](02_Apstraktne_klase/A07_vehicle_range.cpp) |
 | A08 | Device / Laptop / Desktop | ★★☆ | [A08_device_laptop_desktop.cpp](02_Apstraktne_klase/A08_device_laptop_desktop.cpp) |
 | A09 | Measurement (unique_ptr, sort) | ★★☆ | [A09_measurement_unique_ptr.cpp](02_Apstraktne_klase/A09_measurement_unique_ptr.cpp) |
@@ -82,7 +82,7 @@ Programi koji čitaju datoteke pokreću se iz mape svoje cjeline. U Visual Studi
 | T09 | Matrix (+, -, *) | ★★☆ | [T09_matrix_arithmetic.cpp](03_Template/T09_matrix_arithmetic.cpp) |
 | T10 | Queue | ★★☆ | [T10_queue.cpp](03_Template/T10_queue.cpp) |
 | T11 | BoundedQueue<T, N> (kružni red) | ★★★ | [T11_bounded_queue_circular.cpp](03_Template/T11_bounded_queue_circular.cpp) |
-| T12 | Red s ograničenom veličinom | ★★★ | [T12_queue_bounded.cpp](03_Template/T12_queue_bounded.cpp) |
+| T12 | Red s ograničenom veličinom | ★★☆ | [T12_queue_bounded.cpp](03_Template/T12_queue_bounded.cpp) |
 | T13 | point i tangens | ★☆☆ | [T13_point_tg.cpp](03_Template/T13_point_tg.cpp) |
 | T14 | double_gt_k (specijalizacija za char) | ★★☆ | [T14_double_gt_k.cpp](03_Template/T14_double_gt_k.cpp) |
 | T15 | maxElement (iteratori) | ★☆☆ | [T15_max_element.cpp](03_Template/T15_max_element.cpp) |
@@ -108,7 +108,7 @@ Programi koji čitaju datoteke pokreću se iz mape svoje cjeline. U Visual Studi
 | S04 | Riječi iz datoteke u novu datoteku | ★★☆ | [S04_datoteka_rijeci_spremi.cpp](05_STL/S04_datoteka_rijeci_spremi.cpp) |
 | S05 | fill, count_if, sort, replace_if | ★☆☆ | [S05_fill_count_sort_replace.cpp](05_STL/S05_fill_count_sort_replace.cpp) |
 | S06a | Proizvodi iz datoteke (filtriranje po cijeni) | ★★☆ | [S06a_proizvodi_filter.cpp](05_STL/S06a_proizvodi_filter.cpp) |
-| S06b | Imena studenata (replace, find_if, transform) | ★★☆ | [S06b_imena_studenata.cpp](05_STL/S06b_imena_studenata.cpp) |
+| S06b | Imena studenata (replace, find_if, transform) | ★☆☆ | [S06b_imena_studenata.cpp](05_STL/S06b_imena_studenata.cpp) |
 | S07 | Lista brojeva (remove_if, sort, count) | ★☆☆ | [S07_lista_brojeva.cpp](05_STL/S07_lista_brojeva.cpp) |
 | S08 | Zbroj neparnih, zbroj različitih, množenje | ★☆☆ | [S08_accumulate_transform.cpp](05_STL/S08_accumulate_transform.cpp) |
 | S09a | Brojevi iz datoteke (istream_iterator, ostream_iterator) | ★★☆ | [S09a_brojevi_datoteka_iteratori.cpp](05_STL/S09a_brojevi_datoteka_iteratori.cpp) |

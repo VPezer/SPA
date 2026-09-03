@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S06b - Imena studenata (replace, find_if, transform)   (STL, zadatak 6b)
-// Tezina: ** (srednje)
+// Tezina: * (lako)
 // Pojmovi: vector<string>, std::replace, std::find_if, std::transform,
 //          lambda predikat s hvatanjem, toupper (unsigned char),
 //          std::distance, ostream_iterator

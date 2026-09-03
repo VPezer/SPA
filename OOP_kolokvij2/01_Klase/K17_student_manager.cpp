@@ -81,7 +81,6 @@ public:
 
     // Prosjecna ocjena za SVAKOG studenta - ispis u obliku tablice.
     void printAverages() const {
-        cout << fixed << setprecision(2);
         for (const Student& s : studenti) {
             cout << "  ID " << s.id << " - " << left << setw(8) << s.ime << right;
             if (s.ocjene.empty())
@@ -96,6 +95,8 @@ public:
 
 int main()
 {
+    cout << fixed << setprecision(2);   // svi prosjeci na 2 decimale
+
     StudentManager sm;
 
     // dodavanje studenata

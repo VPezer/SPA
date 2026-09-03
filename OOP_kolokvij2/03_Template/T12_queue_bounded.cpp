@@ -114,10 +114,12 @@ int main() {
 
     // nakon dequeue() ima mjesta: novi element ide na oslobodjeno mjesto
     // na pocetku spremnika (kruzni buffer), a redoslijed ostaje FIFO
-    cout << "dequeue() -> " << q.dequeue() << ", sada " << q << '\n';
+    int skinut = q.dequeue();   // prvo skinemo, pa ispisemo (ne oslanjamo se na redoslijed u lancu <<)
+    cout << "dequeue() -> " << skinut << ", sada " << q << '\n';
     q.enqueue(40);
     cout << "enqueue(40) -> " << q << '\n';
-    cout << "dequeue() -> " << q.dequeue() << ", sada " << q << '\n';
+    skinut = q.dequeue();
+    cout << "dequeue() -> " << skinut << ", sada " << q << '\n';
     q.enqueue(50);
     cout << "enqueue(50) -> " << q << '\n';
 
@@ -159,7 +161,8 @@ int main() {
     } catch (const exception& e) {
         cout << "Greska: " << e.what() << '\n';
     }
-    cout << "Na redu je: " << cekaonica.dequeue() << ", ostaje " << cekaonica << '\n';
+    string posluzen = cekaonica.dequeue();
+    cout << "Na redu je: " << posluzen << ", ostaje " << cekaonica << '\n';
 
     return 0;
 }

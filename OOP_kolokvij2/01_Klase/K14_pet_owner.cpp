@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K14 - Pet / Dog / Cat / Owner   (Klase, zadatak 14)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: nasljedjivanje, apstraktna klasa (cisto virtualna funkcija),
 //          polimorfizam preko Pet*, virtualni destruktor, override,
 //          pozivanje konstruktora bazne klase, vector pokazivaca,

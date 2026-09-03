@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T13 - point i tangens   (Template, zadatak 13)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template struktura, obicna funkcija nad instancom
 //          templata (point<double>), bacanje i hvatanje iznimke,
 //          std::domain_error, provjera ulaza

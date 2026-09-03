@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K15 - Vozilo (usporedba po registraciji)   (Klase, zadatak 15)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: operatori usporedbe (<, >, <=, >=, ==, !=) kao friend funkcije,
 //          parsiranje stringa (find, substr, stoi), validacija u konstruktoru
 //          + iznimka (i out_of_range iz stoi -> invalid_argument),

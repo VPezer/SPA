@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T07 - Matrix (unos, ispis, operator+)   (Template, zadatak 7)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa, vector<vector<T>> kao spremnik, unos iz
 //          istream& (isti kod za cin i ifstream), ispis u ostream&,
 //          operator+ koji baca iznimku (std::invalid_argument),

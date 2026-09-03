@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T09 - Matrix (+, -, *)   (Template, zadatak 9)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa, vector<vector<T>> kao spremnik, preopterecenje
 //          operatora +, -, * (vracanje po vrijednosti, const metode),
 //          friend operator<< definiran unutar predloska, iznimke

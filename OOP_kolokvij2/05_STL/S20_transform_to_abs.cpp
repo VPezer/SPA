@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S20 - transform_to_abs   (STL, zadatak 20)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::transform na mjestu, lambda umjesto preopterecene funkcije abs,
 //          parametar po referenci, ostream_iterator, zadani main
 // ------------------------------------------------------------

@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T17 - Pair (usporedba)   (Template, zadatak 17)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template klasa s dva parametra tipa, zadani template
 //          argument (T2 = T1), const get metode, funkcija za usporedbu,
 //          operator== i operator!=, friend operator<<

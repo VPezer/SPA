@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T18 - Pair (getFirst, getSecond)   (Template, zadatak 18)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template klasa s dva parametra tipa, const get metode,
 //          konstruktor s listom inicijalizacije, template funkcija
 //          nad template klasom, dedukcija argumenata templata

@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S12 - BiasedSort (sort, funkcijski objekt)   (STL, zadatak 12)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::sort s vlastitim komparatorom, funkcijski objekt sa
 //          stanjem, strogo slabo uredjenje (strict weak ordering),
 //          ostream_iterator

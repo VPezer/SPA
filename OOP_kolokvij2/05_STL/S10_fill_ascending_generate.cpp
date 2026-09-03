@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S10 - FillAscending (generate, funkcijski objekt)   (STL, zadatak 10)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::generate, funkcijski objekt sa stanjem (operator()),
 //          predlozak funkcije nad iteratorima, defaultni argumenti,
 //          ostream_iterator

@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S13 - Zamjena * i +   (STL, zadatak 13)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::transform s lambdom (na mjestu), std::replace,
 //          istovremena zamjena dvaju znakova (privremeni znak),
 //          rad s iteratorima stringa

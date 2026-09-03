@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A06a - Employee / Engineer / Manager (for_each)   (Apstraktne klase i interface, zadatak 6a)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualna metoda, upcasting, std::for_each, lambda s capture, virtualni destruktor
 // ------------------------------------------------------------
 // Apstraktna klasa Employee ima cisto virtualnu metodu getSalary() i metodu

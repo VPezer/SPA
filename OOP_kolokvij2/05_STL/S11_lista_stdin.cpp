@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S11 - Lista sa standardnog ulaza (replace_if, transform)   (STL, zadatak 11)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::list, citanje sa stdin do neispravnog unosa (while (cin >> x)),
 //          std::replace_if s lambdom, std::transform na mjestu,
 //          ispis pomocu std::copy + ostream_iterator

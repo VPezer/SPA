@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S04 - Rijeci iz datoteke u novu datoteku   (STL, zadatak 4)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: istream_iterator + std::copy, erase-remove idiom (std::remove_if),
 //          std::transform (ugnijezdeni), ostream_iterator nad ofstream,
 //          tolower, runtime_error

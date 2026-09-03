@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T15 - maxElement (iteratori)   (Template, zadatak 15)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template funkcija nad iteratorima, std::max_element,
 //          std::iterator_traits, genericnost prema spremniku
 //          (vector, list, polje), iznimka za prazan raspon

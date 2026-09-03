@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak O02 - Cijene proizvoda (copy_if, max_element)   (Ostale teme, zadatak 2)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: ifstream/ofstream, std::copy s istream_iterator i ostream_iterator,
 //          std::copy_if + back_inserter, lambda, std::max_element,
 //          std::runtime_error, fixed/setprecision

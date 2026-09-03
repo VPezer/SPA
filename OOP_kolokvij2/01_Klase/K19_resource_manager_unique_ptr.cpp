@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K19 - ResourceManager (RAII, unique_ptr)   (Klase, zadatak 19)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: RAII, std::unique_ptr<int[]>, zabranjeno kopiranje (= delete),
 //          move konstruktor i move operator=, initializer_list, doseg (scope)
 // ------------------------------------------------------------

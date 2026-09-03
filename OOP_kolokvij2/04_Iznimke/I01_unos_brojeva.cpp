@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak I01 - Unos pozitivnih brojeva uz iznimke   (Iznimke, zadatak 1)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: iznimke (throw / try / catch), std::invalid_argument,
 //          validacija stringa (isdigit), std::stoi, vektor po referenci,
 //          redoslijed catch blokova (izvedena prije bazne)

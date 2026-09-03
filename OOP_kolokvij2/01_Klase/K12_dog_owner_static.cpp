@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K12 - Dog i Owner (staticka varijabla)   (Klase, zadatak 12)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: staticki clan klase, definicija statickog clana izvan klase,
 //          defaultni argument konstruktora, referenca kao parametar,
 //          vector pokazivaca (bez vlasnistva), zadani main bez izmjena

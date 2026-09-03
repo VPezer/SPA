@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T14 - double_gt_k (specijalizacija za char)   (Template, zadatak 14)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template funkcija, eksplicitna specijalizacija templata,
 //          std::find, std::for_each + lambda, iznimke (runtime_error),
 //          try/catch

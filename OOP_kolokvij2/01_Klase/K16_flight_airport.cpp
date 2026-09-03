@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K16 - Flight / InternationalFlight / DomesticFlight / Airport   (Klase, zadatak 16)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: nasljedjivanje, apstraktna bazna klasa (pure virtual), virtualni
 //          destruktor, polimorfizam preko vector<Flight*>, klasa koja
 //          posjeduje dinamicke objekte (destruktor + zabranjeno kopiranje)

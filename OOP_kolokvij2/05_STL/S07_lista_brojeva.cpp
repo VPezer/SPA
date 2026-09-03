@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S07 - Lista brojeva (remove_if, sort, count)   (STL, zadatak 7)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: erase-remove idiom (std::remove_if + erase), std::sort, std::count,
 //          lambda predikat, ostream_iterator, std::list (clanske remove_if i sort)
 // ------------------------------------------------------------

@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S14 - Rijeci (sortiranje po duljini, funkcijski objekti)   (STL, zadatak 14)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: funkcijski objekt (operator()), funkcijski objekt sa stanjem,
 //          std::stable_sort s komparatorom, erase-remove idiom (std::remove_if),
 //          istream_iterator/ostream_iterator + std::copy, runtime_error

@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S08 - Zbroj neparnih, zbroj razlicitih, mnozenje   (STL, zadatak 8)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::accumulate s vlastitom binarnom operacijom (uvjetno zbrajanje),
 //          std::transform na mjestu, lambda koja hvata vanjsku varijablu,
 //          ostream_iterator, const referenca

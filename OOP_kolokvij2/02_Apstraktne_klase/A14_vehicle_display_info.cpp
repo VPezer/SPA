@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A14 - Vehicle / Car / Bike (displayInfo, operator<<)   (Apstraktne klase i interface, zadatak 14)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: interface (cisto apstraktna klasa), cisto virtualna metoda, polimorfizam, vector pokazivaca, friend operator<<
 // ------------------------------------------------------------
 // Interface Vehicle ima samo cisto virtualnu metodu displayInfo(). Klasa Car

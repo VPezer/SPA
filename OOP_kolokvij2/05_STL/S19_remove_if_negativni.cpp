@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S19 - Uklanjanje negativnih (remove_if)   (STL, zadatak 19)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::remove_if + erase (erase-remove idiom), lambda predikat,
 //          ne-const referenca, ostream_iterator
 // ------------------------------------------------------------

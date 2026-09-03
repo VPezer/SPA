@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak O01 - Document (unique_ptr)   (Ostale teme, zadatak 1)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::unique_ptr, std::make_unique, vector pametnih pokazivaca,
 //          std::move (unique_ptr se ne moze kopirati), RAII / automatsko
 //          oslobadjanje memorije, const metoda

@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A04b - BankAccount / SavingsAccount / CheckingAccount   (Apstraktne klase i interface, zadatak 4b)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualne metode, polimorfizam, iznimke, virtualni destruktor, operator<< preko virtualnog print()
 // ------------------------------------------------------------
 // Apstraktna klasa BankAccount cuva vlasnika i (inicijalno) stanje te

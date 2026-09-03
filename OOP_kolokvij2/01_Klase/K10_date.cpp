@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K10 - Date   (Klase, zadatak 10)
-// Tezina: ***  (tesko)
+// Tezina: *** (tesko)
 // Pojmovi: klasa, validacija u konstruktoru, iznimke (invalid_argument),
 //          prijestupna godina, static clanske funkcije,
 //          preopterecenje operatora (<, ==, prefiksni ++), friend operator<<

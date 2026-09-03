@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S15 - Zamjena brojeva manjih od m (iznimka)   (STL, zadatak 15)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::find, std::replace_if s lambdom koja hvata m,
 //          vlastita klasa iznimke (nasljedjuje runtime_error),
 //          try/catch u main-u, ostream_iterator

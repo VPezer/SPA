@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S01 - remove_if, transform, copy   (STL, zadatak 1)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: erase-remove idiom (std::remove_if + erase), std::transform,
 //          std::copy_if / std::copy, std::back_inserter, ostream_iterator,
 //          lambda izrazi

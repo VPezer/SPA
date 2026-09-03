@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K11 - Domino   (Klase, zadatak 11)
-// Tezina: ***  (tesko)
+// Tezina: *** (tesko)
 // Pojmovi: konstruktori (defaultni, kopirajuci, s parametrima),
 //          unarni operator-, asimetricni operator==, operator>> i
 //          operator<< kao friend funkcije, zadani main bez izmjena

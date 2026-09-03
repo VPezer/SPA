@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T11 - BoundedQueue<T, N> (kruzni red)   (Template, zadatak 11)
-// Tezina: ***  (tesko)
+// Tezina: *** (tesko)
 // Pojmovi: template klasa s ne-tipskim parametrom (size_t N), kruzni buffer
 //          (modulo indeksiranje), std::overflow_error / std::underflow_error,
 //          front() vraca referencu, const metode, static_assert

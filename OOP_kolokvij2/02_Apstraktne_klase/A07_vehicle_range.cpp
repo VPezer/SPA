@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A07 - Vehicle / Car (range, refuel, consume)   (Apstraktne klase i interface, zadatak 7)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualne metode, override, friend operator<<, iznimke, virtualni destruktor
 // ------------------------------------------------------------
 // Apstraktna klasa Vehicle propisuje metode range(), refuel(double) i

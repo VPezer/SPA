@@ -7,9 +7,9 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 
 | Oznaka | Težina | Što znači | Broj zadataka |
 |---|---|---|---|
-| ★☆☆ | **lako** | jedna klasa ili funkcija, 1–2 koncepta, bez rubnih slučajeva; ~10–15 min na kolokviju | 8 |
-| ★★☆ | **srednje** | više klasa ili operatora, nasljeđivanje s virtualnim funkcijama, template s iznimkama, kombinacija više STL algoritama, datoteke uz iznimke; ~20–30 min | 30 |
-| ★★★ | **teško** | zahtjevna semantika ili više povezanih zahtjeva: parsiranje i validacija, normalizacija, dijamantno nasljeđivanje, kružni buffer, zadani `main` koji mora raditi bez izmjena, sortiranje po više kriterija, specijalizacija predloška; 30+ min | 4 |
+| ★☆☆ | **lako** | jedna klasa ili funkcija, 1–2 koncepta, bez rubnih slučajeva; ~10–15 min na kolokviju | 32 |
+| ★★☆ | **srednje** | više klasa ili operatora, nasljeđivanje s virtualnim funkcijama, template s iznimkama, kombinacija više STL algoritama, datoteke uz iznimke; ~20–30 min | 53 |
+| ★★★ | **teško** | zahtjevna semantika ili više povezanih zahtjeva: parsiranje i validacija, normalizacija, dijamantno nasljeđivanje, kružni buffer, zadani `main` koji mora raditi bez izmjena, sortiranje po više kriterija, specijalizacija predloška; 30+ min | 7 |
 
 ### Kako koristiti
 
@@ -28,23 +28,23 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 | [K02](#k02) | Fraction | ★★☆ | preopterećenje operatora, operator<< kao friend funkcija, javna metoda reduce(), std::gcd (C++17, <numeric>) |
 | [K03](#k03) | ComplexNumber | ★☆☆ | preopterećenje operatora, friend funkcija, konstruktor s default argumentima, const metode |
 | [K04](#k04) | Rational | ★★☆ | preopterećenje operatora + - /, simplify() i toDouble() const, std::gcd (C++17), static_cast<double> (cjelobrojno dijeljenje) |
-| [K05](#k05) | Currency | ★☆☆ | preopterećenje operatora (članske funkcije), iznimke std::invalid_argument, const metode, friend operator<< |
+| [K05](#k05) | Currency | ★☆☆ | preopterecenje operatora (clanske funkcije), iznimke std::invalid_argument, const metode, friend operator<< |
 | [K06](#k06) | Osoba / Zaposlenik / Student (višestruko nasljeđivanje) | ★★☆ | nasljeđivanje, virtualne funkcije + override, virtualni destruktor, virtualno nasljeđivanje (priprema za dijamant) |
 | [K07](#k07) | ZaposleniStudent (ukupni sati, vektor pokazivača na baznu klasu) | ★★★ | višestruko nasljeđivanje, dijamantno / virtualno nasljeđivanje, konstruktor virtualne bazne klase, obavezno nadjačavanje (no unique final overrider) |
 | [K08](#k08) | TimeSpan | ★★★ | parsiranje i validacija stringa, normalizacija (ukupne sekunde), preopterećenje operatora + - < ==, friend operator<< |
-| [K09](#k09) | StatisticsInt | ? |  |
-| [K10](#k10) | Date | ? |  |
-| [K11](#k11) | Domino | ? |  |
-| [K12](#k12) | Dog i Owner (statička varijabla) | ? |  |
-| [K13](#k13) | GeoPoint | ? |  |
-| [K14](#k14) | Pet / Dog / Cat / Owner | ? |  |
-| [K15](#k15) | Vozilo (usporedba po registraciji) | ? |  |
-| [K16](#k16) | Flight / InternationalFlight / DomesticFlight / Airport | ? |  |
-| [K17](#k17) | StudentManager | ? |  |
-| [K18](#k18) | Employee / FullTimeEmployee / PartTimeEmployee | ? |  |
-| [K19](#k19) | ResourceManager (RAII, unique_ptr) | ? |  |
-| [K20](#k20) | ArrayManager (RAII, int*) | ? |  |
-| [K21](#k21) | Rectangle / Manager (statička metoda) | ? |  |
+| [K09](#k09) | StatisticsInt | ★★☆ | const metode, std::logic_error, std::min_element / std::max_element, std::accumulate |
+| [K10](#k10) | Date | ★★★ | validacija u konstruktoru, std::invalid_argument, prijestupna godina, static članske funkcije |
+| [K11](#k11) | Domino | ★★★ | preopterećenje operatora, asimetrični operator==, unarni operator-, friend operator>> i operator<< |
+| [K12](#k12) | Dog i Owner (statička varijabla) | ★☆☆ | statički član klase, definicija statičkog člana izvan klase, defaultni argument konstruktora, referenca kao parametar |
+| [K13](#k13) | GeoPoint | ★★☆ | predznačena geografska dužina (E+/W-), operator==, operator<, operator>, operator- koji vraća double, const metode |
+| [K14](#k14) | Pet / Dog / Cat / Owner | ★★☆ | nasljeđivanje, apstraktna klasa (čisto virtualna funkcija), polimorfizam preko pokazivača na bazu, virtualni destruktor |
+| [K15](#k15) | Vozilo (usporedba po registraciji) | ★★☆ | operatori usporedbe kao friend funkcije, parsiranje stringa (find, substr, stoi), validacija u konstruktoru + invalid_argument (out_of_range iz stoi pretvoren u invalid_argument), std::min_element / std::max_element |
+| [K16](#k16) | Flight / InternationalFlight / DomesticFlight / Airport | ★★☆ | nasljeđivanje, apstraktna bazna klasa (pure virtual), virtualni destruktor, polimorfizam preko vector<Flight*> |
+| [K17](#k17) | StudentManager | ★☆☆ | klasa koja upravlja std::vector, struct kao zapis (ID, ime, vector<double>), std::find_if + lambda, erase preko iteratora |
+| [K18](#k18) | Employee / FullTimeEmployee / PartTimeEmployee | ★★☆ | nasljeđivanje, apstraktna klasa (čisto virtualna funkcija), polimorfizam preko vector<Employee*>, virtualni destruktor |
+| [K19](#k19) | ResourceManager (RAII, unique_ptr) | ★☆☆ | RAII, std::unique_ptr<int[]>, zabranjeno kopiranje (= delete), move semantika |
+| [K20](#k20) | ArrayManager (RAII, int*) | ★★☆ | RAII, new[] / delete[], pravilo tri, duboka kopija |
+| [K21](#k21) | Rectangle / Manager (statička metoda) | ★☆☆ | statička metoda, vector pokazivača (bez vlasništva), const referenca kao parametar, delegiranje |
 
 ### Apstraktne klase i interface
 
@@ -54,18 +54,18 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 | [A02](#a02) | Vehicle / Car / Truck (potrošnja goriva) | ★★☆ | apstraktna klasa, čisto virtualna metoda, polimorfizam, vector pokazivača na baznu klasu |
 | [A03](#a03) | Appliance / WashingMachine / Refrigerator | ★★☆ | apstraktna klasa, čisto virtualne metode, polimorfizam, vektor pokazivača na baznu klasu |
 | [A04a](#a04a) | Measurement / Temperature / Distance | ★★☆ | apstraktna klasa, čisto virtualne metode, friend operator<< preko virtualnog print(), konverzija jedinica |
-| [A04b](#a04b) | BankAccount / SavingsAccount / CheckingAccount | ? |  |
-| [A05](#a05) | Storage / CloudStorage / LocalStorage | ? |  |
-| [A06a](#a06a) | Employee / Engineer / Manager (for_each) | ? |  |
+| [A04b](#a04b) | BankAccount / SavingsAccount / CheckingAccount | ★★☆ | apstraktna klasa, čisto virtualne metode, polimorfizam preko pokazivača na baznu klasu, virtualni destruktor |
+| [A05](#a05) | Storage / CloudStorage / LocalStorage | ★★☆ | apstraktna klasa, virtualna metoda s podrazumijevanom implementacijom (override), std::map, iznimke (runtime_error, out_of_range, invalid_argument) |
+| [A06a](#a06a) | Employee / Engineer / Manager (for_each) | ★★☆ | apstraktna klasa, čisto virtualna metoda, upcasting, std::for_each + lambda |
 | [A06b](#a06b) | Animal / Dog / Cat (ime i glas) | ★☆☆ | apstraktna klasa, čisto virtualna funkcija, polimorfizam, pokazivač na baznu klasu |
-| [A07](#a07) | Vehicle / Car (range, refuel, consume) | ? |  |
+| [A07](#a07) | Vehicle / Car (range, refuel, consume) | ★★☆ | apstraktna klasa (interface), čisto virtualne metode + override, friend operator<<, iznimke (invalid_argument, runtime_error) |
 | [A08](#a08) | Device / Laptop / Desktop | ★★☆ | apstraktna klasa, operator<< preko virtualne print(ostream&), polimorfizam, std::invalid_argument |
 | [A09](#a09) | Measurement (unique_ptr, sort) | ★★☆ | apstraktna klasa (sučelje), friend operator<< preko virtualnog print(), unique_ptr i make_unique, std::sort s lambdom |
 | [A10](#a10) | Vehicle / Car / Bicycle / Truck (getMaxSpeed) | ★★☆ | apstraktna klasa, čisto virtualne metode, polimorfizam, std::unique_ptr + make_unique |
 | [A11](#a11) | ElectronicDevice / Laptop / Smartphone / Tablet | ★★☆ | apstraktna klasa, čisto virtualne metode, stanje objekta (uključen/isključen), privatni atribut u izvedenoj klasi |
-| [A12](#a12) | Vehicle / Car / Bike (interface) | ★☆☆ | interface (čisto apstraktna klasa), čisto virtualne metode, polimorfizam, niz pokazivača na baznu klasu |
+| [A12](#a12) | Vehicle / Car / Bike (interface) | ★★☆ | interface (cisto apstraktna klasa), cisto virtualne metode, polimorfizam, niz pokazivaca na baznu klasu |
 | [A13](#a13) | Pet / Dog / Cat (interface) | ★★☆ | interface (sučelje), čisto virtualne funkcije, polimorfizam, niz pokazivača na baznu klasu |
-| [A14](#a14) | Vehicle / Car / Bike (displayInfo, operator<<) | ? |  |
+| [A14](#a14) | Vehicle / Car / Bike (displayInfo, operator<<) | ★★☆ | interface (čisto apstraktna klasa), čisto virtualna metoda, polimorfizam, vector pokazivača na baznu klasu |
 
 ### Template
 
@@ -78,53 +78,53 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 | [T05](#t05) | VectorOperations | ★★☆ | template klasa, statičke metode, std::vector, iznimke (std::invalid_argument) |
 | [T06a](#t06a) | MatLista | ★☆☆ | template klasa, std::vector kao spremnik, prosjek kao double, std::count_if + lambda |
 | [T06b](#t06b) | SafeArray<T, N> | ★★☆ | template s non-type parametrom (size_t N), iznimke (std::out_of_range), operator[] const i non-const, begin()/end() za range-based for |
-| [T07](#t07) | Matrix (unos, ispis, operator+) | ? |  |
-| [T08](#t08) | Matrix<T> (at, transpose, operator<<) | ? |  |
-| [T09](#t09) | Matrix (+, -, *) | ? |  |
+| [T07](#t07) | Matrix (unos, ispis, operator+) | ★★☆ | template klasa, vector<vector<T>> kao spremnik, unos iz istream& (cin i ifstream), preopterećenje operator+ |
+| [T08](#t08) | Matrix<T> (at, transpose, operator<<) | ★★☆ | template klasa, std::vector<T> (row-major, indeks i*c+j), at() s provjerom granica + std::out_of_range, operator+ + std::invalid_argument |
+| [T09](#t09) | Matrix (+, -, *) | ★★☆ | template klasa, preopterećenje operatora +, -, *, friend operator<< unutar predloška, iznimke (invalid_argument, out_of_range) |
 | [T10](#t10) | Queue | ★★☆ | template klasa, jednostruko vezana lista (head/tail), pravilo trojke, iznimke (std::out_of_range) |
-| [T11](#t11) | BoundedQueue<T, N> (kružni red) | ? |  |
+| [T11](#t11) | BoundedQueue<T, N> (kružni red) | ★★★ | template s ne-tipskim parametrom (size_t N), kružni buffer / modulo indeksiranje, std::overflow_error i std::underflow_error, front() vraća referencu (T&) |
 | [T12](#t12) | Red s ograničenom veličinom | ★★★ | template klasa, kružni buffer (modulo indeksiranje), vlastite klase iznimaka (nasljeđivanje std::runtime_error), friend operator<< |
-| [T13](#t13) | point i tangens | ? |  |
-| [T14](#t14) | double_gt_k (specijalizacija za char) | ? |  |
-| [T15](#t15) | maxElement (iteratori) | ? |  |
-| [T16](#t16) | Box | ? |  |
-| [T17](#t17) | Pair (usporedba) | ? |  |
-| [T18](#t18) | Pair (getFirst, getSecond) | ? |  |
-| [T19](#t19) | Point (udaljenost od ishodišta) | ? |  |
+| [T13](#t13) | point i tangens | ★☆☆ | template struktura, instanciranje predloška (point<double>), bacanje iznimke, std::domain_error |
+| [T14](#t14) | double_gt_k (specijalizacija za char) | ★★☆ | template funkcija, eksplicitna specijalizacija templata (template<>), std::find, std::for_each + lambda |
+| [T15](#t15) | maxElement (iteratori) | ★☆☆ | template funkcija nad iteratorima, std::max_element, std::iterator_traits, genericnost prema spremniku (vector, list, polje) |
+| [T16](#t16) | Box | ★☆☆ | template klasa, set/get metode, const metoda, prijenos po const referenci |
+| [T17](#t17) | Pair (usporedba) | ★☆☆ | template klasa s dva parametra tipa, zadani template argument, funkcija za usporedbu / operator==, const get metode |
+| [T18](#t18) | Pair (getFirst, getSecond) | ★☆☆ | template klasa s dva parametra tipa, const get metode, lista inicijalizacije, template funkcija nad template klasom |
+| [T19](#t19) | Point (udaljenost od ishodišta) | ★☆☆ | template klasa, const metoda, sqrt iz <cmath>, std::runtime_error s porukom |
 | [T20](#t20) | vektor (operator<<, operator*) | ★☆☆ | template klasa, friend operator<< u template klasi, operator* kao skalarni produkt, zadani main |
 
 ### Iznimke
 
 | ID | Zadatak | Težina | Ključni pojmovi |
 |---|---|---|---|
-| [I01](#i01) | Unos pozitivnih brojeva uz iznimke | ? |  |
+| [I01](#i01) | Unos pozitivnih brojeva uz iznimke | ★☆☆ | iznimke (throw / try / catch), std::invalid_argument, validacija stringa (isdigit), std::stoi i std::out_of_range |
 
 ### STL
 
 | ID | Zadatak | Težina | Ključni pojmovi |
 |---|---|---|---|
-| [S01](#s01) | remove_if, transform, copy | ? |  |
-| [S02](#s02) | Riječi iz datoteke (copy, remove_if, transform) | ? |  |
-| [S03](#s03) | replace_if, count_if, for_each | ? |  |
-| [S04](#s04) | Riječi iz datoteke u novu datoteku | ? |  |
-| [S05](#s05) | fill, count_if, sort, replace_if | ? |  |
-| [S06a](#s06a) | Proizvodi iz datoteke (filtriranje po cijeni) | ? |  |
-| [S06b](#s06b) | Imena studenata (replace, find_if, transform) | ? |  |
-| [S07](#s07) | Lista brojeva (remove_if, sort, count) | ? |  |
-| [S08](#s08) | Zbroj neparnih, zbroj različitih, množenje | ? |  |
+| [S01](#s01) | remove_if, transform, copy | ★☆☆ | erase-remove idiom (std::remove_if + erase), std::transform na mjestu, std::copy_if + std::back_inserter, std::copy + ostream_iterator |
+| [S02](#s02) | Riječi iz datoteke (copy, remove_if, transform) | ★★☆ | istream_iterator + std::copy, erase-remove idiom (std::remove_if), std::transform (ugniježđeni), ostream_iterator |
+| [S03](#s03) | replace_if, count_if, for_each | ★☆☆ | std::replace_if, std::count_if, std::for_each, lambda s hvatanjem varijable [granica] |
+| [S04](#s04) | Riječi iz datoteke u novu datoteku | ★★☆ | istream_iterator + std::copy, erase-remove idiom (std::remove_if), std::transform (ugniježđeni), ostream_iterator nad ofstream |
+| [S05](#s05) | fill, count_if, sort, replace_if | ★☆☆ | std::fill, std::count_if, std::sort s komparatorom (std::greater<int>), std::replace_if |
+| [S06a](#s06a) | Proizvodi iz datoteke (filtriranje po cijeni) | ★★☆ | struct s operator>> i operator<<, istream_iterator + std::copy, std::copy_if s lambdom, ostream_iterator |
+| [S06b](#s06b) | Imena studenata (replace, find_if, transform) | ★★☆ | std::replace, std::find_if + provjera end(), std::transform (ugniježđeni), toupper i unsigned char |
+| [S07](#s07) | Lista brojeva (remove_if, sort, count) | ★☆☆ | erase-remove idiom (std::remove_if + erase), std::sort, std::count, lambda predikat |
+| [S08](#s08) | Zbroj neparnih, zbroj različitih, množenje | ★☆☆ | std::accumulate s vlastitom binarnom operacijom, std::transform na mjestu, lambda s hvatanjem varijable, const referenca |
 | [S09a](#s09a) | Brojevi iz datoteke (istream_iterator, ostream_iterator) | ★★☆ | istream_iterator + std::copy + back_inserter, ostream_iterator, std::remove_if + erase (erase-remove idiom), std::transform |
 | [S09b](#s09b) | Riječi iz datoteke (interpunkcija, duplikati, sortiranje po duljini) | ★★★ | istream_iterator / ostream_iterator, std::transform (normalizacija riječi), erase-remove idiom (std::remove_if), std::sort + std::unique (duplikati) |
-| [S10](#s10) | FillAscending (generate, funkcijski objekt) | ? |  |
-| [S11](#s11) | Lista sa standardnog ulaza (replace_if, transform) | ? |  |
-| [S12](#s12) | BiasedSort (sort, funkcijski objekt) | ? |  |
-| [S13](#s13) | Zamjena * i + | ? |  |
-| [S14](#s14) | Riječi (sortiranje po duljini, funkcijski objekti) | ? |  |
-| [S15](#s15) | Zamjena brojeva manjih od m (iznimka) | ? |  |
+| [S10](#s10) | FillAscending (generate, funkcijski objekt) | ★☆☆ | std::generate, funkcijski objekt sa stanjem, predložak funkcije nad iteratorima, defaultni argumenti |
+| [S11](#s11) | Lista sa standardnog ulaza (replace_if, transform) | ★☆☆ | std::list, čitanje sa stdin do neispravnog unosa, std::replace_if s lambdom, std::transform na mjestu |
+| [S12](#s12) | BiasedSort (sort, funkcijski objekt) | ★☆☆ | std::sort s komparatorom, funkcijski objekt sa stanjem, strogo slabo uređenje, ostream_iterator |
+| [S13](#s13) | Zamjena * i + | ★☆☆ | std::transform s lambdom, std::replace, istovremena zamjena dvaju znakova, iteratori stringa |
+| [S14](#s14) | Riječi (sortiranje po duljini, funkcijski objekti) | ★★☆ | funkcijski objekt (operator()), funkcijski objekt sa stanjem, std::stable_sort s komparatorom, erase-remove idiom (std::remove_if) |
+| [S15](#s15) | Zamjena brojeva manjih od m (iznimka) | ★☆☆ | std::find, std::replace_if s lambdom koja hvata m, vlastita klasa iznimke (runtime_error), try/catch u main-u |
 | [S16](#s16) | Izbacivanje prostih, kopiranje parnih | ★★☆ | std::copy + istream_iterator/ostream_iterator, back_inserter, erase-remove idiom (remove_if), std::copy_if |
 | [S17](#s17) | Prvi negativni (find_if, replace_if, iznimke) | ★★☆ | std::find_if, std::replace_if, vlastita iznimka (nasljeđuje runtime_error), ugniježđeni try/catch |
-| [S18](#s18) | sort, transform, accumulate | ? |  |
-| [S19](#s19) | Uklanjanje negativnih (remove_if) | ? |  |
-| [S20](#s20) | transform_to_abs | ? |  |
+| [S18](#s18) | sort, transform, accumulate | ★☆☆ | std::sort, std::transform na mjestu, std::accumulate, lambda koja hvata k |
+| [S19](#s19) | Uklanjanje negativnih (remove_if) | ★☆☆ | std::remove_if + erase (erase-remove idiom), lambda predikat, ne-const referenca, ostream_iterator |
+| [S20](#s20) | transform_to_abs | ★☆☆ | std::transform na mjestu, lambda umjesto preopterećene funkcije abs, parametar po referenci, zadani main |
 | [S21](#s21) | Okretanje znakova svake riječi | ★☆☆ | std::reverse, istringstream, std::find / std::find_if na stringu, getline |
 | [S22](#s22) | Zadaci s <algorithm> (a–e) | ★★☆ | std::transform, std::copy_if + back_inserter, std::find_if, erase-remove idiom (remove_if) |
 
@@ -137,51 +137,97 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 | [D03](#d03) | Book (operator<<, čitanje iz datoteke) | ★★☆ | preopterećenje operator<<, friend funkcija, ifstream + getline, string::find / substr |
 | [D04](#d04) | Complex (operatori, čitanje iz datoteke) | ★★☆ | preopterećenje operatora +, -, *, operator<< i operator>>, friend funkcija, ifstream + iznimke (runtime_error) |
 | [D05](#d05) | dat.txt: umetanje riječi koju unosi korisnik | ★★☆ | ifstream/ofstream, iznimke (runtime_error), vector::insert, unos s cin i provjera uspjeha |
-| [D06](#d06) | Brojevi iz datoteke (validacija, find_if) | ★★☆ | ifstream + iznimke, validacija ulaza (string token), std::find_if + lambda, stoi |
+| [D06](#d06) | Brojevi iz datoteke (validacija, find_if) | ★★☆ | ifstream + iznimke, validacija ulaza (string token), std::find_if + lambda, stoi + out_of_range |
 | [D07](#d07) | Brojanje riječi u tekstu (posebna riječ) | ★★☆ | ifstream + iznimke, vlastita klasa iznimke (nasljeđuje runtime_error), normalizacija riječi (tolower, isalnum), čitanje riječi s >> |
 
 ### Ostale teme
 
 | ID | Zadatak | Težina | Ključni pojmovi |
 |---|---|---|---|
-| [O01](#o01) | Document (unique_ptr) | ? |  |
-| [O02](#o02) | Cijene proizvoda (copy_if, max_element) | ? |  |
+| [O01](#o01) | Document (unique_ptr) | ★☆☆ | std::unique_ptr, std::make_unique, vektor pametnih pokazivača, std::move (zabrana kopiranja) |
+| [O02](#o02) | Cijene proizvoda (copy_if, max_element) | ★★☆ | std::copy + istream_iterator, std::copy_if + back_inserter, std::max_element, ostream_iterator za zapis u datoteku |
 
 ## Zadaci po težini
 
-### ★☆☆ Lako (8)
+### ★☆☆ Lako (32)
 
 - [K03](#k03) ComplexNumber — *Klase*
 - [K05](#k05) Currency — *Klase*
+- [K12](#k12) Dog i Owner (statička varijabla) — *Klase*
+- [K17](#k17) StudentManager — *Klase*
+- [K19](#k19) ResourceManager (RAII, unique_ptr) — *Klase*
+- [K21](#k21) Rectangle / Manager (statička metoda) — *Klase*
 - [A06b](#a06b) Animal / Dog / Cat (ime i glas) — *Apstraktne klase i interface*
-- [A12](#a12) Vehicle / Car / Bike (interface) — *Apstraktne klase i interface*
 - [T01](#t01) Vektor (2D, skalarni produkt) — *Template*
 - [T06a](#t06a) MatLista — *Template*
+- [T13](#t13) point i tangens — *Template*
+- [T15](#t15) maxElement (iteratori) — *Template*
+- [T16](#t16) Box — *Template*
+- [T17](#t17) Pair (usporedba) — *Template*
+- [T18](#t18) Pair (getFirst, getSecond) — *Template*
+- [T19](#t19) Point (udaljenost od ishodišta) — *Template*
 - [T20](#t20) vektor (operator<<, operator*) — *Template*
+- [I01](#i01) Unos pozitivnih brojeva uz iznimke — *Iznimke*
+- [S01](#s01) remove_if, transform, copy — *STL*
+- [S03](#s03) replace_if, count_if, for_each — *STL*
+- [S05](#s05) fill, count_if, sort, replace_if — *STL*
+- [S07](#s07) Lista brojeva (remove_if, sort, count) — *STL*
+- [S08](#s08) Zbroj neparnih, zbroj različitih, množenje — *STL*
+- [S10](#s10) FillAscending (generate, funkcijski objekt) — *STL*
+- [S11](#s11) Lista sa standardnog ulaza (replace_if, transform) — *STL*
+- [S12](#s12) BiasedSort (sort, funkcijski objekt) — *STL*
+- [S13](#s13) Zamjena * i + — *STL*
+- [S15](#s15) Zamjena brojeva manjih od m (iznimka) — *STL*
+- [S18](#s18) sort, transform, accumulate — *STL*
+- [S19](#s19) Uklanjanje negativnih (remove_if) — *STL*
+- [S20](#s20) transform_to_abs — *STL*
 - [S21](#s21) Okretanje znakova svake riječi — *STL*
+- [O01](#o01) Document (unique_ptr) — *Ostale teme*
 
-### ★★☆ Srednje (30)
+### ★★☆ Srednje (53)
 
 - [K01](#k01) Razlomak (operator+, operator<<) — *Klase*
 - [K02](#k02) Fraction — *Klase*
 - [K04](#k04) Rational — *Klase*
 - [K06](#k06) Osoba / Zaposlenik / Student (višestruko nasljeđivanje) — *Klase*
+- [K09](#k09) StatisticsInt — *Klase*
+- [K13](#k13) GeoPoint — *Klase*
+- [K14](#k14) Pet / Dog / Cat / Owner — *Klase*
+- [K15](#k15) Vozilo (usporedba po registraciji) — *Klase*
+- [K16](#k16) Flight / InternationalFlight / DomesticFlight / Airport — *Klase*
+- [K18](#k18) Employee / FullTimeEmployee / PartTimeEmployee — *Klase*
+- [K20](#k20) ArrayManager (RAII, int*) — *Klase*
 - [A01](#a01) Animal / Dog / Cat — *Apstraktne klase i interface*
 - [A02](#a02) Vehicle / Car / Truck (potrošnja goriva) — *Apstraktne klase i interface*
 - [A03](#a03) Appliance / WashingMachine / Refrigerator — *Apstraktne klase i interface*
 - [A04a](#a04a) Measurement / Temperature / Distance — *Apstraktne klase i interface*
+- [A04b](#a04b) BankAccount / SavingsAccount / CheckingAccount — *Apstraktne klase i interface*
+- [A05](#a05) Storage / CloudStorage / LocalStorage — *Apstraktne klase i interface*
+- [A06a](#a06a) Employee / Engineer / Manager (for_each) — *Apstraktne klase i interface*
+- [A07](#a07) Vehicle / Car (range, refuel, consume) — *Apstraktne klase i interface*
 - [A08](#a08) Device / Laptop / Desktop — *Apstraktne klase i interface*
 - [A09](#a09) Measurement (unique_ptr, sort) — *Apstraktne klase i interface*
 - [A10](#a10) Vehicle / Car / Bicycle / Truck (getMaxSpeed) — *Apstraktne klase i interface*
 - [A11](#a11) ElectronicDevice / Laptop / Smartphone / Tablet — *Apstraktne klase i interface*
+- [A12](#a12) Vehicle / Car / Bike (interface) — *Apstraktne klase i interface*
 - [A13](#a13) Pet / Dog / Cat (interface) — *Apstraktne klase i interface*
+- [A14](#a14) Vehicle / Car / Bike (displayInfo, operator<<) — *Apstraktne klase i interface*
 - [T02](#t02) Calculator (množenje, dijeljenje) — *Template*
 - [T03](#t03) Calculator (+, -, *, /) — *Template*
 - [T04](#t04) Stack — *Template*
 - [T05](#t05) VectorOperations — *Template*
 - [T06b](#t06b) SafeArray<T, N> — *Template*
+- [T07](#t07) Matrix (unos, ispis, operator+) — *Template*
+- [T08](#t08) Matrix<T> (at, transpose, operator<<) — *Template*
+- [T09](#t09) Matrix (+, -, *) — *Template*
 - [T10](#t10) Queue — *Template*
+- [T14](#t14) double_gt_k (specijalizacija za char) — *Template*
+- [S02](#s02) Riječi iz datoteke (copy, remove_if, transform) — *STL*
+- [S04](#s04) Riječi iz datoteke u novu datoteku — *STL*
+- [S06a](#s06a) Proizvodi iz datoteke (filtriranje po cijeni) — *STL*
+- [S06b](#s06b) Imena studenata (replace, find_if, transform) — *STL*
 - [S09a](#s09a) Brojevi iz datoteke (istream_iterator, ostream_iterator) — *STL*
+- [S14](#s14) Riječi (sortiranje po duljini, funkcijski objekti) — *STL*
 - [S16](#s16) Izbacivanje prostih, kopiranje parnih — *STL*
 - [S17](#s17) Prvi negativni (find_if, replace_if, iznimke) — *STL*
 - [S22](#s22) Zadaci s <algorithm> (a–e) — *STL*
@@ -192,11 +238,15 @@ Skripta sadrži **92 riješena zadatka** iz vježbi za 2. kolokvij (klase, apstr
 - [D05](#d05) dat.txt: umetanje riječi koju unosi korisnik — *Datoteke*
 - [D06](#d06) Brojevi iz datoteke (validacija, find_if) — *Datoteke*
 - [D07](#d07) Brojanje riječi u tekstu (posebna riječ) — *Datoteke*
+- [O02](#o02) Cijene proizvoda (copy_if, max_element) — *Ostale teme*
 
-### ★★★ Teško (4)
+### ★★★ Teško (7)
 
 - [K07](#k07) ZaposleniStudent (ukupni sati, vektor pokazivača na baznu klasu) — *Klase*
 - [K08](#k08) TimeSpan — *Klase*
+- [K10](#k10) Date — *Klase*
+- [K11](#k11) Domino — *Klase*
+- [T11](#t11) BoundedQueue<T, N> (kružni red) — *Template*
 - [T12](#t12) Red s ograničenom veličinom — *Template*
 - [S09b](#s09b) Riječi iz datoteke (interpunkcija, duplikati, sortiranje po duljini) — *STL*
 
@@ -792,7 +842,7 @@ Zadatak ne traži ispis, ali je friend `operator<<` dodan da bi se rezultati mog
 ### K05 · Currency  <span class="badge d1">★ lako</span>
 
 **Zadatak** (Klase, 5.) · **Težina:** ★☆☆ lako
- — Jedna klasa s dva operatora i jednom metodom; jedini dodatni zahtjev je provjera da su valute iste (iznimka), što je malo iznad ComplexNumber-a, ali još uvijek bez složene semantike.
+ — Jedna klasa s dva operatora i jednom metodom; jedini dodatni zahtjev je provjera da su valute iste (iznimka), sto je malo iznad ComplexNumber-a, ali jos uvijek bez slozene semantike.
 
 <blockquote markdown="1">
 
@@ -804,11 +854,11 @@ Napišite klasu Currency koja predstavlja valutu. Klasa treba sadržavati:
 
 </blockquote>
 
-**Ključni pojmovi:** preopterećenje operatora (članske funkcije), iznimke std::invalid_argument, const metode, friend operator<<, std::fixed / setprecision
+**Ključni pojmovi:** preopterecenje operatora (clanske funkcije), iznimke std::invalid_argument, const metode, friend operator<<, std::fixed / setprecision uz spremanje i vracanje stanja streama (ios::fmtflags, precision)
 
 **Ideja rješenja**
 
-Klasa `Currency` čuva iznos (`double amount`) i oznaku valute (`string code`). Konstruktor prima iznos i oznaku, pri čemu se string prima po `const&`. Operatori `+` i `-` su **const članske** funkcije: lijevi operand je `*this`, desni se prima po `const&`, a rezultat je novi objekt – operandi se ne mijenjaju. Prije računanja privatna pomoćna metoda `provjeriIstuValutu()` baca `invalid_argument` ako oznake nisu jednake, jer zbrajanje 100 EUR + 100 USD nema smisla bez tečaja; bolje je baciti iznimku nego tiho vratiti krivi rezultat. Metoda `convert(novaOznaka, tecaj)` je `const`, provjerava da je tečaj pozitivan i vraća **novi** objekt `Currency(amount * tecaj, novaOznaka)` (tečaj = koliko jedinica nove valute vrijedi 1 jedinica stare). `friend operator<<` ispisuje iznos s dvije decimale (`fixed << setprecision(2)`) i oznaku. U `main()` se demonstriraju zbrajanje, oduzimanje, konverzija EUR→USD, zbrajanje nakon konverzije te oba puta iznimke (različite valute, negativan tečaj) uhvaćena u `try/catch`.
+Klasa `Currency` cuva iznos (`double amount`) i oznaku valute (`string code`). Konstruktor prima iznos i oznaku, pri cemu se string prima po `const&`. Operatori `+` i `-` su const clanske funkcije: lijevi operand je `*this`, desni se prima po `const&`, a rezultat je novi objekt - operandi se ne mijenjaju. Prije racunanja privatna pomocna metoda `provjeriIstuValutu()` baca `invalid_argument` ako oznake nisu jednake, jer zbrajanje 100 EUR + 100 USD nema smisla bez tecaja; bolje je baciti iznimku nego tiho vratiti krivi rezultat. Metoda `convert(novaOznaka, tecaj)` je `const`, provjerava da je tecaj pozitivan i vraca novi objekt `Currency(amount * tecaj, novaOznaka)` (tecaj = koliko jedinica nove valute vrijedi 1 jedinica stare). `friend operator<<` ispisuje iznos s dvije decimale (`fixed << setprecision(2)`) i oznaku, ali prije toga spremi `os.flags()` i `os.precision()` te ih nakon ispisa vrati, jer su ti manipulatori 'ljepljivi' i inace bi promijenili format svih kasnijih double-ova na istom streamu. U `main()` se demonstriraju zbrajanje, oduzimanje, konverzija EUR->USD, zbrajanje nakon konverzije, oba puta iznimke (razlicite valute, negativan tecaj) uhvacene u `try/catch`, te na kraju ispis obicnog `double` (`placa.getAmount()`) koji se ispisuje kao `1500`, a ne `1500.00` - dokaz da operator<< ne ostavlja trag na cout-u.
 
 **Rješenje** — datoteka `01_Klase/K05_currency.cpp`
 
@@ -871,9 +921,15 @@ public:
         return Currency(amount * tecaj, novaOznaka);
     }
 
-    // ispis npr. "1500.00 EUR"; friend jer je lijevi operand ostream
+    // ispis npr. "1500.00 EUR"; friend jer je lijevi operand ostream.
+    // fixed/setprecision su "ljepljivi" (ostaju na streamu), pa stanje
+    // spremimo i vratimo da ispis ne mijenja format kasnijih double-ova.
     friend ostream& operator<<(ostream& os, const Currency& c) {
+        ios::fmtflags stareZastavice = os.flags();
+        streamsize staraPreciznost = os.precision();
         os << fixed << setprecision(2) << c.amount << " " << c.code;
+        os.flags(stareZastavice);
+        os.precision(staraPreciznost);
         return os;
     }
 };
@@ -914,6 +970,10 @@ int main() {
         cout << "Greska: " << e.what() << endl;
     }
 
+    // operator<< ne smije promijeniti format cout-a: obican double se
+    // i dalje ispisuje kao 1500, a ne 1500.00
+    cout << "Iznos place kao broj: " << placa.getAmount() << endl;
+
     return 0;
 }
 ```
@@ -930,19 +990,21 @@ placa - bonus = 1249.50 EUR
 1890.54 USD + 100.00 USD = 1990.54 USD
 Greska: Razlicite valute: EUR i USD
 Greska: Tecaj mora biti pozitivan
+Iznos place kao broj: 1500
 ```
 
 **Na što paziti (česte greške na kolokviju)**
 
-- Zbrajanje iznosa bez provjere valute (100 EUR + 100 USD = 200 ???) – rješenje baca `invalid_argument` ako se oznake razlikuju.
-- `convert()` koji mijenja postojeći objekt (`amount *= tecaj; code = nova;`) umjesto da vrati novi – ovdje je metoda `const` i vraća novi `Currency`.
-- Hvatanje iznimke po vrijednosti ili bez `const&` (`catch (invalid_argument e)`) – u mainu je `catch (const invalid_argument& e)`.
-- Ispis novčanog iznosa bez `fixed`/`setprecision(2)` pa se 1750.5 ispisuje kao `1750.5`, a veliki iznosi u znanstvenom zapisu – riješeno u `operator<<`.
+- Zbrajanje iznosa bez provjere valute (100 EUR + 100 USD = 200 ???) - rjesenje baca `invalid_argument` ako se oznake razlikuju.
+- `convert()` koji mijenja postojeci objekt (`amount *= tecaj; code = nova;`) umjesto da vrati novi - ovdje je metoda `const` i vraca novi `Currency`.
+- Hvatanje iznimke po vrijednosti ili bez `const&` (`catch (invalid_argument e)`) - u mainu je `catch (const invalid_argument& e)`.
+- Ispis novcanog iznosa bez `fixed`/`setprecision(2)` pa se 1750.5 ispisuje kao `1750.5`, a veliki iznosi u znanstvenom zapisu - rijeseno u `operator<<`.
+- `fixed`/`setprecision` postavljeni u `operator<<` bez vracanja starog stanja 'cure' na cijeli stream: svaki kasniji `cout << nekiDouble` bi se ispisivao s tocno dvije decimale (npr. `0.00` umjesto `0`). Rjesenje: spremiti `os.flags()` i `os.precision()` prije ispisa i vratiti ih poslije (alternativa je formatiranje u lokalni `ostringstream`).
 - Zaboravljen `const` na operatorima/getterima pa se ne mogu pozvati na privremenom rezultatu poput `(a + b) - c`.
 
 **Napomene uz tekst zadatka**
 
-Zadatak ne definira potpis convert() ni odakle dolazi tečaj; odabrano je `Currency convert(const string& novaOznaka, double tecaj) const` gdje je tečaj parametar (1 stara = tecaj novih). Nije zadan main ni ispis, pa je napisan vlastiti main. Negativni iznosi se ne zabranjuju (rezultat oduzimanja može biti negativan, npr. dug), samo negativan/nula tečaj i različite valute bacaju iznimku.
+Zadatak ne definira potpis convert() ni odakle dolazi tecaj; odabrano je `Currency convert(const string& novaOznaka, double tecaj) const` gdje je tecaj parametar (1 stara = tecaj novih). Nije zadan main ni ispis, pa je napisan vlastiti main. Negativni iznosi se ne zabranjuju (rezultat oduzimanja moze biti negativan, npr. dug), samo negativan/nula tecaj i razlicite valute bacaju iznimku. Recenzentova primjedba o 'ljepljivom' formatu u operator<< bila je tocna i ispravljena je spremanjem/vracanjem flags i precision; u main je dodan jedan ispis obicnog double-a na kraju kao demonstracija da format vise ne curi.
 
 ---
 
@@ -1598,9 +1660,10 @@ Zadatak ne definira što vrijedi za negativan rezultat oduzimanja (a − b kad j
 
 <a id="k09"></a>
 
-### K09 · StatisticsInt  <span class="badge d0">? </span>
+### K09 · StatisticsInt  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Klase, 9.) · **Težina:** ? 
+**Zadatak** (Klase, 9.) · **Težina:** ★★☆ srednje
+ — Jedna klasa bez operatora, ali spaja citanje iz datoteke, iznimke i cetiri STL algoritma; medijan ima rubni slucaj parnog broja elemenata (uz opasnost od preljeva pri zbrajanju dvaju int-ova) i trazi sortiranje kopije unutar const metode.
 
 <blockquote markdown="1">
 
@@ -1613,12 +1676,18 @@ U main funkciji učitajte brojeve iz datoteke u `std::vector<int>`, stvorite obj
 
 </blockquote>
 
+**Ključni pojmovi:** const metode, std::logic_error, std::min_element / std::max_element, std::accumulate, medijan (sortirana kopija), citanje iz datoteke (ifstream), pretvorba u double prije zbrajanja (bez preljeva int-a)
+
+**Ideja rješenja**
+
+Klasa `StatisticsInt` prima `std::vector<int>` po const referenci i sprema vlastitu kopiju u privatni clan `podaci`, pa objekt ne ovisi o zivotnom vijeku izvornog vektora; konstruktor je `explicit` da se vektor ne pretvara tiho u `StatisticsInt`. Sve cetiri metode su `const` jer samo citaju podatke, a svaka prvo poziva privatni pomocnik `provjeriPrazan()` koji za prazan skup baca `std::logic_error` - provjera je na jednom mjestu umjesto kopirana u svaku metodu. `min()` i `max()` su jednolinijski pozivi `std::min_element` / `std::max_element` (dereferenciramo vraceni iterator). `mean()` zbraja pomocu `std::accumulate` s pocetnom vrijednoscu `0.0` - tip pocetne vrijednosti odredjuje tip zbroja, pa se sve racuna u `double` i nema cjelobrojnog dijeljenja ni preljeva. `median()` mora sortirati, a metoda je `const`, pa sortira kopiju vektora; za neparan `n` vraca srednji element `kopija[n/2]`, za paran prosjek dvaju srednjih, pri cemu se prvi element pretvara u `double` PRIJE zbrajanja (`(static_cast<double>(kopija[n/2-1]) + kopija[n/2]) / 2.0`) da zbroj dvaju velikih int-ova ne prelije. U `main()` se brojevi citaju petljom `while (ulaz >> x)` iz `brojevi.txt`; rezultati sve cetiri metode prvo se spremaju u varijable (unutar `try`), a tek onda ispisuju (3, 21, 9.6, 8.5), pa se kod prazne datoteke ispise samo cista poruka greske. Zatim se za prazan vektor svaka metoda poziva u vlastitom `try` bloku, opet preko varijable, i hvata se `logic_error`.
+
 **Rješenje** — datoteka `01_Klase/K09_statistics_int.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak K09 - StatisticsInt   (Klase, zadatak 9)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: klasa, const metode, iznimke (logic_error), std::vector,
 //          std::min_element / std::max_element, std::accumulate, std::sort,
 //          medijan (paran/neparan broj elemenata), citanje iz datoteke (ifstream)
@@ -1682,7 +1751,9 @@ public:
         const size_t n = kopija.size();
         if (n % 2 == 1)
             return kopija[n / 2];                          // neparan broj: srednji element
-        return (kopija[n / 2 - 1] + kopija[n / 2]) / 2.0;  // paran broj: prosjek dva srednja
+        // Paran broj: prosjek dva srednja. Prvi element pretvaramo u double PRIJE
+        // zbrajanja, inace se dva int-a zbroje kao int i mogu prelijati.
+        return (static_cast<double>(kopija[n / 2 - 1]) + kopija[n / 2]) / 2.0;
     }
 };
 
@@ -1704,13 +1775,20 @@ int main() {
     for (int b : brojevi) cout << ' ' << b;
     cout << endl;
 
-    // Statistike ucitanog skupa (try za slucaj da je datoteka prazna)
+    // Statistike ucitanog skupa (try za slucaj da je datoteka prazna).
+    // Rezultate prvo spremamo u varijable, a tek onda ispisujemo: kod
+    // cout << "min = " << s.min() tekst "min = " bi se ispisao PRIJE nego
+    // metoda stigne baciti iznimku, pa bi ispis bio pokvaren.
     try {
         StatisticsInt s(brojevi);
-        cout << "min    = " << s.min() << endl;      // 3
-        cout << "max    = " << s.max() << endl;      // 21
-        cout << "mean   = " << s.mean() << endl;     // 9.6
-        cout << "median = " << s.median() << endl;   // 8.5
+        const int    najmanji = s.min();
+        const int    najveci  = s.max();
+        const double sredina  = s.mean();
+        const double medijan  = s.median();
+        cout << "min    = " << najmanji << endl;   // 3
+        cout << "max    = " << najveci  << endl;   // 21
+        cout << "mean   = " << sredina  << endl;   // 9.6
+        cout << "median = " << medijan  << endl;   // 8.5
     } catch (const logic_error& e) {
         cout << "Greska: " << e.what() << endl;
     }
@@ -1750,13 +1828,43 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Ucitano 10 brojeva: 12 7 3 9 15 7 21 4 8 10
+min    = 3
+max    = 21
+mean   = 9.6
+median = 8.5
+
+Prazan skup:
+min():    greska - Skup podataka je prazan
+max():    greska - Skup podataka je prazan
+mean():   greska - Skup podataka je prazan
+median(): greska - Skup podataka je prazan
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- `accumulate(..., 0)` s cjelobrojnom nulom zbraja u `int`, a dijeljenje sa `size()` daje cjelobrojni rezultat (9 umjesto 9.6); rjesenje koristi `0.0` i `static_cast<double>`.
+- Kod parnog broja elemenata `(a + b) / 2.0` prvo zbroji dva `int`-a kao `int` (npr. 2000000000 + 2000000000 -> preljev, UB, rezultat -1.47e8), a tek onda dijeli u double; rjesenje pretvara prvi element u `double` prije zbrajanja pa je zbroj vec `double`.
+- Sortiranje originalnog vektora unutar `median() const` se ne kompajlira (a bez `const` bi mijenjalo podatke) - rjesenje sortira kopiju.
+- Zaboravljen slucaj parnog broja elemenata kod medijana ili dijeljenje s `2` umjesto `2.0` (8 umjesto 8.5).
+- `*min_element` na praznom vektoru je nedefinirano ponasanje - zato provjera praznog skupa ide PRIJE algoritma, u svakoj metodi.
+- Pisati `cout << "min = " << s.min()` - tekst `min = ` se ispise prije nego sto iznimka bude bacena, pa je ispis pokvaren (`min    = Greska: ...`); rjesenje u OBA dijela main-a (ucitani skup i prazan skup) rezultat prvo sprema u varijablu, a tek onda ispisuje.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne imenuje datoteku - prema uputi voditelja koristi se `brojevi.txt` iz mape cjeline, koja se otvara relativno, pa program treba pokrenuti iz te mape. Zadatak kaze da metode bacaju iznimku za prazan skup, pa konstruktor namjerno prihvaca prazan vektor (ne baca), a iznimka nastaje tek pri pozivu metode. Datoteka sadrzi broj 7 dvaput, sto ne utjece na rezultate. Oba prigovora recenzenta bila su tocna i oba su ispravljena: preljev kod medijana provjeren je pod UBSan-om s {2000000000, 2000000000} (sada cisto, medijan 2e+09), a prazna datoteka testirana je na kopiji u scratch mapi (ispis: `Ucitano 0 brojeva:` pa `Greska: Skup podataka je prazan`, bez visece oznake `min    = `). Datoteka brojevi.txt u repozitoriju nije mijenjana (git status potvrdjuje). git status prikazuje i izmijenjen K15_vozilo_registracija.cpp - to nije iz ovog zadatka i nisam ga dirao.
+
 ---
 
 <a id="k10"></a>
 
-### K10 · Date  <span class="badge d0">? </span>
+### K10 · Date  <span class="badge d3">★★★ teško</span>
 
-**Zadatak** (Klase, 10.) · **Težina:** ? 
+**Zadatak** (Klase, 10.) · **Težina:** ★★★ teško
+ — Više međusobno povezanih zahtjeva: validacija s pravilom prijestupne godine i bitnim redoslijedom provjera, dva operatora usporedbe i prefiksni `++` s prijelazom mjeseca i godine; rubrika ovakav Date s `++` izričito svrstava u ***.
 
 <blockquote markdown="1">
 
@@ -1771,12 +1879,18 @@ U main testirajte: 29.2. u prijestupnoj/neprijestupnoj godini.
 
 </blockquote>
 
+**Ključni pojmovi:** validacija u konstruktoru, std::invalid_argument, prijestupna godina, static članske funkcije, operator< i operator==, prefiksni operator++
+
+**Ideja rješenja**
+
+Klasa `Date` čuva `godina`, `mjesec`, `dan`, a cijelo znanje o kalendaru drži u tri `static` funkcije: `is_leap(y)` (djeljivo s 4 i ne sa 100, ili djeljivo s 400), `days_in_month(y, m)` (tablica od 12 brojeva, veljača 29 u prijestupnoj godini) i `is_valid(y, m, d)`. Funkcije su statičke jer ovise samo o argumentima, pa ih konstruktor može pozvati prije nego što objekt postoji, a `main` ih može zvati kao `Date::is_leap(2024)`. Konstruktor validira ulaz i za neispravan datum baca `std::invalid_argument` — tako nikad ne postoji `Date` s nemogućim vrijednostima, pa ostale metode ništa ne moraju provjeravati. U `is_valid` redoslijed uvjeta je bitan: raspon mjeseca provjerava se prije poziva `days_in_month`, jer bi `dani[m-1]` za `m = 13` čitao izvan niza (kratki spoj `&&`). `operator<` uspoređuje leksikografski — prvo godinu, pa mjesec, pa dan — a `operator==` traži jednakost sva tri polja; oba su `const` članovi. Prefiksni `operator++()` nema parametar i vraća `Date&`: ako dan nije zadnji u mjesecu samo ga poveća, inače postavlja dan na 1 i prelazi na sljedeći mjesec, a s 12. mjeseca na 1. mjesec sljedeće godine. Za ispis je dodan `friend operator<<` (lijevi operand je `ostream`, pa ne može biti član), a radi usporedbe s prefiksnim dodan je i postfiksni `operator++(int)` koji vraća staru kopiju po vrijednosti.
+
 **Rješenje** — datoteka `01_Klase/K10_date.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak K10 - Date   (Klase, zadatak 10)
-// Tezina: ***  (tesko)
+// Tezina: *** (tesko)
 // Pojmovi: klasa, validacija u konstruktoru, iznimke (invalid_argument),
 //          prijestupna godina, static clanske funkcije,
 //          preopterecenje operatora (<, ==, prefiksni ++), friend operator<<
@@ -1942,13 +2056,57 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Prijestupne godine: 2024 -> true, 2023 -> false, 1900 -> false, 2000 -> true
+
+Validacija datuma:
+29.2.2024. je ispravan datum
+Greska: Neispravan datum: 29.2.2023.
+29.2.2000. je ispravan datum
+Greska: Neispravan datum: 29.2.1900.
+Greska: Neispravan datum: 31.4.2024.
+Greska: Neispravan datum: 1.13.2024.
+Greska: Neispravan datum: 0.1.2024.
+
+Prefiksni ++ (sljedeci dan):
+28.2.2024. -> 29.2.2024.
+29.2.2024. -> 1.3.2024.
+28.2.2023. -> 1.3.2023.
+30.4.2024. -> 1.5.2024.
+31.12.2023. -> 1.1.2024.
+
+Usporedbe:
+29.2.2024. < 1.3.2024. : true
+1.3.2024. < 29.2.2024. : false
+29.2.2024. == 29.2.2024. : true
+29.2.2024. == 1.3.2024. : false
+31.12.2023. < 1.1.2024. : true
+31.12.2023. + 1 dan = 1.1.2024., == 1.1.2024. : true
+p++ vraca 31.12.2024., p je sada 1.1.2025.
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboraviti iznimku za stoljeća: 1900 nije prijestupna (djeljiva sa 100), a 2000 jest (djeljiva s 400); rješenje testira obje.
+- Pozvati `days_in_month(y, m)` prije provjere `1 <= m <= 12` — indeks `dani[m-1]` izlazi izvan niza; u `is_valid` provjera mjeseca ide prva.
+- Prefiksni `++` koji vraća `void` ili kopiju umjesto `Date&`, ili zamjena s postfiksnim `operator++(int)`; rješenje ima signaturu `Date& operator++()`.
+- `operator<` koji uspoređuje samo dan ili računa `y*365 + m*31 + d` — usporedba mora ići godina, pa mjesec, pa dan.
+- Prijelaz 31.12. -> 1.1. bez povećanja godine, ili 28.2. -> 1.3. u prijestupnoj godini jer se broj dana računa bez godine.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne kaže koju iznimku baciti za neispravan datum — prema uputi koristi se `std::invalid_argument` iz konstruktora. Nije zadan ni format ispisa, pa je dodan `friend operator<<` u obliku `d.m.gggg.`. Postfiksni `operator++(int)` nije tražen; dodan je kao dopuna uz komentar. Nema zadanog `main`-a; vlastiti pokriva 29.2.2024/2023, 1900/2000, 31.4., mjesec 13, dan 0, prijelaze mjeseca i godine te usporedbe. Jedina izmjena u odnosu na postojeću datoteku: `p++` i `p` bili su u istom `cout` izrazu, što je razdvojeno u dvije naredbe jer je redoslijed evaluacije operanada `<<` propisan tek od C++17.
+
 ---
 
 <a id="k11"></a>
 
-### K11 · Domino  <span class="badge d0">? </span>
+### K11 · Domino  <span class="badge d3">★★★ teško</span>
 
-**Zadatak** (Klase, 11.) · **Težina:** ? 
+**Zadatak** (Klase, 11.) · **Težina:** ★★★ teško
+ — Zadani main mora raditi bez izmjena, a traži tri konstruktora, unarni operator-, operatore >> i << te operator== koji NIJE simetrična relacija ("d1 se nastavlja na d2"). Uz to treba uočiti tipfeler `d1 = d2` u zadatku.
 
 <blockquote markdown="1">
 
@@ -1971,12 +2129,18 @@ int main(){
 
 </blockquote>
 
+**Ključni pojmovi:** preopterećenje operatora, asimetrični operator==, unarni operator-, friend operator>> i operator<<, kopirajući konstruktor, zadani main bez izmjena
+
+**Ideja rješenja**
+
+Klasa `Domino` ima privatne `int left, right` (u `class`-u su članovi privatni po defaultu). Iz zadanog `main`-a čitamo što sve treba: `Domino d1` traži **defaultni konstruktor**, `vector<Domino> v{{0,1},...}` traži **konstruktor s dva parametra** (ne-`explicit`, da radi vitičasta inicijalizacija), a `Domino d2(v.back())` **kopirajući konstruktor**; uz njega je `= default` naveden i `operator=` da klasa bude usklađena (pravilo tri). Unarni `operator-()` je `const` metoda koja vraća **novu** okrenutu pločicu `Domino(right, left)`, a ne mijenja ovu. Ključ zadatka je semantika `d1 == d2`: istina je ako se `d1` može staviti na kraj reda iza `d2`, tj. `d1.left == d2.right` — relacija je **asimetrična**, zato se u `main`-u posebno provjerava i `-d1 == d2` (okrenuta pločica). `operator==`, `operator>>` i `operator<<` su `friend` funkcije: lijevi operand kod `>>`/`<<` je tok pa ne mogu biti članovi, a svi trebaju pristup privatnim članovima. Operandi se primaju kao `const Domino&` pa se `-d1` (privremeni objekt) može uspoređivati. Program u petlji čita pločice dok ne nađe onu koja se (izravno ili okrenuta) nastavlja na `[3|4]` i ispiše ju u obliku `[7|4]`.
+
 **Rješenje** — datoteka `01_Klase/K11_domino.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak K11 - Domino   (Klase, zadatak 11)
-// Tezina: ***  (tesko)
+// Tezina: *** (tesko)
 // Pojmovi: konstruktori (defaultni, kopirajuci, s parametrima),
 //          unarni operator-, asimetricni operator==, operator>> i
 //          operator<< kao friend funkcije, zadani main bez izmjena
@@ -2052,13 +2216,32 @@ int main() {
 }
 ```
 
+**Ispis programa** (ulaz: `5 6\n7 4\n`)
+
+```text
+[7|4]
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Napisati simetričan `operator==` (`a.left==b.left && a.right==b.right`): tada `d1 == d2` nikad ne znači "nastavlja se"; rješenje uspoređuje `a.left == b.right`.
+- Prepisati tipfeler `if (d1 = d2 || ...)`: `=` je pridruživanje i uopće se ne prevodi (nema `operator=` s `bool`); ispravljeno na `==` i označeno komentarom NAPOMENA.
+- `operator-()` koji mijenja pločicu (`swap(left,right)`) umjesto da vraća novu: tada `-d1 == d2` ima nuspojavu i `cout << d1` ispisuje krivu pločicu; rješenje je `const` metoda koja vraća novi objekt.
+- Zaboraviti defaultni konstruktor: `Domino d1;` se ne prevodi čim postoji bilo koji drugi konstruktor.
+- `operator>>`/`operator<<` kao članovi klase: lijevi operand je `istream`/`ostream`, pa moraju biti globalne (friend) funkcije koje vraćaju referencu na tok radi ulančavanja.
+
+**Napomene uz tekst zadatka**
+
+U zadatku piše `if (d1 = d2 || -d1 == d2)` — očiti tipfeler, ispravljeno na `d1 == d2` i označeno komentarom `// NAPOMENA`. Zadani `main` s `while(1)` vrti se beskonačno ako ulaz završi bez pogotka; ostavljeno doslovno, samo napomenuto u komentaru. `cout << d1` ispisuje pločicu kako je učitana (`[7|4]`), ne okrenutu — tako je u zadanom main-u.
+
 ---
 
 <a id="k12"></a>
 
-### K12 · Dog i Owner (statička varijabla)  <span class="badge d0">? </span>
+### K12 · Dog i Owner (statička varijabla)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Klase, 12.) · **Težina:** ? 
+**Zadatak** (Klase, 12.) · **Težina:** ★☆☆ lako
+ — Dvije jednostavne klase bez nasljeđivanja i operatora; jedini novi pojam je statički član klase i njegova definicija izvan klase, uz defaultni argument konstruktora.
 
 <blockquote markdown="1">
 
@@ -2085,12 +2268,18 @@ int main()
 
 </blockquote>
 
+**Ključni pojmovi:** statički član klase, definicija statičkog člana izvan klase, defaultni argument konstruktora, referenca kao parametar, vector pokazivača bez vlasništva, zadani main
+
+**Ideja rješenja**
+
+Klasa `Dog` ima privatne članove `ime`, `pasmina` i `godine` te javni `static const string zvuk`. Statički član pripada klasi, a ne objektu: svi psi dijele jednu vrijednost `"vau-vau"`, koja se definira točno jednom izvan klase (`const string Dog::zvuk = "vau-vau";`) - sama deklaracija u klasi ne zauzima memoriju. Konstruktor ima defaultni argument `int godine = 0` jer ga zadani `main` poziva i s dva i s tri argumenta. Metoda `bark() const` ispisuje `ime:zvuk`; statički član se slobodno koristi i u nestatičkoj metodi. `Owner` pamti `vector<Dog*>`: `add(Dog& d)` sprema adresu psa (main zove `o1.add(*dog)`), a `barking() const` za svakog psa poziva `bark()`. `Owner` nije vlasnik memorije - pse stvara i briše `main` - pa nema destruktora s `delete` niti treba pravilo tri; kopija vlasnika smije dijeliti iste pokazivače.
+
 **Rješenje** — datoteka `01_Klase/K12_dog_owner_static.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak K12 - Dog i Owner (staticka varijabla)   (Klase, zadatak 12)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: staticki clan klase, definicija statickog clana izvan klase,
 //          defaultni argument konstruktora, referenca kao parametar,
 //          vector pokazivaca (bez vlasnistva), zadani main bez izmjena
@@ -2170,13 +2359,34 @@ for(auto dog : v) delete dog;
 }
 ```
 
+**Ispis programa**
+
+```text
+Kira:vau-vau
+Remi:vau-vau
+Lea:vau-vau
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboraviti definiciju statičkog člana izvan klase (`const string Dog::zvuk = ...`) - program se prevodi, ali linker javi "undefined reference". U rješenju je definicija odmah ispod klase.
+- Konstruktor bez defaultnog argumenta za godine: `new Dog("Kira", "Wheaten Terrier")` se ne bi preveo. Rješenje ima `int godine = 0`.
+- `add` koji prima `Dog` po vrijednosti ili `Dog*` - zadani main šalje `*dog`, dakle referencu; rješenje ima `add(Dog& d)` i sprema `&d`.
+- Pisati `delete` u destruktoru klase `Owner` - pse već briše main, pa bi to bilo dvostruko brisanje. Owner samo koristi pse i ne posjeduje ih.
+- Izostavljanje `const` na `bark()` i `barking()` iako ne mijenjaju objekt.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne kaže koja je defaultna vrijednost godina - uzeto 0 ("nepoznato"). Owner sprema pokazivače (a ne kopije) na pse, što znači da barking() treba pozvati dok psi postoje - u zadanom mainu je to zadovoljeno. Zadani main korišten doslovno.
+
 ---
 
 <a id="k13"></a>
 
-### K13 · GeoPoint  <span class="badge d0">? </span>
+### K13 · GeoPoint  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Klase, 13.) · **Težina:** ? 
+**Zadatak** (Klase, 13.) · **Težina:** ★★☆ srednje
+ — Jedna klasa s nekoliko operatora usporedbe i binarnim operatorom- koji vraća double; glavna zamka je pretvoriti (dužina, 'E'/'W') u predznačeni broj i pravilno protumačiti "manja je ona koja je istočnije".
 
 <blockquote markdown="1">
 
@@ -2200,12 +2410,18 @@ int main() {
 
 </blockquote>
 
+**Ključni pojmovi:** predznačena geografska dužina (E+/W-), operator==, operator<, operator>, operator- koji vraća double, const metode, iznimka u konstruktoru (invalid_argument)
+
+**Ideja rješenja**
+
+`GeoPoint` čuva širinu, dužinu i dvije oznake (`'N'/'S'`, `'E'/'W'`); konstruktor baca `std::invalid_argument` za neispravnu oznaku. Ključna odluka: pomoćne `const` metode `signedLatitude()` i `signedLongitude()` pretvaraju par (vrijednost, oznaka) u **predznačeni broj** — `E` pozitivno, `W` negativno (isto `N`/`S`). Tako sve točke leže na istoj brojevnoj osi i usporedbe su jednostavne: `16.44 E -> +16.44`, `74.01 W -> -74.01`. `operator==` uspoređuje predznačene dužine (točke su jednake ako imaju istu dužinu; širina se ne gleda). Tekst kaže "manja je ona koja je istočnije", pa je `a < b` istina kad `a` ima **veću** predznačenu dužinu — obrnuto od intuicije, ali doslovno po zadatku. `operator>` se izvodi iz `<` zamjenom operanada (`other < *this`), tako da je pravilo zapisano na jednom mjestu. `operator-` vraća `double` (razliku predznačenih dužina u stupnjevima), jer razlika dviju točaka nije točka; može biti i negativna. Iznad `main`-a je u komentaru objašnjen očekivani ispis: `Ne`, `Ne`, `Ne`, `90.4462`, `15.6244`.
+
 **Rješenje** — datoteka `01_Klase/K13_geopoint.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak K13 - GeoPoint   (Klase, zadatak 13)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: klasa, konstruktor s validacijom (invalid_argument),
 //          predznacena geografska duzina, operatori ==, <, >,
 //          binarni operator- koji vraca double, const metode
@@ -2287,13 +2503,36 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Ne
+Ne
+Ne
+Split - New York: 90.4462
+Buenos Airesa - New York: 15.6244
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Uspoređivati samo brojčanu dužinu bez oznake polutke: 16.44 E i 74.01 W tada se gledaju kao 16.44 < 74.01, što nema geografskog smisla; rješenje sve svodi na predznačene vrijednosti.
+- Napisati `operator<` "intuitivno" (manja = manja predznačena dužina, tj. zapadnija): zadatak izričito kaže da je manja ona koja je istočnije, pa je usporedba obrnuta (`>` na predznačenim dužinama).
+- `operator-` koji vraća `GeoPoint` umjesto `double`: `cout << split - newYork` onda traži `operator<<` za točku, a rezultat nije smislena točka.
+- Zaboraviti `const` na operatorima usporedbe i `operator-`: metode ne mijenjaju objekt, a bez `const` ne rade nad `const` objektima.
+- Izvoditi `operator>` neovisno o `<` (dupla logika, lako se razjedini); rješenje ga svodi na `other < *this`.
+
+**Napomene uz tekst zadatka**
+
+"Manja je ona koja je istočnije" protumačeno doslovno (i prema uputi voditelja): `a < b` ako je `a` istočnije. Zato sva tri pitanja u zadanom main-u daju `Ne`; s intuitivnim poretkom (zapadnije = manje) ispis bi bio `Ne, Da, Da`. Predznak: E/N pozitivno, W/S negativno. Zadani main je doslovan, pa iznimka iz konstruktora (neispravna oznaka) nije demonstrirana; tipfeler "Buenos Airesa" u ispisu ostavljen kako piše u zadatku.
+
 ---
 
 <a id="k14"></a>
 
-### K14 · Pet / Dog / Cat / Owner  <span class="badge d0">? </span>
+### K14 · Pet / Dog / Cat / Owner  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Klase, 14.) · **Težina:** ? 
+**Zadatak** (Klase, 14.) · **Težina:** ★★☆ srednje
+ — Hijerarhija klasa s apstraktnom bazom, čisto virtualnom funkcijom, virtualnim destruktorom i polimorfnim pozivom preko Pet*; klasičan Animal/Dog/Cat obrazac srednje težine.
 
 <blockquote markdown="1">
 
@@ -2320,12 +2559,18 @@ int main()
 
 </blockquote>
 
+**Ključni pojmovi:** nasljeđivanje, apstraktna klasa (čisto virtualna funkcija), polimorfizam preko pokazivača na bazu, virtualni destruktor, override, poziv konstruktora bazne klase
+
+**Ideja rješenja**
+
+Bazna klasa `Pet` sadrži ono što je zajedničko svim ljubimcima: `ime` i `pasminu` (protected) te getter `getIme()`. Funkcija `virtual string sound() const = 0;` je čisto virtualna - "općeniti ljubimac" ne zna kako se glasa - pa je `Pet` apstraktna klasa i ne može se instancirati. `Dog` i `Cat` izvode se iz `Pet`, zajednički dio predaju konstruktoru bazne klase u listi inicijalizacije (`: Pet(ime, pasmina)`), a svaka čuva svoj zvuk (`lavez` / `mijauk`) i vraća ga u `sound() const override`. `Pet` ima `virtual ~Pet() = default;` jer main briše objekte kroz `Pet*` (`delete pet`) - bez virtualnog destruktora ponašanje je nedefinirano i destruktor izvedene klase se ne bi pozvao. `Owner` pamti `vector<Pet*>`; `add(Pet& p)` prima referencu na baznu klasu pa radi za svaku izvedenu, a `sounds() const` za svakog ljubimca ispisuje `ime:zvuk`, pri čemu je `p->sound()` virtualni poziv koji izvršava verziju iz Dog-a ili Cat-a. Owner nije vlasnik memorije, pa nema destruktora s `delete`.
+
 **Rješenje** — datoteka `01_Klase/K14_pet_owner.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak K14 - Pet / Dog / Cat / Owner   (Klase, zadatak 14)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: nasljedjivanje, apstraktna klasa (cisto virtualna funkcija),
 //          polimorfizam preko Pet*, virtualni destruktor, override,
 //          pozivanje konstruktora bazne klase, vector pokazivaca,
@@ -2425,13 +2670,34 @@ for(auto pet : v) delete pet;
 }
 ```
 
+**Ispis programa**
+
+```text
+Kira:vau
+Kiki:mjau
+Leas:vau-vau
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboraviti virtualni destruktor u `Pet` - `delete pet` kroz `Pet*` je tada nedefinirano ponašanje; rješenje ima `virtual ~Pet() = default;`.
+- Spremati ljubimce u `vector<Pet>` (kopije) - ne prevodi se jer je `Pet` apstraktna, a i kad bi se moglo, došlo bi do slicinga; rješenje sprema `Pet*`.
+- `sound()` deklarirati bez `virtual` (ili s drugačijim potpisom u izvedenoj klasi, npr. bez `const`) - poziv kroz `Pet*` tada ne bi bio polimorfan; `override` u rješenju tjera prevodioca da to provjeri.
+- Ne proslijediti ime i pasminu konstruktoru bazne klase u listi inicijalizacije - `Pet` nema defaultni konstruktor pa se to ne bi prevelo.
+- Brisati ljubimce u destruktoru klase `Owner` - main ih već briše, pa bi to bilo dvostruko brisanje.
+
+**Napomene uz tekst zadatka**
+
+U zadanom kodu piše `new Dog("Leas", ...)`, a očekivani ispis kaže `Lea:vau-vau`. Prema uputi main je zadržan doslovno (ispisuje `Leas:vau-vau`) i označen komentarom NAPOMENA. Zvuk je spremljen u izvedenim klasama (`lavez` u Dog, `mijauk` u Cat), a ne u bazi, kako bi čisto virtualna `sound()` bila zaista potrebna; jednako je ispravno spremiti zvuk kao protected član u `Pet` i u Dog/Cat samo ga vraćati.
+
 ---
 
 <a id="k15"></a>
 
-### K15 · Vozilo (usporedba po registraciji)  <span class="badge d0">? </span>
+### K15 · Vozilo (usporedba po registraciji)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Klase, 15.) · **Težina:** ? 
+**Zadatak** (Klase, 15.) · **Težina:** ★★☆ srednje
+ — Vise operatora usporedbe s dvorazinskim kriterijem (znak pa broj) i parsiranje registracije iz stringa uz validaciju i iznimku; sama klasa je jednostavna.
 
 <blockquote markdown="1">
 
@@ -2439,15 +2705,26 @@ Napišite klasu Vozilo koja predstavlja vozilo s atributima za marku, model, reg
 
 </blockquote>
 
+**Ključni pojmovi:** operatori usporedbe kao friend funkcije, parsiranje stringa (find, substr, stoi), validacija u konstruktoru + invalid_argument (out_of_range iz stoi pretvoren u invalid_argument), std::min_element / std::max_element, operator<<
+
+**Ideja rješenja**
+
+Klasa `Vozilo` cuva marku, model i cijelu registraciju, ali u konstruktoru odmah rastavi zapis `ST-broj-znak` na privatne clanove `broj` (int) i `znak` (string) pomocu staticke pomocne funkcije `rastavi` (`find` dviju crtica, `substr`, provjera da su izmedju znamenke, `stoi`). Neispravan oblik baca `invalid_argument`, pa objekt s losom registracijom uopce ne moze nastati. Poziv `stoi` je omotan u try/catch: ako broj ne stane u `int`, `stoi` baca `out_of_range`, a mi ga pretvaramo u `invalid_argument` s porukom "prevelik broj" da konstruktor UVIJEK baca istu vrstu iznimke i da je pozivatelj moze uhvatiti jednim catch-om. Parsiranje se radi jednom, a ne pri svakoj usporedbi.
+
+`operator<` znaci "lijevo vozilo je starije": prvo usporedjuje `znak` leksikografski (`string::operator<`), a kod jednakih znakova usporedjuje `broj`. `operator==` je isti znak i isti broj. Svi ostali operatori (`!=`, `>`, `<=`, `>=`) izvedeni su iz `<` i `==` (`a > b` je `b < a`, `a <= b` je `!(b < a)` ...), pa je logika na jednom mjestu. Operatori su `friend` funkcije s `const Vozilo&` parametrima jer su simetricni i trebaju privatne clanove.
+
+U `main`-u se vektor vozila ispisuje, a najstarije/najnovije nalazi `std::min_element` / `std::max_element` koji koriste nas `operator<`. Demonstriraju se i ostali operatori te oba puta iznimke: krivi prefiks (`ZG-123-A`) i prevelik broj (`ST-99999999999-A`), oba uhvacena kao `invalid_argument`.
+
 **Rješenje** — datoteka `01_Klase/K15_vozilo_registracija.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak K15 - Vozilo (usporedba po registraciji)   (Klase, zadatak 15)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: operatori usporedbe (<, >, <=, >=, ==, !=) kao friend funkcije,
 //          parsiranje stringa (find, substr, stoi), validacija u konstruktoru
-//          + iznimka, std::min_element / std::max_element, operator<<
+//          + iznimka (i out_of_range iz stoi -> invalid_argument),
+//          std::min_element / std::max_element, operator<<
 // ------------------------------------------------------------
 // Klasa Vozilo ima marku, model i registraciju oblika "ST-broj-znak".
 // Vozilo je "starije" ako mu je znak leksikografski ispred znaka drugog
@@ -2486,7 +2763,14 @@ private:
             if (!isdigit(static_cast<unsigned char>(c)))
                 throw invalid_argument("Neispravna registracija: " + reg);
 
-        broj = stoi(brojStr);
+        // stoi baca out_of_range ako broj ne stane u int (npr. "99999999999");
+        // pretvaramo ga u invalid_argument da konstruktor UVIJEK baca istu
+        // vrstu iznimke i da je pozivatelj moze uhvatiti jednim catch-om.
+        try {
+            broj = stoi(brojStr);
+        } catch (const out_of_range&) {
+            throw invalid_argument("Neispravna registracija (prevelik broj): " + reg);
+        }
         znak = reg.substr(p2 + 1);
     }
 
@@ -2564,17 +2848,58 @@ int main() {
         cout << "Greska: " << e.what() << endl;
     }
 
+    // broj koji ne stane u int -> takodjer invalid_argument (a ne out_of_range)
+    try {
+        Vozilo prevelik("Fiat", "Tipo", "ST-99999999999-A");
+        cout << "Stvoreno: " << prevelik << endl;
+    } catch (const invalid_argument& e) {
+        cout << "Greska: " << e.what() << endl;
+    }
+
     return 0;
 }
 ```
+
+**Ispis programa**
+
+```text
+Vozila:
+  Opel Astra (ST-1234-A)
+  Volkswagen Golf (ST-987-B)
+  Renault Clio (ST-5555-A)
+  Skoda Octavia (ST-12-C)
+  Toyota Yaris (ST-4321-B)
+Najstarije vozilo: Opel Astra (ST-1234-A)
+Najnovije vozilo:  Skoda Octavia (ST-12-C)
+ST-1234-A < ST-5555-A : true
+ST-987-B > ST-1234-A : true
+ST-12-C >= ST-4321-B : true
+ST-1234-A == ST-1234-A : true
+Greska: Neispravna registracija: ZG-123-A
+Greska: Neispravna registracija (prevelik broj): ST-99999999999-A
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Usporedjivati cijeli string registracije (`"ST-987-B" < "ST-1234-A"` leksikografski daje krivi rezultat jer se brojevi usporedjuju kao tekst) - rjesenje izdvaja broj kao `int` i znak posebno.
+- Zaboraviti drugi kriterij (broj) kad su znakovi jednaki, ili ga primijeniti u krivom redoslijedu - prvo znak, tek onda broj.
+- Pisati svaki operator zasebno s vlastitom logikom pa se oni razilaze - ovdje se `>`, `<=`, `>=`, `!=` izvode iz `<` i `==`.
+- Ne validirati oblik registracije: `stoi` na necemu sto nije broj baca iznimku s nerazumljivom porukom - konstruktor provjerava prefiks `ST-`, dvije crtice i znamenke te baca `invalid_argument` s jasnom porukom.
+- Zaboraviti da `stoi` na prevelikom broju (npr. `99999999999`) baca `out_of_range`, a ne `invalid_argument`: `catch (const invalid_argument&)` ga ne bi uhvatio i program bi se srusio - rjesenje hvata `out_of_range` i ponovno baca `invalid_argument`.
+- Operatori kao ne-const clanovi ili parametri po vrijednosti - koristiti `const Vozilo&`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne kaze je li 'znak' jedno slovo ili vise; rjesenje uzima sve iza druge crtice kao string i usporedjuje ga leksikografski, sto pokriva oba slucaja. Odabrano je da se `operator<` cita kao 'starije od' (pa `min_element` daje najstarije). Jednakost (`==`) definirana je kao isti znak i isti broj (jednako stara vozila), a ne kao jednakost marke/modela. Prefiks 'ST-' se strogo provjerava (druge oznake grada bacaju iznimku). Reviewerova primjedba o `out_of_range` iz `stoi` bila je tocna i ispravljena je: konstruktor sada za svaki neispravan unos (ukljucujuci broj koji ne stane u int) baca iskljucivo `invalid_argument`.
 
 ---
 
 <a id="k16"></a>
 
-### K16 · Flight / InternationalFlight / DomesticFlight / Airport  <span class="badge d0">? </span>
+### K16 · Flight / InternationalFlight / DomesticFlight / Airport  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Klase, 16.) · **Težina:** ? 
+**Zadatak** (Klase, 16.) · **Težina:** ★★☆ srednje
+ — Hijerarhija s virtualnom funkcijom i klasa koja posjeduje dinamički alocirane objekte (destruktor, zabrana kopiranja); zadani main mora raditi bez izmjena, ali je sama logika (zbroj putnici × minute) jednostavna.
 
 <blockquote markdown="1">
 
@@ -2600,12 +2925,20 @@ int main() {
 
 </blockquote>
 
+**Ključni pojmovi:** nasljeđivanje, apstraktna bazna klasa (pure virtual), virtualni destruktor, polimorfizam preko vector<Flight*>, vlasništvo nad memorijom: destruktor + deleted copy (rule of three)
+
+**Ideja rješenja**
+
+Bazna klasa `Flight` čuva oznaku, broj putnika, trajanje (`double`, jer main daje 2.5) i terminal, ima gettere, **virtualni destruktor** (jer se letovi brišu preko `Flight*`) i čistu virtualnu funkciju `customsProcessingTime()` koja vraća ukupne minute carinske kontrole za sve putnike tog leta. `DomesticFlight` samo prosljeđuje parametre baznom konstruktoru i vraća 0 (nema carine). `InternationalFlight` dodaje `customsMinutesPerPassenger` i vraća `getPassengers() * customsMinutesPerPassenger`.
+
+`Airport` čuva datum i `vector<Flight*>`; `addFlight` sprema pokazivač, a `calculateCustomsProcessingTime()` prolazi vektorom i zbraja virtualne pozive — domaći let doprinosi 0, međunarodni putnici × minute, što za zadani main daje 200·5 + 250·6 = 2500. Budući da je Airport *vlasnik* letova (komentar u main-u), destruktor ih briše, a kopirajući konstruktor i pridruživanje su `= delete` da plitka kopija ne bi dovela do dvostrukog `delete`-a. Zadani `main` je preuzet doslovno: on stvara letove s `new`, predaje ih luci i nikada ih sam ne briše.
+
 **Rješenje** — datoteka `01_Klase/K16_flight_airport.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak K16 - Flight / InternationalFlight / DomesticFlight / Airport   (Klase, zadatak 16)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: nasljedjivanje, apstraktna bazna klasa (pure virtual), virtualni
 //          destruktor, polimorfizam preko vector<Flight*>, klasa koja
 //          posjeduje dinamicke objekte (destruktor + zabranjeno kopiranje)
@@ -2731,13 +3064,32 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Date 2024-02-14: 2500 minutes.
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboraviti `virtual ~Flight()` — brisanje `InternationalFlight` objekta preko `Flight*` bilo bi nedefinirano ponašanje (destruktor izvedene klase se ne bi pozvao).
+- Ne obrisati letove nigdje (curenje memorije) ili ih brisati i u main-u i u Airportu (dvostruki delete) — vlasništvo je jasno na Airportu, main to eksplicitno kaže.
+- Ostaviti generirano kopiranje klase `Airport` koja drži sirove pokazivače — kopija bi dijelila iste letove; rješenje briše kopirajući konstruktor i `operator=`.
+- Računati carinu bez virtualne funkcije (npr. `dynamic_cast` u petlji ili zastavica 'isInternational') — polimorfizam s `customsProcessingTime()` je čišći i proširiv.
+- Deklarirati `getDate()`/`calculateCustomsProcessingTime()` kao ne-const metode ili vraćati `string` po vrijednosti bez potrebe — ovdje su `const` i vraćaju `const string&`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ima gramatičkih pogrešaka ('Svi letovi oznaku leta', 'putnih', 'iz njih izvedite'), ali je smisao jasan. Nije rečeno je li `Flight` apstraktna — odabrana je čista virtualna `customsProcessingTime()` (let je uvijek ili domaći ili međunarodni), pa `DomesticFlight` eksplicitno vraća 0. Vrijeme po putniku i rezultat su cijeli brojevi minuta (u main-u su 5 i 6), trajanje leta je `double` zbog 2.5. Zadani main je preuzet doslovno, bez izmjena.
+
 ---
 
 <a id="k17"></a>
 
-### K17 · StudentManager  <span class="badge d0">? </span>
+### K17 · StudentManager  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Klase, 17.) · **Težina:** ? 
+**Zadatak** (Klase, 17.) · **Težina:** ★☆☆ lako
+ — Jedna klasa koja upravlja vectorom jednostavnih zapisa: dodavanje, brisanje po ID-u (find_if + erase) i prosjek. Nema složene semantike ni zadanog main-a; jedini rubni slučajevi su duplikat ID-a, nepostojeći ID i student bez ocjena.
 
 <blockquote markdown="1">
 
@@ -2745,12 +3097,18 @@ Napišite C++ klasu nazvanu StudentManager koja koristi std::vector za pohranu p
 
 </blockquote>
 
+**Ključni pojmovi:** klasa koja upravlja std::vector, struct kao zapis (ID, ime, vector<double>), std::find_if + lambda, erase preko iteratora, iznimke (invalid_argument), const metode i const_iterator
+
+**Ideja rješenja**
+
+Zapis o studentu je običan `struct Student { int id; string ime; vector<double> ocjene; }` s metodom `prosjek()` koja vraća 0.0 ako nema ocjena (inače bi dijelili s nulom). Klasa `StudentManager` drži `vector<Student>` i privatnu pomoćnu funkciju `nadji(int id)` koja preko `find_if` s lambdom vraća iterator na studenta (ili `end()`); postoji const i ne-const verzija jer je trebaju i const metode (`averageGrade`) i metode koje brišu (`removeStudent`). `addStudent(id, ime, ocjene = {})` prvo provjerava da ID nije zauzet pa radi `push_back(Student{...})`; ocjene su opcionalne preko default argumenta. `removeStudent(id)` briše zapis s `studenti.erase(it)`, a nepostojeći ID javlja iznimkom `invalid_argument`. `averageGrade(id)` vraća prosjek jednog studenta, a `printAverages()` ispisuje prosjek za SVAKOG studenta (ili tekst "nema ocjena"). Formatiranje `fixed << setprecision(2)` postavlja se jednom u `main`, a ne unutar metode, da metoda ne mijenja stanje `cout`-a kao nuspojavu. `main` demonstrira sve: dodavanje, ispis prosjeka, uklanjanje, te tri greške uhvaćene s `try/catch`.
+
 **Rješenje** — datoteka `01_Klase/K17_student_manager.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak K17 - StudentManager   (Klase, zadatak 17)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: klasa koja upravlja vectorom zapisa, struct kao zapis,
 //          vector<double> u zapisu, find_if + lambda, erase preko
 //          iteratora, iznimke (invalid_argument), const metode
@@ -2831,7 +3189,6 @@ public:
 
     // Prosjecna ocjena za SVAKOG studenta - ispis u obliku tablice.
     void printAverages() const {
-        cout << fixed << setprecision(2);
         for (const Student& s : studenti) {
             cout << "  ID " << s.id << " - " << left << setw(8) << s.ime << right;
             if (s.ocjene.empty())
@@ -2846,6 +3203,8 @@ public:
 
 int main()
 {
+    cout << fixed << setprecision(2);   // svi prosjeci na 2 decimale
+
     StudentManager sm;
 
     // dodavanje studenata
@@ -2886,13 +3245,46 @@ int main()
 }
 ```
 
+**Ispis programa**
+
+```text
+Studenti (4) i prosjeci:
+  ID 1 - Ana      prosjek: 4.67
+  ID 2 - Marko    prosjek: 3.00
+  ID 3 - Ivana    prosjek: 4.00
+  ID 4 - Petar    prosjek: nema ocjena
+Prosjek studenta 2: 3.00
+
+Nakon uklanjanja studenta 2 (3 studenata):
+  ID 1 - Ana      prosjek: 4.67
+  ID 3 - Ivana    prosjek: 4.00
+  ID 4 - Petar    prosjek: nema ocjena
+
+Greska: student s ID-om 2 ne postoji
+Greska: student s ID-om 1 vec postoji
+Greska: student s ID-om 99 ne postoji
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Dijeljenje s nulom za studenta bez ocjena: `prosjek()` prvo provjerava `ocjene.empty()`.
+- Brisanje iz vectora unutar range-for petlje (poništeni iteratori): rješenje traži iterator s `find_if` pa ga briše s `erase(it)` izvan petlje.
+- Tiho ignoriranje grešaka (nepostojeći ID, duplikat ID): rješenje baca `invalid_argument` s porukom, a `main` ih hvata.
+- Zaboravljeni `const` na metodama koje ne mijenjaju objekt (`averageGrade`, `printAverages`, `size`) — zato i const verzija pomoćne `nadji`.
+- Kopiranje vectora ocjena po vrijednosti u parametru: koristi se `const vector<double>&`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne daje main ni točna imena metoda; izabrana su engleska imena u skladu s engleskim imenom klase (`addStudent`, `removeStudent`, `averageGrade`, `printAverages`). Za studenta bez ocjena prosjek se ne računa (ispis "nema ocjena", `prosjek()` vraća 0.0). Duplikat ID-a i nepostojeći ID tretiraju se kao greške (iznimke), što zadatak ne propisuje izričito. Napomena: WIP commit 9699bd8 (napravio ga je orkestrator, ne ja) uhvatio je prvi nacrt; konačna verzija na disku razlikuje se samo po tome da se `fixed/setprecision` postavlja u `main` umjesto u `printAverages`.
+
 ---
 
 <a id="k18"></a>
 
-### K18 · Employee / FullTimeEmployee / PartTimeEmployee  <span class="badge d0">? </span>
+### K18 · Employee / FullTimeEmployee / PartTimeEmployee  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Klase, 18.) · **Težina:** ? 
+**Zadatak** (Klase, 18.) · **Težina:** ★★☆ srednje
+ — Hijerarhija s apstraktnom baznom klasom, dvije izvedene klase s različitim formulama za plaću i polimorfni prolazak kroz vector<Employee*> uz virtualni destruktor i ručno brisanje — tipičan Animal/Dog/Cat obrazac srednje težine.
 
 <blockquote markdown="1">
 
@@ -2900,12 +3292,18 @@ Kreirajte hijerarhiju klasa za različite tipove zaposlenika u poduzeću. Počni
 
 </blockquote>
 
+**Ključni pojmovi:** nasljeđivanje, apstraktna klasa (čisto virtualna funkcija), polimorfizam preko vector<Employee*>, virtualni destruktor, override i poziv Employee::displayInfo() iz izvedene, iznimke u konstruktoru
+
+**Ideja rješenja**
+
+Bazna klasa `Employee` čuva `ime` i `id` (protected, da ih izvedene klase mogu čitati) i deklarira `virtual double calculateSalary() const = 0` — čisto virtualnu, jer "opći zaposlenik" nema formulu za plaću; time je `Employee` apstraktna i ne može se stvoriti sam. `displayInfo()` je virtualna i ispisuje zajednički dio (ID, ime), a izvedene je klase nadjačavaju, pozivaju `Employee::displayInfo()` i dodaju svoje podatke. Destruktor je `virtual ~Employee() = default` jer se objekti brišu kroz `Employee*`, pa se mora pozvati destruktor stvarne klase. `FullTimeEmployee` ima fiksnu mjesečnu plaću (`calculateSalary()` je vraća), a `PartTimeEmployee` ima radne sate i satnicu (`calculateSalary()` vraća `radniSati * satnica`); oba konstruktora bacaju `invalid_argument` za negativne vrijednosti. U `main`-u se `vector<Employee*>` puni s `new FullTimeEmployee(...)` i `new PartTimeEmployee(...)`, a u petlji `e->displayInfo()` i `e->calculateSalary()` polimorfno biraju verziju prave klase — bez ikakve provjere tipa; usput se zbraja ukupni trošak. Na kraju se svaki objekt briše s `delete` (rubni slučaj s negativnim satima uhvaćen je u `try/catch`).
+
 **Rješenje** — datoteka `01_Klase/K18_employee_hierarchy.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak K18 - Employee / FullTimeEmployee / PartTimeEmployee   (Klase, zadatak 18)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: nasljedjivanje, apstraktna klasa (cisto virtualna funkcija),
 //          polimorfizam preko vector<Employee*>, virtualni destruktor,
 //          override, poziv metode bazne klase iz izvedene, iznimke
@@ -3038,13 +3436,41 @@ int main()
 }
 ```
 
+**Ispis programa**
+
+```text
+[Stalni]    ID: 1, ime: Ana Anic, fiksna placa: 1500.00
+            Placa: 1500.00 EUR
+[Honorarni] ID: 2, ime: Marko Maric, sati: 80.00, satnica: 12.50
+            Placa: 1000.00 EUR
+[Stalni]    ID: 3, ime: Ivana Ivic, fiksna placa: 2100.00
+            Placa: 2100.00 EUR
+[Honorarni] ID: 4, ime: Petar Peric, sati: 40.00, satnica: 15.00
+            Placa: 600.00 EUR
+Ukupni trosak placa: 5200.00 EUR
+Greska: radni sati i satnica ne mogu biti negativni
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboravljen `virtual` destruktor u baznoj klasi → `delete e` kroz `Employee*` ne bi pozvao destruktor izvedene klase (nedefinirano ponašanje); rješenje ima `virtual ~Employee() = default`.
+- `vector<Employee>` umjesto `vector<Employee*>`: ne prevodi se (apstraktna klasa), a i kopiranje bi "odrezalo" izvedeni dio (slicing).
+- Ispuštanje `const` u `calculateSalary() const override` u izvedenoj klasi → to nije nadjačavanje nego nova funkcija; `override` to odmah otkrije kao grešku.
+- Ponavljanje ispisa ID-a i imena u svakoj izvedenoj klasi umjesto poziva `Employee::displayInfo()`.
+- Zaboravljeni `delete` za svaki `new` (curenje memorije); provjereno s AddressSanitizerom.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne daje main ni sučelje. "Bazna klasa koja može izračunati plaću" protumačeno je kao virtualno sučelje `calculateSalary()` koje je u bazi čisto virtualno (baza nema smislenu formulu), a `displayInfo()` je virtualna s baznom implementacijom koju izvedene klase proširuju. Korišteni su sirovi pokazivači s ručnim `delete` jer zadatak izričito traži "vector pokazivača na baznu klasu" (u praksi bi se koristio `unique_ptr`). Validacija negativnih sati/satnice/plaće dodana je kao rubni slučaj koji zadatak ne spominje.
+
 ---
 
 <a id="k19"></a>
 
-### K19 · ResourceManager (RAII, unique_ptr)  <span class="badge d0">? </span>
+### K19 · ResourceManager (RAII, unique_ptr)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Klase, 19.) · **Težina:** ? 
+**Zadatak** (Klase, 19.) · **Težina:** ★☆☆ lako
+ — Jedna klasa s jednim članom `unique_ptr<int[]>` koji sam oslobađa memoriju; jedini dodatak su move konstruktor/operator= i razlika oblih i vitičastih zagrada kod konstruktora.
 
 <blockquote markdown="1">
 
@@ -3052,17 +3478,184 @@ Kreirajte C++ klasu nazvanu ResourceManager koja upravlja dinamičkom memorijom 
 
 </blockquote>
 
+**Ključni pojmovi:** RAII, std::unique_ptr<int[]>, zabranjeno kopiranje (= delete), move semantika, initializer_list, doseg (scope) i destruktor
+
+**Ideja rješenja**
+
+Klasa `ResourceManager` drži niz kao `unique_ptr<int[]> podaci` i `size_t n`. Konstruktor zauzima memoriju (`new int[velicina]`) i puni je početnom vrijednošću — to je RAII: resurs se zauzima u trenutku stvaranja objekta. Drugi konstruktor prima `initializer_list<int>` pa se objekt može stvoriti kao `ResourceManager b{3, 1, 4, 1, 5}`. Destruktor **ne zove** `delete[]` — `unique_ptr<int[]>` to napravi sam kad se uništi kao član (i zna da mora zvati `delete[]`, a ne `delete`); tijelo destruktora samo ispisuje poruku da se u izlazu vidi trenutak oslobađanja pri izlasku iz bloka. Kopiranje je eksplicitno izbrisano (`= delete`) jer dva objekta ne smiju biti vlasnici istog niza, a napisani su ručni move konstruktor i move `operator=` (`noexcept`) koji prenose vlasništvo i postave `n = 0` u premještenom objektu. `print()` je `const`, a `set()` baca `out_of_range` za loš indeks; `main` demonstrira blok-doseg, listu, move i uhvaćenu iznimku.
+
 **Rješenje** — datoteka `01_Klase/K19_resource_manager_unique_ptr.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak K19 - ResourceManager (RAII, unique_ptr)   (Klase, zadatak 19)
+// Tezina: * (lako)
+// Pojmovi: RAII, std::unique_ptr<int[]>, zabranjeno kopiranje (= delete),
+//          move konstruktor i move operator=, initializer_list, doseg (scope)
+// ------------------------------------------------------------
+// Klasa ResourceManager upravlja dinamickim nizom cijelih brojeva preko
+// std::unique_ptr<int[]>. Memorija se zauzima u konstruktoru i sama se
+// oslobadja kad objekt izadje iz dosega (RAII) - destruktor ne mora
+// zvati delete[]. Kopiranje je zabranjeno (unique_ptr ima jednog
+// vlasnika), a vlasnistvo se moze prenijeti move semantikom.
+// ============================================================
+#include <iostream>
+#include <memory>
+#include <initializer_list>
+#include <stdexcept>
+#include <utility>
+#include <cstddef>
+
+using namespace std;
+
+class ResourceManager {
+    unique_ptr<int[]> podaci;   // unique_ptr<int[]> pri unistenju zove delete[], ne delete
+    size_t n;
+
+public:
+    // Konstruktor: zauzimanje resursa = inicijalizacija objekta (RAII).
+    // Svi elementi dobiju pocetnu vrijednost (default 0).
+    explicit ResourceManager(size_t velicina, int pocetna = 0)
+        : podaci(new int[velicina]), n(velicina) {
+        for (size_t i = 0; i < n; ++i) podaci[i] = pocetna;
+        cout << "Konstruktor: zauzet niz od " << n << " elemenata" << endl;
+    }
+
+    // Konstruktor iz liste vrijednosti: ResourceManager r{3, 1, 4};
+    ResourceManager(initializer_list<int> lista)
+        : podaci(new int[lista.size()]), n(lista.size()) {
+        size_t i = 0;
+        for (int v : lista) podaci[i++] = v;
+        cout << "Konstruktor: zauzet niz od " << n << " elemenata (iz liste)" << endl;
+    }
+
+    // Destruktor: NE zove delete[] - unique_ptr to napravi sam kad se
+    // unisti kao clan. Tijelo sluzi samo da u ispisu vidimo TRENUTAK
+    // oslobadjanja (izlazak iz dosega).
+    ~ResourceManager() {
+        if (podaci)
+            cout << "Destruktor: unique_ptr oslobadja niz od " << n << " elemenata" << endl;
+        else
+            cout << "Destruktor: objekt je prazan (premjesten), nema sto osloboditi" << endl;
+    }
+
+    // Kopiranje je zabranjeno: dva objekta ne smiju biti vlasnici istog
+    // niza (dvostruki delete[]). unique_ptr bi to ionako zabranio, ali
+    // = delete daje jasnu poruku prevoditelja ako netko pokusa kopirati.
+    ResourceManager(const ResourceManager&) = delete;
+    ResourceManager& operator=(const ResourceManager&) = delete;
+
+    // Premjestanje (move): vlasnistvo prelazi na novi objekt, stari ostaje
+    // prazan (nullptr, n = 0). Pisemo ga rucno jer bi = default kopirao n,
+    // pa bi premjesteni objekt "mislio" da jos ima elemente.
+    // noexcept: premjestanje ne moze baciti iznimku (samo se prepisu pokazivaci).
+    ResourceManager(ResourceManager&& drugi) noexcept
+        : podaci(std::move(drugi.podaci)), n(drugi.n) {
+        drugi.n = 0;
+    }
+    ResourceManager& operator=(ResourceManager&& drugi) noexcept {
+        if (this != &drugi) {
+            podaci = std::move(drugi.podaci);   // stari niz ovog objekta ovdje se sam oslobadja
+            n = drugi.n;
+            drugi.n = 0;
+        }
+        return *this;
+    }
+
+    size_t size() const { return n; }
+
+    // Postavljanje elementa uz provjeru granica.
+    void set(size_t i, int vrijednost) {
+        if (i >= n) throw out_of_range("Indeks izvan granica niza");
+        podaci[i] = vrijednost;
+    }
+
+    // Prikaz sadrzaja niza; const jer ne mijenja objekt.
+    void print() const {
+        cout << "[";
+        for (size_t i = 0; i < n; ++i) cout << (i ? ", " : "") << podaci[i];
+        cout << "]" << endl;
+    }
+};
+
+int main() {
+    cout << "--- blok: objekt zivi samo unutar bloka ---" << endl;
+    {
+        ResourceManager a(5, 7);   // OBLE zagrade: 5 elemenata, svi 7
+        a.set(0, 1);
+        a.set(4, 9);
+        cout << "a = "; a.print();
+    }   // a izlazi iz dosega -> destruktor -> unique_ptr zove delete[]
+    cout << "--- blok gotov, memorija je vec oslobodjena ---" << endl;
+
+    cout << "--- initializer_list i move ---" << endl;
+    ResourceManager b{3, 1, 4, 1, 5};   // VITICASTE zagrade: lista vrijednosti
+    cout << "b = "; b.print();
+
+    // ResourceManager c = b;           // GRESKA prevodjenja: kopiranje je izbrisano
+    ResourceManager c = std::move(b);   // vlasnistvo niza prelazi s b na c
+    cout << "c = "; c.print();
+    cout << "b nakon move: velicina " << b.size() << endl;
+
+    ResourceManager d(2);
+    d = std::move(c);   // d-ov stari niz od 2 elementa se oslobadja, d preuzima c-ov niz
+    cout << "d = "; d.print();
+
+    cout << "--- iznimka ---" << endl;
+    try {
+        d.set(10, 1);
+    } catch (const out_of_range& e) {
+        cout << "Greska: " << e.what() << endl;
+    }
+
+    cout << "--- kraj main: d, c, b se unistavaju obrnutim redom ---" << endl;
+    return 0;
+}
+```
+
+**Ispis programa**
+
+```text
+--- blok: objekt zivi samo unutar bloka ---
+Konstruktor: zauzet niz od 5 elemenata
+a = [1, 7, 7, 7, 9]
+Destruktor: unique_ptr oslobadja niz od 5 elemenata
+--- blok gotov, memorija je vec oslobodjena ---
+--- initializer_list i move ---
+Konstruktor: zauzet niz od 5 elemenata (iz liste)
+b = [3, 1, 4, 1, 5]
+c = [3, 1, 4, 1, 5]
+b nakon move: velicina 0
+Konstruktor: zauzet niz od 2 elemenata
+d = [3, 1, 4, 1, 5]
+--- iznimka ---
+Greska: Indeks izvan granica niza
+--- kraj main: d, c, b se unistavaju obrnutim redom ---
+Destruktor: unique_ptr oslobadja niz od 5 elemenata
+Destruktor: objekt je prazan (premjesten), nema sto osloboditi
+Destruktor: objekt je prazan (premjesten), nema sto osloboditi
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Pisanje `delete[] podaci.get()` ili `delete podaci` u destruktoru uz `unique_ptr` → dvostruko oslobađanje; rješenje: destruktor ne dira memoriju, pametni pokazivač to radi sam.
+- `unique_ptr<int>` umjesto `unique_ptr<int[]>` za niz → zvao bi se `delete` umjesto `delete[]` (nedefinirano ponašanje); u rješenju je `unique_ptr<int[]>`.
+- Čim se napiše vlastiti destruktor, prevoditelj više ne generira implicitni move → `std::move(b)` bi pokušao kopirati i pao; rješenje eksplicitno definira move konstruktor i move `operator=`.
+- `ResourceManager a{5, 7}` s vitičastim zagradama poziva `initializer_list` konstruktor (niz {5, 7}), a ne konstruktor (veličina 5, vrijednost 7); u rješenju se za veličinu koriste oble zagrade uz komentar.
+- Move `= default` bi kopirao `n`, pa bi premješteni objekt "mislio" da još ima elemente; rješenje ručno postavlja `n = 0`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne zadaje main ni točan skup metoda; prema uputi voditelja dodani su konstruktor (veličina, početna vrijednost), konstruktor iz `initializer_list`, `set()` s provjerom granica, `size()` i `print()`, te je kopiranje izbrisano i implementiran move. Datoteka `brojevi.txt` u mapi nije potrebna za ovaj zadatak i ne koristi se.
 
 ---
 
 <a id="k20"></a>
 
-### K20 · ArrayManager (RAII, int*)  <span class="badge d0">? </span>
+### K20 · ArrayManager (RAII, int*)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Klase, 20.) · **Težina:** ? 
+**Zadatak** (Klase, 20.) · **Težina:** ★★☆ srednje
+ — Jedna klasa, ali sa sirovim `int*` mora ispravno implementirati cijelo pravilo tri (destruktor, kopirajući konstruktor, `operator=` s dubokom kopijom i zaštitom od samododjele), što je klasično mjesto grešaka na ispitu.
 
 <blockquote markdown="1">
 
@@ -3070,17 +3663,177 @@ Kreirajte C++ klasu ArrayManager koja upravlja dinamičkim nizom cijelih brojeva
 
 </blockquote>
 
+**Ključni pojmovi:** RAII, new[] / delete[], pravilo tri, duboka kopija, zaštita od samododjele, doseg (scope) i destruktor
+
+**Ideja rješenja**
+
+Klasa `ArrayManager` drži sirovi pokazivač `int* podaci` i veličinu `size_t n`. Konstruktor zauzima memoriju s `new int[velicina]` i odmah je puni početnom vrijednošću (poziv `fill`), a destruktor je oslobađa s `delete[]` — korisnik nikad ne zove `delete[]`, jer se destruktor automatski poziva na izlasku iz dosega (RAII). Budući da klasa sama oslobađa memoriju, po **pravilu tri** mora imati i vlastiti kopirajući konstruktor i `operator=` koji rade **duboku kopiju**: zauzmu novi niz i prepišu elemente. `operator=` prvo provjerava samododjelu (`this != &drugi`), zatim zauzima novi niz, kopira, i tek onda briše stari (ako `new` baci iznimku, objekt ostaje ispravan) te vraća `*this` radi ulančavanja. `fill(v)` puni cijeli niz, `set(i, v)` postavlja element uz `out_of_range`, `print()` je `const`. `main` pokazuje blok-doseg (destruktor se vidi na kraju bloka), neovisnost kopija (`c = b` pa `c.fill(9)` ne mijenja `b`), dodjelu i uhvaćenu iznimku.
+
 **Rješenje** — datoteka `01_Klase/K20_array_manager_raii.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak K20 - ArrayManager (RAII, int*)   (Klase, zadatak 20)
+// Tezina: ** (srednje)
+// Pojmovi: RAII, new[]/delete[], pravilo tri (destruktor, kopirajuci
+//          konstruktor, operator=), duboka kopija, samododjela, doseg (scope)
+// ------------------------------------------------------------
+// Klasa ArrayManager sama zauzima (new[]) i oslobadja (delete[]) niz
+// cijelih brojeva: konstruktor zauzima, destruktor oslobadja, pa
+// korisnik nikad ne zove delete[]. Jer klasa drzi sirovi pokazivac,
+// mora imati i kopirajuci konstruktor i operator= koji rade DUBOKU
+// kopiju (pravilo tri). fill() puni niz vrijednoscu, print() ispisuje.
+// ============================================================
+#include <iostream>
+#include <stdexcept>
+#include <cstddef>
+
+using namespace std;
+
+class ArrayManager {
+    int* podaci;   // sirovi pokazivac -> klasa je VLASNIK memorije
+    size_t n;
+
+public:
+    // Konstruktor: zauzimanje resursa (RAII). Niz se odmah puni pocetnom
+    // vrijednoscu da nikad ne sadrzi smece.
+    explicit ArrayManager(size_t velicina, int pocetna = 0)
+        : podaci(new int[velicina]), n(velicina) {
+        fill(pocetna);
+        cout << "Konstruktor: zauzet niz od " << n << " elemenata" << endl;
+    }
+
+    // Destruktor: oslobadjanje resursa. Poziva se automatski kad objekt
+    // izadje iz dosega - nema curenja memorije cak i ako korisnik zaboravi.
+    ~ArrayManager() {
+        cout << "Destruktor: delete[] niza od " << n << " elemenata" << endl;
+        delete[] podaci;   // delete[] jer je zauzeto s new[]
+    }
+
+    // PRAVILO TRI: cim imamo destruktor s delete[], trebamo i vlastito
+    // kopiranje. Defaultna kopija bi kopirala samo POKAZIVAC -> dva
+    // objekta dijele isti niz -> dvostruki delete[] i rusenje programa.
+    ArrayManager(const ArrayManager& drugi)
+        : podaci(new int[drugi.n]), n(drugi.n) {
+        for (size_t i = 0; i < n; ++i) podaci[i] = drugi.podaci[i];
+        cout << "Kopirajuci konstruktor: duboka kopija " << n << " elemenata" << endl;
+    }
+
+    ArrayManager& operator=(const ArrayManager& drugi) {
+        if (this != &drugi) {              // zastita od samododjele (a = a)
+            int* novi = new int[drugi.n];  // PRVO zauzmi novo (ako new baci iznimku, stari niz je netaknut)
+            for (size_t i = 0; i < drugi.n; ++i) novi[i] = drugi.podaci[i];
+            delete[] podaci;               // PA oslobodi staro
+            podaci = novi;
+            n = drugi.n;
+            cout << "operator=: duboka kopija " << n << " elemenata" << endl;
+        }
+        return *this;   // omogucuje ulancavanje a = b = c
+    }
+
+    size_t size() const { return n; }
+
+    // Popunjavanje cijelog niza jednom vrijednoscu.
+    void fill(int vrijednost) {
+        for (size_t i = 0; i < n; ++i) podaci[i] = vrijednost;
+    }
+
+    // Postavljanje jednog elementa uz provjeru granica.
+    void set(size_t i, int vrijednost) {
+        if (i >= n) throw out_of_range("Indeks izvan granica niza");
+        podaci[i] = vrijednost;
+    }
+
+    // Ispis niza; const jer ne mijenja objekt.
+    void print() const {
+        cout << "[";
+        for (size_t i = 0; i < n; ++i) cout << (i ? ", " : "") << podaci[i];
+        cout << "]" << endl;
+    }
+};
+
+int main() {
+    cout << "--- blok: objekt zivi samo unutar bloka ---" << endl;
+    {
+        ArrayManager a(5);
+        a.fill(7);
+        cout << "a nakon fill(7): "; a.print();
+        a.set(2, 42);
+        cout << "a nakon set(2, 42): "; a.print();
+    }   // a izlazi iz dosega -> destruktor -> delete[] (bez rucnog poziva)
+    cout << "--- blok gotov, memorija je vec oslobodjena ---" << endl;
+
+    cout << "--- kopiranje (pravilo tri) ---" << endl;
+    ArrayManager b(3, 1);
+    ArrayManager c = b;   // kopirajuci konstruktor - duboka kopija
+    c.fill(9);            // mijenja samo c, b ostaje netaknut
+    cout << "b = "; b.print();
+    cout << "c = "; c.print();
+
+    ArrayManager d(2);
+    d = b;                // operator= - d-ov stari niz se oslobadja, d dobiva kopiju b
+    d.set(0, 100);        // mijenja samo d
+    cout << "b = "; b.print();
+    cout << "d = "; d.print();
+
+    cout << "--- iznimka ---" << endl;
+    try {
+        d.set(5, 1);
+    } catch (const out_of_range& e) {
+        cout << "Greska: " << e.what() << endl;
+    }
+
+    cout << "--- kraj main: d, c, b se unistavaju obrnutim redom ---" << endl;
+    return 0;
+}
+```
+
+**Ispis programa**
+
+```text
+--- blok: objekt zivi samo unutar bloka ---
+Konstruktor: zauzet niz od 5 elemenata
+a nakon fill(7): [7, 7, 7, 7, 7]
+a nakon set(2, 42): [7, 7, 42, 7, 7]
+Destruktor: delete[] niza od 5 elemenata
+--- blok gotov, memorija je vec oslobodjena ---
+--- kopiranje (pravilo tri) ---
+Konstruktor: zauzet niz od 3 elemenata
+Kopirajuci konstruktor: duboka kopija 3 elemenata
+b = [1, 1, 1]
+c = [9, 9, 9]
+Konstruktor: zauzet niz od 2 elemenata
+operator=: duboka kopija 3 elemenata
+b = [1, 1, 1]
+d = [100, 1, 1]
+--- iznimka ---
+Greska: Indeks izvan granica niza
+--- kraj main: d, c, b se unistavaju obrnutim redom ---
+Destruktor: delete[] niza od 3 elemenata
+Destruktor: delete[] niza od 3 elemenata
+Destruktor: delete[] niza od 3 elemenata
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboravljeno pravilo tri: defaultna kopija kopira samo pokazivač, pa dva objekta dijele isti niz i na kraju dolazi do dvostrukog `delete[]`; rješenje ima kopirajući konstruktor i `operator=` s dubokom kopijom.
+- `delete` umjesto `delete[]` za niz zauzet s `new[]` → nedefinirano ponašanje; rješenje dosljedno koristi `delete[]`.
+- `operator=` bez provjere `this != &drugi`: kod `a = a` prvo bi se obrisao vlastiti niz pa čitalo iz oslobođene memorije; rješenje ima zaštitu i uz to zauzima novo prije brisanja starog.
+- `operator=` koji vraća `void` ili ne vraća `*this` → ne radi ulančavanje `a = b = c`.
+- Kopiranje u konstruktoru koje kopira i `n` ali ne zauzme novi niz (`podaci = drugi.podaci`) — plitka kopija skrivena u inicijalizacijskoj listi.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne zadaje main; napisan je vlastiti koji demonstrira sve tražene funkcije. Uz tražene `fill()` i `print()` dodani su `set()` s provjerom granica i `size()` da bi se moglo pokazati da su kopije neovisne. Veličina je `size_t` pa negativna veličina nije moguća. Datoteka `brojevi.txt` se ne koristi.
 
 ---
 
 <a id="k21"></a>
 
-### K21 · Rectangle / Manager (statička metoda)  <span class="badge d0">? </span>
+### K21 · Rectangle / Manager (statička metoda)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Klase, 21.) · **Težina:** ? 
+**Zadatak** (Klase, 21.) · **Težina:** ★☆☆ lako
+ — Dvije male klase i jedan koncept (statička metoda koja zbraja površine iz vektora pokazivača); zadani main je jednostavan i bez rubnih slučajeva.
 
 <blockquote markdown="1">
 
@@ -3102,9 +3855,99 @@ int main() {
 
 </blockquote>
 
+**Ključni pojmovi:** statička metoda, vector pokazivača (bez vlasništva), const referenca kao parametar, delegiranje, zadani main bez izmjena
+
+**Ideja rješenja**
+
+Klasa `Rectangle` ima privatne članove `visina` i `sirina` (redoslijed konstruktora prema tekstu: visina pa širina, tj. `Rectangle(3, 4)`), gettere i `const` metodu `area()` koja vraća `visina * sirina`. Ključni dio je **statička** metoda `static double total_area(const vector<Rectangle*>&)`: pripada klasi, a ne objektu, nema `this` i poziva se kao `Rectangle::total_area(v)`; ona prolazi vektorom pokazivača i zbraja `r->area()`. Vektor se prima po `const` referenci da se ne kopira, a elementi se čitaju kao `const Rectangle*`. Klasa `Manager` ima običnu (nestatičku, `const`) metodu `total_area` koja samo delegira posao statičkoj metodi — nestatička je zato što je zadani main zove preko objekta (`manager.total_area(rectangles)`). Pravokutnike stvara i briše main (`new` / `delete rect`), pa `Rectangle` i `Manager` nisu vlasnici i ne trebaju destruktor. Ispis je `Total area: 56` (12 + 30 + 14).
+
 **Rješenje** — datoteka `01_Klase/K21_rectangle_static.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak K21 - Rectangle / Manager (staticka metoda)   (Klase, zadatak 21)
+// Tezina: * (lako)
+// Pojmovi: staticka metoda, vector pokazivaca (bez vlasnistva),
+//          const referenca kao parametar, delegiranje, zadani main bez izmjena
+// ------------------------------------------------------------
+// Pravokutnik ima visinu i sirinu. Rectangle::total_area je STATICKA
+// metoda koja zbraja povrsine svih pravokutnika iz vektora pokazivaca.
+// Klasa Manager ima metodu total_area koja samo delegira posao toj
+// statickoj metodi. Zadani main mora raditi bez izmjena
+// (ocekivani ispis: "Total area: 56").
+// ============================================================
+#include <iostream>
+#include <vector>
+
+using namespace std;
+
+class Rectangle {
+    double visina;
+    double sirina;
+
+public:
+    // Redoslijed argumenata prema tekstu zadatka: visina pa sirina.
+    Rectangle(double visina, double sirina) : visina(visina), sirina(sirina) {}
+
+    double getVisina() const { return visina; }
+    double getSirina() const { return sirina; }
+
+    // Povrsina jednog pravokutnika; const jer ne mijenja objekt.
+    double area() const { return visina * sirina; }
+
+    // STATICKA metoda: pripada klasi, a ne pojedinom objektu - zove se
+    // Rectangle::total_area(v) i nema this, pa moze raditi i kad nijedan
+    // pravokutnik nije stvoren. Vektor primamo po const referenci
+    // (bez kopiranja vektora), a pravokutnike samo citamo (const Rectangle*).
+    static double total_area(const vector<Rectangle*>& pravokutnici) {
+        double ukupno = 0;
+        for (const Rectangle* r : pravokutnici) ukupno += r->area();
+        return ukupno;
+    }
+};
+
+class Manager {
+public:
+    // Manager samo delegira posao statickoj metodi klase Rectangle.
+    // Metoda je obicna (ne staticka) jer je main zove preko objekta
+    // (manager.total_area), a const jer ne mijenja Managera.
+    double total_area(const vector<Rectangle*>& pravokutnici) const {
+        return Rectangle::total_area(pravokutnici);
+    }
+};
+
+// Zadani main - pravokutnike stvara i brise main, Rectangle/Manager
+// nisu vlasnici pa im ne treba destruktor s delete.
+int main() {
+vector<Rectangle*> rectangles = {
+new Rectangle(3, 4),
+new Rectangle(5, 6),
+new Rectangle(2, 7)
+};
+
+Manager manager;
+cout << "Total area: " << manager.total_area(rectangles) << endl;
+for(auto rect : rectangles) delete rect;
+}
+```
+
+**Ispis programa**
+
+```text
+Total area: 56
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Statička metoda ne smije pristupati nestatičkim članovima preko `this` — u rješenju ona radi isključivo preko elemenata primljenog vektora (`r->area()`).
+- Primanje vektora po vrijednosti (`vector<Rectangle*> v`) nepotrebno kopira cijeli vektor; rješenje koristi `const vector<Rectangle*>&`.
+- Pisanje destruktora s `delete` u `Manager` ili `Rectangle` dovelo bi do dvostrukog brisanja jer main već radi `delete rect`.
+- Zamjena redoslijeda argumenata (širina, visina) ne mijenja površinu, ali odstupa od teksta zadatka; getteri bi vraćali pogrešne vrijednosti.
+- Zaboraviti `const` na `area()` i na `Manager::total_area` — metode koje ništa ne mijenjaju trebaju biti `const`.
+
+**Napomene uz tekst zadatka**
+
+Zadani main preuzet doslovno. Tekst ne kaže što `Manager` točno treba raditi osim da `manager.total_area(rectangles)` mora raditi, pa prema uputi voditelja delegira na statičku `Rectangle::total_area`. Dimenzije su `double` (površina je općenito realan broj); za cjelobrojne ulaze ispis je isti (`56`).
 
 ---
 
@@ -3749,9 +4592,10 @@ Zadatak ne propisuje tip jedinice ni sučelje konverzija; odabrano je `char` za 
 
 <a id="a04b"></a>
 
-### A04b · BankAccount / SavingsAccount / CheckingAccount  <span class="badge d0">? </span>
+### A04b · BankAccount / SavingsAccount / CheckingAccount  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Apstraktne klase i interface, 4b.) · **Težina:** ? 
+**Zadatak** (Apstraktne klase i interface, 4b.) · **Težina:** ★★☆ srednje
+ — Apstraktna klasa s dvije izvedene klase, čisto virtualne metode, različita poslovna pravila (dozvoljeni minus vs. kamata) i iznimke; sve se koristi polimorfno preko pokazivača na baznu klasu, ali nema zahtjevne semantike.
 
 <blockquote markdown="1">
 
@@ -3764,12 +4608,18 @@ Tekući račun ima dozvoljeni minus, a štednja ima kamatu čije se vrijednosti 
 
 </blockquote>
 
+**Ključni pojmovi:** apstraktna klasa, čisto virtualne metode, polimorfizam preko pokazivača na baznu klasu, virtualni destruktor, iznimke (runtime_error, invalid_argument), operator<< preko virtualnog print()
+
+**Ideja rješenja**
+
+Apstraktna klasa `BankAccount` čuva vlasnika i stanje (inicijalno stanje se zadaje u konstruktoru) te propisuje čisto virtualne metode `deposit()` i `withdraw()` – pravila uplate/isplate ovise o vrsti računa pa ih baza samo deklarira. Zajednička provjera da iznos mora biti pozitivan izdvojena je u zaštićenu statičku funkciju `provjeriIznos()` koja baca `invalid_argument`. `SavingsAccount` ima kamatnu stopu (u postocima) i metodu `addInterest()`; njegov `withdraw()` ne dopušta odlazak u minus i baca `runtime_error`. `CheckingAccount` ima `overdraftLimit`: isplata je dopuštena dok stanje ne padne ispod `-overdraftLimit`, inače iznimka. Ispis ide preko `friend operator<<` koji delegira na virtualni `print(ostream&)` – tako se ispis bira prema stvarnom tipu objekta iako `operator<<` sam ne može biti virtualan. U `main()` se oba računa drže u `vector<BankAccount*>` i polimorfno se rade uplate i isplate; pokazivač na `SavingsAccount` čuva se i zasebno jer `addInterest()` postoji samo na štednji. Svi objekti stvoreni s `new` se brišu preko `BankAccount*`, što radi ispravno zahvaljujući virtualnom destruktoru.
+
 **Rješenje** — datoteka `02_Apstraktne_klase/A04b_bank_account.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak A04b - BankAccount / SavingsAccount / CheckingAccount   (Apstraktne klase i interface, zadatak 4b)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualne metode, polimorfizam, iznimke, virtualni destruktor, operator<< preko virtualnog print()
 // ------------------------------------------------------------
 // Apstraktna klasa BankAccount cuva vlasnika i (inicijalno) stanje te
@@ -3952,13 +4802,55 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Pocetno stanje:
+  [Stednja] Ana Anic: stanje = 500.00 EUR, kamata 2.50 %
+  [Tekuci]  Ivo Ivic: stanje = 200.00 EUR, dozvoljeni minus 500.00 EUR
+
+Nakon uplate 300 i isplate 150:
+  [Stednja] Ana Anic: stanje = 650.00 EUR, kamata 2.50 %
+  [Tekuci]  Ivo Ivic: stanje = 350.00 EUR, dozvoljeni minus 500.00 EUR
+
+Isplata 700 sa svakog racuna:
+  Greska -> nedovoljno sredstava na stednji (Ana Anic)
+  OK     -> [Tekuci]  Ivo Ivic: stanje = -350.00 EUR, dozvoljeni minus 500.00 EUR
+
+Jos 200 s tekuceg racuna:
+  Greska -> prekoracen dozvoljeni minus (Ivo Ivic)
+
+Pripis kamate na stednju:
+  [Stednja] Ana Anic: stanje = 666.25 EUR, kamata 2.50 %
+
+Uplata negativnog iznosa:
+  Greska -> iznos mora biti pozitivan
+
+Zavrsno stanje:
+  [Stednja] Ana Anic: stanje = 666.25 EUR, kamata 2.50 %
+  [Tekuci]  Ivo Ivic: stanje = -350.00 EUR, dozvoljeni minus 500.00 EUR
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboravljen virtualni destruktor u `BankAccount` – brisanje preko `BankAccount*` bilo bi nedefinirano ponašanje; rješenje ima `virtual ~BankAccount() {}`.
+- Pokušaj da se `operator<<` proglasi virtualnim – nije moguće jer nije član; rješenje koristi friend `operator<<` koji poziva virtualni `print()`.
+- Kriva provjera dozvoljenog minusa (npr. `amount > balance` i za tekući račun) – rješenje provjerava `balance - amount < -overdraftLimit`.
+- Pozivanje `addInterest()` preko `BankAccount*` (ne postoji u bazi, greška pri prevođenju) – rješenje zato zasebno čuva `SavingsAccount*`.
+- Hvatanje iznimke po vrijednosti ili zaboravljen `delete` za svaki `new` – rješenje hvata `const runtime_error&` i briše sve pokazivače u petlji.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne zadaje main() ni što se događa kod nedozvoljene isplate; odabrano je bacanje iznimke `runtime_error` (uz poruku) umjesto tihog odbijanja, u skladu s uputom voditelja. Kamata se zadaje u postocima i pripisuje eksplicitnom metodom `addInterest()`; dozvoljeni minus zadaje se kao pozitivan limit (500 znači stanje do -500). Nema odstupanja od zadanog teksta.
+
 ---
 
 <a id="a05"></a>
 
-### A05 · Storage / CloudStorage / LocalStorage  <span class="badge d0">? </span>
+### A05 · Storage / CloudStorage / LocalStorage  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Apstraktne klase i interface, 5.) · **Težina:** ? 
+**Zadatak** (Apstraktne klase i interface, 5.) · **Težina:** ★★☆ srednje
+ — Apstraktna klasa s dvije izvedene, virtualna metoda `capacity()` koju jedna izvedena klasa nadjačava, pohrana u `std::map`, iznimke za tri vrste grešaka i ispis preko `operator<<`; više povezanih zahtjeva, ali bez zahtjevne semantike.
 
 <blockquote markdown="1">
 
@@ -3970,12 +4862,18 @@ Napišite apstraktnu klasu Storage koja predstavlja spremnik podataka. Izvedite 
 
 </blockquote>
 
+**Ključni pojmovi:** apstraktna klasa, virtualna metoda s podrazumijevanom implementacijom (override), std::map, iznimke (runtime_error, out_of_range, invalid_argument), operator<< preko virtualnog print(), virtualni destruktor
+
+**Ideja rješenja**
+
+Apstraktna klasa `Storage` predstavlja spremnik ograničenog kapaciteta u bajtovima; podatke čuva u `map<string, string>` (ključ -> sadržaj), a pomoćna `used()` zbraja veličine svih sadržaja. Pohrana `store()` je čisto virtualna jer pravilo "ima li mjesta" ovisi o vrsti spremnika, dok je dohvat `retrieve()` isti za sve pa ga implementira baza (nepostojeći ključ baca `out_of_range`). `capacity()` je virtualna s podrazumijevanom implementacijom `maxSize - used()`. `LocalStorage` je običan disk: podatak zauzima točno svoju veličinu. `CloudStorage` svaki podatak čuva u `replicas` kopija, pa nadjačava `capacity()` (`maxSize - used() * replicas`) i u `store()` provjerava `value.size() * replicas`. Time nadjačavanje `capacity()` ima stvarni smisao: isti podaci daju različit preostali prostor. Ispis ide preko `friend operator<<` koji delegira na virtualni `print(ostream&)`; izvedene klase dodaju svoje zaglavlje i pozivaju `Storage::print()` za zajednički dio. `main()` oba spremnika drži u `vector<Storage*>` i demonstrira pohranu, dohvat, preostali prostor, te sve tri iznimke (nema prostora, nepostojeći ključ, duplikat ključa).
+
 **Rješenje** — datoteka `02_Apstraktne_klase/A05_storage.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak A05 - Storage / CloudStorage / LocalStorage   (Apstraktne klase i interface, zadatak 5)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, virtualne metode s podrazumijevanom implementacijom, std::map, iznimke, operator<< preko virtualnog print()
 // ------------------------------------------------------------
 // Apstraktna klasa Storage predstavlja spremnik podataka (kljuc -> sadrzaj)
@@ -4148,13 +5046,67 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Stanje nakon pohrane:
+  [Local] Lokalni disk D:/podaci (64 B, preostalo 38 B)
+    biljeska.txt [22 B]
+    pin [4 B]
+  [Cloud] Oblak Dropbox (100 B, preostalo 48 B)
+    biljeska.txt [22 B]
+    pin [4 B]
+    (svaki podatak u 2 kopije)
+
+Dohvat:
+  disk  / biljeska.txt -> Kupiti mlijeko i kruh.
+  oblak / pin          -> 1234
+
+Preostali prostor:
+  Lokalni disk D:/podaci: 38 B
+  Oblak Dropbox: 48 B
+
+Pohrana podatka od 30 B:
+  OK     -> Lokalni disk D:/podaci, preostalo 8 B
+  Greska -> nema dovoljno prostora u Oblak Dropbox za 'slika.jpg'
+
+Dohvat nepostojeceg kljuca:
+  Greska -> nema podatka s kljucem 'tajna.txt' u spremniku Lokalni disk D:/podaci
+
+Pohrana pod postojecim kljucem:
+  Greska -> podatak 'pin' vec postoji u spremniku Oblak Dropbox
+
+Zavrsno stanje:
+  [Local] Lokalni disk D:/podaci (64 B, preostalo 8 B)
+    biljeska.txt [22 B]
+    pin [4 B]
+    slika.jpg [30 B]
+  [Cloud] Oblak Dropbox (100 B, preostalo 48 B)
+    biljeska.txt [22 B]
+    pin [4 B]
+    (svaki podatak u 2 kopije)
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboraviti `override` u `CloudStorage::capacity()` ili promijeniti potpis (npr. ne-const) – tada se ne nadjačava nego skriva i preko `Storage*` bi se zvala bazna verzija; rješenje koristi `size_t capacity() const override`.
+- Kod `size_t` nenadziran underflow (`maxSize - used()` kad je zauzeće veće od kapaciteta) – rješenje u `store()` prvo provjerava stane li podatak pa invarijanta `used() <= maxSize` uvijek vrijedi.
+- Pokušaj da `operator<<` bude virtualan/članski – rješenje ima friend `operator<<` koji poziva virtualni `print()`.
+- Vraćanje `items[key]` u dohvatu – `operator[]` bi tiho stvorio prazan zapis za nepostojeći ključ; rješenje koristi `find()` i baca `out_of_range`.
+- Zaboravljen virtualni destruktor u baznoj klasi iako se objekti koriste preko `Storage*`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne definira što su "podaci" ni kako se mjeri prostor; odabran je model ključ -> tekstualni sadržaj s kapacitetom u bajtovima. Da bi nadjačavanje `capacity()` bilo smisleno, CloudStorage podatke replicira (svaki zauzima `replicas` puta više). Dohvat nepostojećeg ključa i pohrana pod postojećim ključem tretiraju se kao iznimke (`out_of_range`, `invalid_argument`). Zadatak ne zadaje main(), pa je napisan demonstracijski main sa svim putovima.
+
 ---
 
 <a id="a06a"></a>
 
-### A06a · Employee / Engineer / Manager (for_each)  <span class="badge d0">? </span>
+### A06a · Employee / Engineer / Manager (for_each)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Apstraktne klase i interface, 6a.) · **Težina:** ? 
+**Zadatak** (Apstraktne klase i interface, 6a.) · **Težina:** ★★☆ srednje
+ — Hijerarhija s apstraktnom klasom i dvije izvedene klase, virtualne metode koje se pozivaju polimorfno, plus `std::for_each` s lambdom koja hvata prag po vrijednosti i ručno upravljanje memorijom preko `Employee*`.
 
 <blockquote markdown="1">
 
@@ -4168,12 +5120,18 @@ U main funkciji napravite vektor zaposlenika Employee, pa koristeći upcasting i
 
 </blockquote>
 
+**Ključni pojmovi:** apstraktna klasa, čisto virtualna metoda, upcasting, std::for_each + lambda, virtualni destruktor, polimorfizam
+
+**Ideja rješenja**
+
+Apstraktna klasa `Employee` čuva ime i osnovnu plaću (`protected`, da im izvedene klase mogu pristupiti) i deklarira čisto virtualnu `getSalary() const = 0`, čime postaje apstraktna. Metoda `print()` je virtualna s gotovom implementacijom: ispisuje ime i poziva `getSalary()`, koja se razrješava u vrijeme izvođenja, pa uvijek ispisuje ispravnu plaću za stvarni tip objekta. `Engineer` vraća fiksnu (osnovnu) plaću, a `Manager` čuva `bonusPercent` i vraća `baseSalary * (1 + bonus/100)`; obje klase nadjačavaju i `print()` tako da dodaju naziv radnog mjesta pa pozivaju `Employee::print()` za zajednički dio. U `main`-u se objekti stvaraju s `new` i spremaju u `vector<Employee*>` — to je **upcasting** (pokazivač na izvedenu klasu implicitno se pretvara u pokazivač na baznu). Prvi `for_each` ispisuje sve, drugi hvata granicu `[granica]` i poziva `print()` samo ako je `getSalary() > granica` (strogo veće, pa se zaposlenik s točno 3000 ne ispisuje). Na kraju se svi objekti brišu u petlji; virtualni destruktor jamči da se poziva destruktor izvedene klase.
+
 **Rješenje** — datoteka `02_Apstraktne_klase/A06a_employee_for_each.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak A06a - Employee / Engineer / Manager (for_each)   (Apstraktne klase i interface, zadatak 6a)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualna metoda, upcasting, std::for_each, lambda s capture, virtualni destruktor
 // ------------------------------------------------------------
 // Apstraktna klasa Employee ima cisto virtualnu metodu getSalary() i metodu
@@ -4278,6 +5236,36 @@ int main() {
     return 0;
 }
 ```
+
+**Ispis programa**
+
+```text
+Svi zaposlenici:
+Inzenjer Ana Anic, placa: 2500.00 EUR
+Menadzer Marko Markic, placa: 3600.00 EUR
+   (osnovica 3000.00 EUR + bonus 20.00 %)
+Inzenjer Ivan Ivic, placa: 3200.00 EUR
+Menadzer Petra Peric, placa: 2640.00 EUR
+   (osnovica 2400.00 EUR + bonus 10.00 %)
+Inzenjer Luka Lukic, placa: 3000.00 EUR
+
+Zaposlenici s placom vecom od 3000.00 EUR:
+Menadzer Marko Markic, placa: 3600.00 EUR
+   (osnovica 3000.00 EUR + bonus 20.00 %)
+Inzenjer Ivan Ivic, placa: 3200.00 EUR
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboravljen `virtual ~Employee()` — brisanje preko `Employee*` bilo bi nedefinirano ponašanje; rješenje ga deklarira u bazi.
+- Pokušaj stvaranja `vector<Employee>` (objekata, ne pokazivača) — apstraktna klasa se ne može instancirati, a i da može, došlo bi do *slicinga*; zato `vector<Employee*>`.
+- Lambda bez capture-a koja koristi `granica` ne kompilira; rješenje hvata prag po vrijednosti `[granica]`.
+- Računanje plaće menadžera kao `baseSalary + bonusPercent` umjesto postotka; rješenje množi s `(1 + bonus/100)`.
+- Zaboraviti `delete` za svaki `new` — curenje memorije; rješenje briše sve u petlji na kraju.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne zadaje main niti konkretne podatke; odabrani su podaci s jednim zaposlenikom točno na granici (3000) da se pokaže strogo `>`. `print()` je deklarirana kao `virtual ... const` (u zadatku samo `void print()`), što je ispravnija i općenitija varijanta.
 
 ---
 
@@ -4401,9 +5389,10 @@ Tekst zadatka je oštećen: "klasu Animal koja funkciju ime i glas()" – prema 
 
 <a id="a07"></a>
 
-### A07 · Vehicle / Car (range, refuel, consume)  <span class="badge d0">? </span>
+### A07 · Vehicle / Car (range, refuel, consume)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Apstraktne klase i interface, 7.) · **Težina:** ? 
+**Zadatak** (Apstraktne klase i interface, 7.) · **Težina:** ★★☆ srednje
+ — Apstraktno sučelje s tri čisto virtualne metode, konkretna klasa s netrivijalnom semantikom (domet, ograničenje kapaciteta, provjera dovoljnog goriva), iznimke i `friend operator<<`.
 
 <blockquote markdown="1">
 
@@ -4411,12 +5400,18 @@ Definirajte apstraktnu klasu Vehicle s metodama double range() const, void refue
 
 </blockquote>
 
+**Ključni pojmovi:** apstraktna klasa (interface), čisto virtualne metode + override, friend operator<<, iznimke (invalid_argument, runtime_error), virtualni destruktor, referenca na baznu klasu
+
+**Ideja rješenja**
+
+`Vehicle` je čisto sučelje: nema podataka, samo virtualni destruktor i tri čisto virtualne metode točno prema zadatku — `double range() const`, `void refuel(double)`, `void consume(double)`. Klasa `Car` čuva kapacitet spremnika, trenutnu količinu goriva i potrošnju u L/100 km te ih implementira: `range()` vraća `fuel / consumption * 100`, `refuel(l)` dodaje gorivo ali ga s `min(capacity, fuel + l)` ograničava na vrh spremnika (što ne stane, ne toči se), a `consume(km)` izračuna potrebne litre za zadani put i **prvo provjeri** ima li dovoljno goriva — tek onda mijenja stanje, pa neuspjela vožnja ostavlja auto nepromijenjenim. Negativne količine i neispravni podaci u konstruktoru bacaju `invalid_argument`, a put dulji od dometa `runtime_error`. `operator<<` je `friend` jer mu je lijevi operand `ostream`, a treba pristup privatnim članovima; vraća `ostream&` radi ulančavanja. U `main`-u se s objektom radi preko `Vehicle& v = golf` da se pokaže da su pozivi polimorfni i da je dovoljno poznavati sučelje, a svaki put iznimke je uhvaćen i ispisan.
+
 **Rješenje** — datoteka `02_Apstraktne_klase/A07_vehicle_range.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak A07 - Vehicle / Car (range, refuel, consume)   (Apstraktne klase i interface, zadatak 7)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualne metode, override, friend operator<<, iznimke, virtualni destruktor
 // ------------------------------------------------------------
 // Apstraktna klasa Vehicle propisuje metode range(), refuel(double) i
@@ -4529,6 +5524,31 @@ int main() {
     return 0;
 }
 ```
+
+**Ispis programa**
+
+```text
+Pocetno stanje:        VW Golf: gorivo 0.0/50.0 L, potrosnja 6.5 L/100 km, domet 0.0 km
+Nakon tocenja 30 L:    VW Golf: gorivo 30.0/50.0 L, potrosnja 6.5 L/100 km, domet 461.5 km
+Nakon 200 km voznje:   VW Golf: gorivo 17.0/50.0 L, potrosnja 6.5 L/100 km, domet 261.5 km
+Nakon tocenja 40 L:    VW Golf: gorivo 50.0/50.0 L, potrosnja 6.5 L/100 km, domet 769.2 km
+Greska: Nema dovoljno goriva za zadani put
+Stanje nepromijenjeno: VW Golf: gorivo 50.0/50.0 L, potrosnja 6.5 L/100 km, domet 769.2 km
+Greska: Kolicina goriva ne moze biti negativna
+Greska: Neispravni podaci o vozilu Pokvareni
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- `refuel` koji dopusti da gorivo premaši kapacitet; rješenje ograničava s `min(capacity, fuel + liters)`.
+- `consume` koji prvo oduzme gorivo pa tek onda provjeri je li stanje negativno — objekt ostaje u neispravnom stanju; rješenje provjerava prije promjene.
+- Zaboravljen `const` na `range()` u izvedenoj klasi — tada to nije override nego nova funkcija i klasa ostaje apstraktna; `override` to odmah otkriva.
+- Nedostaje virtualni destruktor u `Vehicle` iako se objekt koristi preko `Vehicle&`/`Vehicle*`.
+- Krivo miješanje jedinica: potrošnja je po 100 km, pa je `km / 100 * consumption` litara, a domet `fuel / consumption * 100` km.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne kaže što je argument metode `consume(double)`; odabrano je da je to prijeđeni put u km (tako se koristi potrošnja L/100 km i dobiva smislena simulacija), a ne litre. Zadatak ne traži iznimke; dodane su za negativne količine, neispravne podatke u konstruktoru i nedovoljno goriva, jer je to prirodan način signaliziranja greške. Ponašanje kad natočena količina ne stane u spremnik (odbaci višak umjesto bacanja iznimke) također je dizajnerski izbor.
 
 ---
 
@@ -5198,10 +6218,10 @@ Zadatak ne navodi konkretne defaultne glasnoće (odabrano 50/30/40) ni granice (
 
 <a id="a12"></a>
 
-### A12 · Vehicle / Car / Bike (interface)  <span class="badge d1">★ lako</span>
+### A12 · Vehicle / Car / Bike (interface)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Apstraktne klase i interface, 12.) · **Težina:** ★☆☆ lako
- — Interface s dvije čisto virtualne metode i dvije jednostavne izvedene klase, ispis u petlji preko niza pokazivača. Minimalan primjer polimorfizma bez rubnih slučajeva.
+**Zadatak** (Apstraktne klase i interface, 12.) · **Težina:** ★★☆ srednje
+ — Nasljedjivanje s virtualnim funkcijama (interface Vehicle + Car/Bike, isti oblik kao Animal/Dog/Cat iz rubrike) i polimorfni niz pokazivaca s new/delete - prema rubrici ** srednje, iako nema rubnih slucajeva.
 
 <blockquote markdown="1">
 
@@ -5209,18 +6229,18 @@ Kreirajte hijerarhiju klasa za različite tipove vozila. Počnite s baznom klaso
 
 </blockquote>
 
-**Ključni pojmovi:** interface (čisto apstraktna klasa), čisto virtualne metode, polimorfizam, niz pokazivača na baznu klasu, virtualni destruktor, new/delete
+**Ključni pojmovi:** interface (cisto apstraktna klasa), cisto virtualne metode, polimorfizam, niz pokazivaca na baznu klasu, virtualni destruktor, new/delete
 
 **Ideja rješenja**
 
-`Vehicle` je napisan kao pravi *interface*: nema članova-podataka, samo čisto virtualne metode `getMaxSpeed()` i `printInfo()` i virtualni destruktor. To je razlika prema 'običnoj' apstraktnoj klasi koja može imati i podatke i implementirane metode. `Car` čuva marku i maksimalnu brzinu zadanu u konstruktoru, a `Bike` čuva marku i vrstu (cestovni/brdski) i vraća 45 odnosno 30 km/h - time klase imaju različite maksimalne brzine. Obje implementiraju obje metode s `override`. U `main`-u se stvara C-niz `Vehicle* vozila[] = { new Car(...), new Bike(...), ... }` - u niz pokazivača na interface stanu objekti bilo koje klase koja ga implementira. Broj elemenata računa se s `sizeof(vozila)/sizeof(vozila[0])`, u petlji se poziva `printInfo()` (virtualni poziv bira verziju stvarne klase), a na kraju se svaki objekt obriše s `delete`.
+`Vehicle` je napisan kao pravi *interface*: nema clanova-podataka, samo cisto virtualne metode `getMaxSpeed()` i `printInfo()` i virtualni destruktor. To je razlika prema 'obicnoj' apstraktnoj klasi koja moze imati i podatke i implementirane metode. `Car` cuva marku i maksimalnu brzinu zadanu u konstruktoru, a `Bike` cuva marku i vrstu (cestovni/brdski) i vraca 45 odnosno 30 km/h - time klase imaju razlicite maksimalne brzine. Obje implementiraju obje metode s `override`. U `main`-u se stvara C-niz `Vehicle* vozila[] = { new Car(...), new Bike(...), ... }` - u niz pokazivaca na interface stanu objekti bilo koje klase koja ga implementira. Broj elemenata racuna se s `sizeof(vozila)/sizeof(vozila[0])`, u petlji se poziva `printInfo()` (virtualni poziv bira verziju stvarne klase), a na kraju se svaki objekt obrise s `delete`.
 
 **Rješenje** — datoteka `02_Apstraktne_klase/A12_vehicle_car_bike.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak A12 - Vehicle / Car / Bike (interface)   (Apstraktne klase i interface, zadatak 12)
-// Tezina: * (lako)
+// Tezina: ** (srednje)
 // Pojmovi: interface (cisto apstraktna klasa), cisto virtualne metode, polimorfizam, niz pokazivaca, virtualni destruktor
 // ------------------------------------------------------------
 // Bazna klasa Vehicle je interface: nema podataka, samo cisto virtualne
@@ -5307,15 +6327,15 @@ Automobil Fiat 500, max. brzina 160 km/h
 
 **Na što paziti (česte greške na kolokviju)**
 
-- Pokušati napraviti niz OBJEKATA `Vehicle vozila[5]` - ne može, jer je klasa apstraktna; zato niz POKAZIVAČA `Vehicle*`.
+- Pokusati napraviti niz OBJEKATA `Vehicle vozila[5]` - ne moze, jer je klasa apstraktna; zato niz POKAZIVACA `Vehicle*`.
 - Zaboraviti virtualni destruktor u interfaceu pa `delete vozila[i]` preko `Vehicle*` ne poziva destruktor izvedene klase.
-- Zaboraviti `delete` za svaki `new` (curenje memorije) - rješenje ima drugu petlju s `delete`.
-- Krivo napisati potpis u izvedenoj klasi (npr. `int getMaxSpeed()` ili bez `const`) pa se metoda ne nadjačava - `override` to odmah otkrije.
-- Ručno upisati broj elemenata niza (npr. 5) pa zaboraviti ažurirati - `sizeof` izraz uvijek daje točan broj.
+- Zaboraviti `delete` za svaki `new` (curenje memorije) - rjesenje ima drugu petlju s `delete`.
+- Krivo napisati potpis u izvedenoj klasi (npr. `int getMaxSpeed()` ili bez `const`) pa se metoda ne nadjacava - `override` to odmah otkrije.
+- Rucno upisati broj elemenata niza (npr. 5) pa zaboraviti azurirati - `sizeof` izraz uvijek daje tocan broj.
 
 **Napomene uz tekst zadatka**
 
-Zadatak ne navodi povratne tipove metoda; uzeto je `double getMaxSpeed() const` i `void printInfo() const` kao u srodnom zadatku A10. 'Niz pokazivača' interpretiran je doslovno kao C-niz `Vehicle*[]` (moglo bi biti i `vector<Vehicle*>`). Konkretne brzine i način na koji se razlikuju (Car iz konstruktora, Bike prema vrsti) su proizvoljan izbor.
+Zadatak ne navodi povratne tipove metoda; uzeto je `double getMaxSpeed() const` i `void printInfo() const` kao u srodnom zadatku A10. 'Niz pokazivaca' interpretiran je doslovno kao C-niz `Vehicle*[]` (moglo bi biti i `vector<Vehicle*>`). Konkretne brzine i nacin na koji se razlikuju (Car iz konstruktora, Bike prema vrsti) su proizvoljan izbor. Nakon recenzije tezina je podignuta s * na ** jer rubrika nasljedjivanje s virtualnim funkcijama svrstava u srednje; kod je nepromijenjen.
 
 ---
 
@@ -5445,9 +6465,10 @@ Zadatak ne propisuje podatke ni format ispisa; odabrani su `ime` + `pasmina` za 
 
 <a id="a14"></a>
 
-### A14 · Vehicle / Car / Bike (displayInfo, operator<<)  <span class="badge d0">? </span>
+### A14 · Vehicle / Car / Bike (displayInfo, operator<<)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Apstraktne klase i interface, 14.) · **Težina:** ? 
+**Zadatak** (Apstraktne klase i interface, 14.) · **Težina:** ★★☆ srednje
+ — Interface s čisto virtualnom metodom, dvije izvedene klase s različitim članovima i po jedan `friend operator<<` za svaku; polimorfizam kroz vektor pokazivača — tipičan Animal/Dog/Cat obrazac proširen operatorom.
 
 <blockquote markdown="1">
 
@@ -5467,12 +6488,18 @@ Funkcija main:
 
 </blockquote>
 
+**Ključni pojmovi:** interface (čisto apstraktna klasa), čisto virtualna metoda, polimorfizam, vector pokazivača na baznu klasu, friend operator<<, override
+
+**Ideja rješenja**
+
+`Vehicle` je *interface*: klasa bez podatkovnih članova, samo s virtualnim destruktorom i čisto virtualnom `displayInfo() const = 0`. `Car` čuva `brand`, `model`, `year`, a `Bike` čuva `type` i `gearCount`; obje implementiraju `displayInfo()` (označeno s `override` da kompajler provjeri potpis) s detaljnim višerednim ispisom. Za svaku klasu posebno je preopterećen `operator<<` kao `friend` funkcija — lijevi operand je `ostream`, pa operator ne može biti članica, a `friend` mu daje pristup privatnim članovima; vraća `ostream&` radi ulančavanja i daje kratki jednoredni ispis. U `main`-u se objekti stvaraju konstruktorima s argumentima kao lokalne varijable, a u `vector<Vehicle*>` se spremaju njihove adrese (upcasting) — zato nije potreban `new`/`delete`, objekti se sami unište na kraju `main`-a. Petlja kroz vektor poziva `v->displayInfo()`, a kasno vezivanje bira verziju stvarne klase (Car ili Bike). Na kraju se svaki objekt ispiše operatorom `<<`; on je definiran za konkretne tipove `Car` i `Bike`, ne za `Vehicle`, pa se primjenjuje na same objekte, ne preko pokazivača.
+
 **Rješenje** — datoteka `02_Apstraktne_klase/A14_vehicle_display_info.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak A14 - Vehicle / Car / Bike (displayInfo, operator<<)   (Apstraktne klase i interface, zadatak 14)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: interface (cisto apstraktna klasa), cisto virtualna metoda, polimorfizam, vector pokazivaca, friend operator<<
 // ------------------------------------------------------------
 // Interface Vehicle ima samo cisto virtualnu metodu displayInfo(). Klasa Car
@@ -5561,6 +6588,43 @@ int main() {
     return 0;
 }
 ```
+
+**Ispis programa**
+
+```text
+--- displayInfo() preko Vehicle* ---
+Automobil:
+  marka:  Volkswagen
+  model:  Golf
+  godina: 2018
+Automobil:
+  marka:  Tesla
+  model:  Model 3
+  godina: 2022
+Bicikl:
+  vrsta:  brdski
+  brzine: 21
+Bicikl:
+  vrsta:  gradski
+  brzine: 7
+--- kratki ispis operatorom << ---
+Car[Volkswagen Golf, 2018]
+Car[Tesla Model 3, 2022]
+Bike[brdski, 21 brzina]
+Bike[gradski, 7 brzina]
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Pokušaj `cout << *v` preko `Vehicle*` — `operator<<` nije definiran za `Vehicle`, pa to ne kompilira; rješenje ga poziva na konkretnim objektima.
+- Zaboravljen `virtual ~Vehicle()` u polimorfnoj baznoj klasi; rješenje ga ima iako se ovdje ne briše preko pokazivača.
+- `displayInfo()` bez `const` u izvedenoj klasi ne nadjačava baznu verziju i klasa ostaje apstraktna; `override` to odmah otkriva.
+- Spremanje objekata umjesto pokazivača (`vector<Vehicle>`) — apstraktna klasa se ne može instancirati, a s konkretnom bazom bi došlo do *slicinga*.
+- Definiranje `operator<<` kao članice klase — tada bi poziv bio `car << cout`, što je pogrešan redoslijed operanada.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne zadaje main ni konkretne podatke. Odabrano je da se objekti stvore kao lokalne varijable i da se u vektor spremaju njihove adrese (nema `new`/`delete`); jednako ispravno bi bilo dinamički alocirati objekte i obrisati ih na kraju. `displayInfo()` i `operator<<` namjerno daju različit (detaljan vs. kratki) ispis da se vidi razlika između dva mehanizma.
 
 ---
 
@@ -6647,9 +7711,10 @@ Zadatak ne zadaje main(). "fill(const T& value) koja vraća novopopunjeno polje"
 
 <a id="t07"></a>
 
-### T07 · Matrix (unos, ispis, operator+)  <span class="badge d0">? </span>
+### T07 · Matrix (unos, ispis, operator+)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Template, 7.) · **Težina:** ? 
+**Zadatak** (Template, 7.) · **Težina:** ★★☆ srednje
+ — Template klasa s više povezanih zahtjeva: konstruktor s početnom vrijednošću, unos preko istream& (radi i s cin i s ifstream), ispis te operator+ koji baca iznimku. Nema teške semantike, ali kombinira predloške, tokove i iznimke.
 
 <blockquote markdown="1">
 
@@ -6661,12 +7726,22 @@ Napišite template klasu Matrix koja predstavlja dvodimenzionalnu matricu. Klasa
 
 </blockquote>
 
+**Ključni pojmovi:** template klasa, vector<vector<T>> kao spremnik, unos iz istream& (cin i ifstream), preopterećenje operator+, iznimke (std::invalid_argument, std::runtime_error), try/catch
+
+**Ideja rješenja**
+
+Klasa `Matrix<T>` čuva dimenzije `redaka` i `stupaca` te elemente u `vector<vector<T>>`; konstruktor `Matrix(r, c, init = T{})` odmah stvara `r` redaka po `c` elemenata s vrijednošću `init`, a `vector` sam upravlja memorijom pa nije potrebno pravilo trojke.
+
+Ključna odluka je da metoda `unos(istream&)` prima **referencu na općeniti ulazni tok**: `cin` i `ifstream` su oba `istream`, pa isti kod čita i s konzole i iz datoteke (u `main` se prvo čita 2x3 matrica s `cin`, a zatim datoteka `T07_matrica.txt` čiji prvi redak sadrži dimenzije). Ako čitanje nekog elementa ne uspije, baca se `runtime_error`. Simetrično, `ispis(ostream& = cout)` ispisuje redak po redak i radi i za `ofstream`.
+
+`operator+` je `const` član koji prima `const Matrix&`, prvo provjerava jednakost dimenzija i baca `invalid_argument` s porukom koja sadrži obje dimenzije, a inače vraća **novu** matricu po vrijednosti sa zbrojevima po elementima. U `main` je demonstriran svaki zahtjev, uključujući uhvaćenu iznimku pri zbrajanju 2x3 i 3x2 te `Matrix<double>` kao dokaz da predložak radi za više tipova.
+
 **Rješenje** — datoteka `03_Template/T07_matrix_basic.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak T07 - Matrix (unos, ispis, operator+)   (Template, zadatak 7)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa, vector<vector<T>> kao spremnik, unos iz
 //          istream& (isti kod za cin i ifstream), ispis u ostream&,
 //          operator+ koji baca iznimku (std::invalid_argument),
@@ -6792,13 +7867,49 @@ int main() {
 }
 ```
 
+**Ispis programa** (ulaz: `1 2 3\n4 5 6\n`)
+
+```text
+Unesite elemente matrice 2x3 (6 cijelih brojeva):
+Matrica a (s konzole):
+1 2 3
+4 5 6
+Matrica b (iz datoteke, 2x3):
+10 20 30
+40 50 60
+a + b:
+11 22 33
+44 55 66
+Matrica d (3x2, sve jedinice):
+1 1
+1 1
+1 1
+Greska: Matrix::operator+: dimenzije ne odgovaraju (2x3 i 3x2)
+Matrix<double> e + e:
+1 1
+1 1
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Pisanje dvije odvojene metode za unos (jedna za `cin`, jedna za datoteku) s kopiranim kodom; rješenje koristi jednu metodu `unos(istream&)` koja pokriva oba slučaja.
+- `operator+` koji mijenja lijevi operand ili vraća referencu na lokalni objekt; ovdje je `const` član i vraća novu matricu po vrijednosti.
+- Zaboravljena provjera dimenzija (ili provjera samo redaka) pa se indeksira izvan granica; rješenje provjerava i retke i stupce prije zbrajanja i baca iznimku.
+- Nepohvatana iznimka koja ruši program: u `main` se `invalid_argument` hvata u unutarnjem `try/catch`, a greške čitanja u vanjskom.
+- Ne provjeravanje uspjeha `is >> el[i][j]` (tiho ostavljanje smeća u matrici); rješenje baca `runtime_error`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne propisuje tip iznimke u `operator+`; odabran je `std::invalid_argument`. Zadatak kaže da unos može biti s konzole ili iz datoteke; napravljene su obje varijante kroz jednu metodu `unos(istream&)`. Format datoteke nije zadan, pa je odabran: prvi redak `r c`, zatim elementi po recima. Datoteka `T07_matrica.txt` koju kod čita nije postojala u mapi (postojeći .cpp je bio iz WIP commita) - sada je kreirana.
+
 ---
 
 <a id="t08"></a>
 
-### T08 · Matrix<T> (at, transpose, operator<<)  <span class="badge d0">? </span>
+### T08 · Matrix<T> (at, transpose, operator<<)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Template, 8.) · **Težina:** ? 
+**Zadatak** (Template, 8.) · **Težina:** ★★☆ srednje
+ — Template klasa s više metoda i dva tipa iznimki (`out_of_range` u `at`, `invalid_argument` u `operator+`), transponiranjem i friend `operator<<`. Svaki dio je jednostavan, ali ih treba pravilno povezati i paziti na const-ispravnost.
 
 <blockquote markdown="1">
 
@@ -6815,12 +7926,22 @@ U main funkciji demonstrirajte zbrajanje, transponiranje i ispisivanje s `Matrix
 
 </blockquote>
 
+**Ključni pojmovi:** template klasa, std::vector<T> (row-major, indeks i*c+j), at() s provjerom granica + std::out_of_range, operator+ + std::invalid_argument, transpose(), friend operator<<
+
+**Ideja rješenja**
+
+`Matrix<T>` čuva `redaka`, `stupaca` i sve elemente u **jednom** `vector<T>` duljine `r*c`; element `(i, j)` je na indeksu `i*stupaca + j` (row-major). Konstruktor `Matrix(size_t r, size_t c, const T& init = T{})` u inicijalizacijskoj listi stvara `data(r*c, init)`, pa nema `new`/`delete` ni pravila trojke.
+
+`at(i, j)` prvo poziva privatnu pomoćnu `provjeri(i, j)` koja baca `std::out_of_range` ako je `i >= redaka` ili `j >= stupaca`, a zatim vraća **referencu** (pa se element može i čitati i pisati: `a.at(i, j) = v`). Postoji i `const` verzija da `at` radi nad `const` matricom.
+
+`operator+` je `const` član: provjeri dimenzije, baci `std::invalid_argument`, inače zbroji vektore element po element (isti raspored u memoriji znači iste indekse) i vrati novu matricu. `transpose()` je također `const` i vraća novu matricu `c x r` u kojoj element `(i, j)` odlazi na `(j, i)`. `operator<<` je `friend` jer mu je lijevi operand `ostream`, ispisuje svaki redak u novom retku s razmacima između elemenata i vraća `os` radi ulančavanja. U `main` se s `Matrix<int>` demonstrira zbrajanje, transponiranje (i dvostruko transponiranje koje vraća original), pisanje kroz `at`, obje iznimke te `const Matrix<double>`.
+
 **Rješenje** — datoteka `03_Template/T08_matrix_full.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak T08 - Matrix<T> (at, transpose, operator<<)   (Template, zadatak 8)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa, std::vector<T> kao spremnik (r*c elemenata,
 //          "row-major" indeksiranje i*c+j), at() s provjerom granica
 //          (std::out_of_range) u const i non-const verziji, operator+
@@ -6970,13 +8091,63 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+a (3x2):
+1 2
+3 4
+5 6
+b (3x2, sve 10):
+10 10
+10 10
+10 10
+a + b:
+11 12
+13 14
+15 16
+transpose(a) (2x3):
+1 3 5
+2 4 6
+transpose(transpose(a)):
+1 2
+3 4
+5 6
+a.at(2, 1) = 6
+nakon a.at(2, 1) = 60:
+1 2
+3 4
+5 60
+Pokusaj a.at(3, 0)...
+Greska: Matrix::at: indeks (3, 0) izvan raspona matrice 3x2
+Pokusaj a + transpose(a)...
+Greska: Matrix::operator+: dimenzije ne odgovaraju (3x2 i 2x3)
+d (const Matrix<double>, sve 1.5):
+1.5 1.5
+1.5 1.5
+d.at(1, 1) = 1.5
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zamjena indeksa u row-major formuli (`j*redaka + i` umjesto `i*stupaca + j`) daje ispremiješanu matricu; rješenje formulu koristi na jednom mjestu i komentira je.
+- `at()` koji vraća kopiju (`T`) umjesto reference pa `m.at(i,j) = x` ne mijenja matricu; ovdje se vraća `T&` (i `const T&` za const objekt).
+- Provjera granica samo za jedan indeks ili sa `>` umjesto `>=`; rješenje provjerava `i >= redaka || j >= stupaca`.
+- `transpose()` koji stvori matricu istih dimenzija `r x c` umjesto `c x r`; ovdje je `Matrix t(stupaca, redaka)`.
+- `operator<<` kao član klase (nemoguće jer je lijevi operand `ostream`) ili koji ne vraća `os`; rješenje ga definira kao `friend` s konvencionalnim potpisom.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne propisuje način spremanja elemenata; odabran je jedan `vector<T>` s row-major indeksiranjem (alternativa `vector<vector<T>>` je korištena u T07). `const` verzija `at()` nije izričito tražena, ali je dodana radi const-ispravnosti. Tekstovi poruka iznimki su vlastiti izbor.
+
 ---
 
 <a id="t09"></a>
 
-### T09 · Matrix (+, -, *)  <span class="badge d0">? </span>
+### T09 · Matrix (+, -, *)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Template, 9.) · **Težina:** ? 
+**Zadatak** (Template, 9.) · **Težina:** ★★☆ srednje
+ — Predložak klase s tri aritmetička operatora, matričnim množenjem s tri ugniježđene petlje i iznimkama za neusklađene dimenzije; nema zahtjevne semantike ni zadanog maina, ali traži više povezanih koncepata (template, operatori, friend, iznimke).
 
 <blockquote markdown="1">
 
@@ -6984,12 +8155,18 @@ Napišite predložak klase Matrix koja predstavlja 2D matricu. Klasa treba sadr�
 
 </blockquote>
 
+**Ključni pojmovi:** template klasa, preopterećenje operatora +, -, *, friend operator<< unutar predloška, iznimke (invalid_argument, out_of_range), vector<vector<T>> kao spremnik, static_assert + is_arithmetic
+
+**Ideja rješenja**
+
+`Matrix<T>` čuva dimenzije (`redaka`, `stupaca`) i elemente u `vector<vector<T>>`, pa memorijom upravlja `vector` i pravilo trojke nije potrebno. Konstruktor `Matrix(r, c, init)` puni matricu zadanom vrijednošću (podrazumijevano `T{}` = 0), a dodatni konstruktor iz `initializer_list<initializer_list<T>>` omogućuje pisanje `Matrix<int> a = {{1,2,3},{4,5,6}};` i baca `invalid_argument` ako retci nisu jednake duljine. Operatori `+` i `-` su `const` članske funkcije koje vraćaju **novu** matricu po vrijednosti; zajednička privatna pomoćna funkcija `provjeriIsteDimenzije` baca `invalid_argument` s porukom u obliku `2x3 i 3x2`. Operator `*` je pravo matrično množenje: provjerava `cols(A) == rows(B)`, rezultat je `rows(A) x cols(B)` inicijaliziran nulama, a element `rez[i][j]` se akumulira kao skalarni produkt i-tog retka lijeve i j-tog stupca desne (`rez[i][j] += a[i][k] * b[k][j]`). `operator()(i, j)` u const i ne-const verziji daje pristup elementu uz provjeru granica (`out_of_range`). `operator<<` je `friend` jer mu je lijevi operand `ostream`, a definiran je **unutar** predloška: tako svaka instanca `Matrix<T>` dobije svoj obični operator i izbjegava se komplicirana prethodna deklaracija predloška funkcije. `static_assert(is_arithmetic<T>::value, ...)` pretvara zahtjev "radi za numeričke tipove" u jasnu poruku prevoditelja ako netko pokuša `Matrix<string>`. `main` demonstrira sve operacije na `int` (uključujući `a*c` i `c*a` različitih dimenzija) i `double`, te zasebno hvata svaku iznimku.
+
 **Rješenje** — datoteka `03_Template/T09_matrix_arithmetic.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak T09 - Matrix (+, -, *)   (Template, zadatak 9)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa, vector<vector<T>> kao spremnik, preopterecenje
 //          operatora +, -, * (vracanje po vrijednosti, const metode),
 //          friend operator<< definiran unutar predloska, iznimke
@@ -7178,6 +8355,65 @@ int main() {
     return 0;
 }
 ```
+
+**Ispis programa**
+
+```text
+a (2x3):
+1 2 3
+4 5 6
+b (2x3):
+6 5 4
+3 2 1
+c (3x2):
+1 2
+3 4
+5 6
+a + b:
+7 7 7
+7 7 7
+a - b:
+-5 -3 -1
+1 3 5
+a * c (2x3 * 3x2 = 2x2):
+22 28
+49 64
+c * a (3x2 * 2x3 = 3x3):
+9 12 15
+19 26 33
+29 40 51
+Greska: Matrix::operator+: dimenzije ne odgovaraju (2x3 i 3x2)
+Greska: Matrix::operator*: dimenzije ne odgovaraju (2x3 i 2x3): broj stupaca lijeve mora biti jednak broju redaka desne
+Greska: Matrix::operator(): indeks (5,0) izvan matrice 2x3
+Greska: Matrix: svi retci moraju imati jednak broj stupaca
+d:
+0.5 1.5
+2.5 3.5
+e:
+1 2
+2 2
+d + e:
+1.5 3.5
+4.5 5.5
+d - e:
+-0.5 -0.5
+0.5 1.5
+d * e:
+3.5 4
+9.5 12
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Množenje matrica nije množenje po elementima: uvjet je `cols(A) == rows(B)`, rezultat je `rows(A) x cols(B)` i treba treća petlja po `k`. Rješenje to eksplicitno provjerava i akumulira u nulama inicijaliziranu matricu.
+- Vraćanje rezultata operatora po referenci na lokalnu varijablu (visi pokazivač) ili mijenjanje lijevog operanda; ovdje su operatori `const` i vraćaju po vrijednosti.
+- `operator<<` kao članska funkcija ne može raditi jer je lijevi operand `ostream`; deklaracija `friend` za predložak izvan klase zahtijeva `template<> ... operator<< <>` sintaksu, što se lako pogriješi. Definicija friend funkcije unutar predloška to zaobilazi.
+- Zaboraviti provjeru dimenzija pa pristupati izvan `vector`-a (nedefinirano ponašanje umjesto iznimke). Rješenje baca `invalid_argument` prije ikakvog pristupa elementima.
+- Ispis `cout << "x = " << a(5,0)` ispiše prefiks prije nego iznimka pukne; vrijednost se prvo sprema u varijablu, a zatim ispisuje.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne daje `main()` ni očekivani ispis, pa je napisan vlastiti demonstracijski `main`. Nije rečeno što napraviti pri neusklađenim dimenzijama; prema uputi voditelja bacaju se iznimke (`std::invalid_argument`). "Osigurajte da klasa radi za bilo koji numerički tip" protumačeno je kao generički predložak + `static_assert(is_arithmetic<T>)`, što namjerno isključuje ne-aritmetičke tipove poput `std::complex` (ako bi to trebalo, dovoljno je obrisati jednu liniju). Konstruktor iz `initializer_list` i `operator()(i,j)` su dodani radi čitljivog testiranja, nisu izričito traženi. Napomena: `T07_matrica.txt` koji se pojavio u mapi kao untracked nije dio ovog zadatka (stvoren je istovremeno za zadatak T07).
 
 ---
 
@@ -7396,9 +8632,10 @@ Zadatak ne daje `main()` ni tip iznimke; odabran je `std::out_of_range`. `dequeu
 
 <a id="t11"></a>
 
-### T11 · BoundedQueue<T, N> (kružni red)  <span class="badge d0">? </span>
+### T11 · BoundedQueue<T, N> (kružni red)  <span class="badge d3">★★★ teško</span>
 
-**Zadatak** (Template, 11.) · **Težina:** ? 
+**Zadatak** (Template, 11.) · **Težina:** ★★★ teško
+ — Kružni buffer s ne-tipskim template parametrom N traži ispravno modulo indeksiranje (head, count, kraj = (head+count)%N) i dvije različite standardne iznimke; lako je pogriješiti u uvjetu punog/praznog reda ili ostaviti front() bez provjere.
 
 <blockquote markdown="1">
 
@@ -7411,12 +8648,18 @@ U main demonstrirajte rad s `BoundedQueue<std::string,4>`.
 
 </blockquote>
 
+**Ključni pojmovi:** template s ne-tipskim parametrom (size_t N), kružni buffer / modulo indeksiranje, std::overflow_error i std::underflow_error, front() vraća referencu (T&), const metode, static_assert
+
+**Ideja rješenja**
+
+`BoundedQueue<T, N>` drži obično polje `T data[N]` (veličina je dio tipa pa nema `new`/`delete`, a time ni pravila trojke), indeks prvog elementa `head` i broj elemenata `count`. Kraj reda se ne pamti posebno nego se računa kao `(head + count) % N` – to je mjesto na koje `push()` upisuje novi element. `pop()` samo pomakne `head = (head + 1) % N` i smanji `count`; ništa se ne kopira, a oslobođeno mjesto na početku polja ponovno iskoristi sljedeći `push()` (kruženje). Stanje reda određuje isključivo `count`: `empty()` je `count == 0`, `full()` je `count == N`, pa nema klasične dvosmislenosti "head == tail". `push()` provjerava `full()` PRIJE upisa i baca `std::overflow_error`, `pop()` i `front()` provjeravaju `empty()` i bacaju `std::underflow_error`. `front()` vraća `T&` (uz `const` preopterećenje) pa se prvi element može mijenjati na mjestu – u main-u `red.front() += " (VIP)"`. Pomoćna metoda `ispisiSpremnik()` ispisuje fizički raspored polja da se vidi kako Luka i Maja završe na indeksima 0 i 1 iako su logički na kraju reda; `static_assert(N > 0)` odbija besmislenu veličinu već pri prevođenju.
+
 **Rješenje** — datoteka `03_Template/T11_bounded_queue_circular.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak T11 - BoundedQueue<T, N> (kruzni red)   (Template, zadatak 11)
-// Tezina: ***  (tesko)
+// Tezina: *** (tesko)
 // Pojmovi: template klasa s ne-tipskim parametrom (size_t N), kruzni buffer
 //          (modulo indeksiranje), std::overflow_error / std::underflow_error,
 //          front() vraca referencu, const metode, static_assert
@@ -7589,6 +8832,39 @@ int main() {
     return 0;
 }
 ```
+
+**Ispis programa**
+
+```text
+Novi red: [] (0/4), prazan? true
+push(Ana)  ->  [Ana] (1/4)
+push(Marko)  ->  [Ana, Marko] (2/4)
+push(Ivana)  ->  [Ana, Marko, Ivana] (3/4)
+push(Petar)  ->  [Ana, Marko, Ivana, Petar] (4/4)
+Pun? true, front = Ana, size = 4
+Greska: push(): red je pun (N = 4)
+Nakon 2x pop(): [Ivana, Petar] (2/4), front = Ivana
+spremnik: [0]=- [1]=- [2]=Ivana [3]=Petar  head=2
+push(Luka), push(Maja): [Ivana, Petar, Luka, Maja] (4/4)
+spremnik: [0]=Luka [1]=Maja [2]=Ivana [3]=Petar  head=2
+Nakon front() += " (VIP)": [Ivana (VIP), Petar, Luka, Maja] (4/4)
+Praznjenje: Ivana (VIP) Petar Luka Maja  ->  [] (0/4), prazan? true
+Greska: pop(): red je prazan
+Greska: front(): red je prazan
+Greska (runtime_error): push(): red je pun (N = 2)
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboraviti modulo: `data[head + count]` ispada iz polja nakon prvog kruženja; rješenje svugdje koristi `% N`.
+- Miješati uvjete punog i praznog reda (oba bi imala `head == tail` da se pamti indeks kraja); rješenje pamti `count` pa su `full()`/`empty()` trivijalni i jednoznačni.
+- Zamijeniti iznimke: `push` u pun red je **overflow** (prelijevanje), `pop` iz praznog je **underflow** (podlijevanje); obje su u `<stdexcept>` i nasljeđuju `runtime_error`.
+- Upisati element pa tek onda provjeriti punoću (red se pokvari), ili `pop()` napisati kao pomicanje svih elemenata (O(N) i gubi smisao kružnog buffera).
+- `front()` bez provjere vraća referencu na "mrtav" podatak; rješenje baca `underflow_error`, a nudi i `const` verziju da radi nad `const` redom.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne kaže što `front()` radi nad praznim redom – odabrano je bacanje `std::underflow_error` (kao i `pop()`). Zadatak ne daje main; napisan je vlastiti prema uputi (napuni 4, 5. push -> iznimka, 2x pop, push opet radi kruženja, pražnjenje, pop/front nad praznim). Dodana je pomoćna metoda `ispisiSpremnik()` (nije tražena) samo radi vizualizacije kruženja indeksa te `static_assert(N > 0)`.
 
 ---
 
@@ -7822,9 +9098,10 @@ Zadatak ne daje `main()`. Maksimalna veličina interpretirana je kao parametar k
 
 <a id="t13"></a>
 
-### T13 · point i tangens  <span class="badge d0">? </span>
+### T13 · point i tangens  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Template, 13.) · **Težina:** ? 
+**Zadatak** (Template, 13.) · **Težina:** ★☆☆ lako
+ — Jedna template struktura s dva člana i jedna obična funkcija koja dijeli y/x i baca iznimku kad je x == 0. Nema rubnih slučajeva osim provjere dijeljenja nulom.
 
 <blockquote markdown="1">
 
@@ -7842,12 +9119,18 @@ Napomena: vrijednost tangensa je y/x.
 
 </blockquote>
 
+**Ključni pojmovi:** template struktura, instanciranje predloška (point<double>), bacanje iznimke, std::domain_error, try/catch po const referenci, provjera ulaza
+
+**Ideja rješenja**
+
+`point<T>` je template **struktura** pa su članovi `x` i `y` javni i program ih čita izravno (`cin >> p.x >> p.y`). Zadatak izričito traži tangens za koordinate tipa `double`, pa je `tg` obična (ne-template) funkcija koja prima `const point<double>&` i vraća `y / x`. Ključna odluka: dijeljenje nulom s `double` **ne ruši** program nego daje `inf`/`nan`, zato se `x == 0.0` provjerava ručno i baca se `std::domain_error` (standardna iznimka za argument izvan domene funkcije, izvedena iz `std::exception`). U `main`-u se poziv `tg(p)` nalazi u `try` bloku, rezultat se ispisuje u formatu `tan(-2.5, 6) = -2.4` (podrazumijevani format `cout`-a daje točno taj ispis), a u `catch (const domain_error& e)` ispisuje se `e.what()`. Dodana je i provjera neuspjelog unosa (`if (!(cin >> ...))`) da program ne radi s neinicijaliziranim vrijednostima.
+
 **Rješenje** — datoteka `03_Template/T13_point_tg.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak T13 - point i tangens   (Template, zadatak 13)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template struktura, obicna funkcija nad instancom
 //          templata (point<double>), bacanje i hvatanje iznimke,
 //          std::domain_error, provjera ulaza
@@ -7904,13 +9187,33 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+tan(-2.5, 6) = -2.4
+Greska: tangens nije definiran (x = 0)
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Osloniti se da će dijeljenje nulom baciti iznimku: s `double` to se NE događa (dobije se `inf`), iznimku moramo baciti sami.
+- Zaboraviti `#include <stdexcept>` za `domain_error`/`runtime_error`.
+- Hvatati iznimku po vrijednosti (`catch (domain_error e)`) umjesto po `const&` - nepotrebno kopiranje i mogući slicing.
+- Pisati `tg` kao član strukture i onda zaboraviti `const`; ovdje je obična funkcija s `const point<double>&` parametrom.
+- Ispisati rezultat u pogrešnom formatu (npr. `setprecision` daje `-2.40000`); podrazumijevani `cout` ispisuje `-2.4` kao u primjeru.
+
+**Napomene uz tekst zadatka**
+
+Primjer unosa nema tekstualne upite (samo dva broja u zasebnim recima), pa program ne ispisuje prompt prije unosa. Nije rečeno koju iznimku baciti - odabran je `std::domain_error` s porukom; `runtime_error` bi bio jednako prihvatljiv.
+
 ---
 
 <a id="t14"></a>
 
-### T14 · double_gt_k (specijalizacija za char)  <span class="badge d0">? </span>
+### T14 · double_gt_k (specijalizacija za char)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Template, 14.) · **Težina:** ? 
+**Zadatak** (Template, 14.) · **Težina:** ★★☆ srednje
+ — Kombinira template funkciju, dva STL algoritma (find + for_each s lambdom), iznimku i eksplicitnu specijalizaciju templata čiji potpis mora točno odgovarati primarnom predlošku. Nijedan dio nije težak sam po sebi, ali ih je nekoliko i specijalizacija je česta točka pogreške.
 
 <blockquote markdown="1">
 
@@ -7918,12 +9221,18 @@ Napišite template funkciju double_gt_k koja prima vektor vec i vrijednost k. Fu
 
 </blockquote>
 
+**Ključni pojmovi:** template funkcija, eksplicitna specijalizacija templata (template<>), std::find, std::for_each + lambda, iznimke (runtime_error, invalid_argument), try/catch
+
+**Ideja rješenja**
+
+Primarni predložak `template <typename T> void double_gt_k(vector<T>& vec, T k)` prima vektor **po referenci** (jer ga mijenja) i vrijednost `k`. Najprije `std::find(vec.begin(), vec.end(), k)` provjerava postoji li `k`; ako vrati `end()`, baca se `std::runtime_error("Vrijednost k nije pronadjena u vektoru")`. Zatim `std::for_each` s lambdom `[&k](T& x){ if (x > k) x *= 2; }` udvostručuje elemente veće od `k` *na mjestu* – lambda prima element po referenci `T&`, inače bi mijenjala kopiju. Eksplicitna specijalizacija piše se kao `template <> void double_gt_k<char>(vector<char>&, char)` – ključna riječ `template<>` i **identičan potpis** kao primarni predložak uz `T = char`; tijelo samo baca `std::invalid_argument` s porukom o krivom tipu. Parametri specijalizacije su bez imena da ne bi bilo upozorenja o nekorištenim parametrima. `main` ima četiri `try` bloka: `int` (k postoji), `double` (k postoji), `int` s nepostojećim `k` (hvata `runtime_error`) i `char` (poziva se specijalizacija). Iznimke se hvataju po `const` referenci na `std::exception` odnosno `std::runtime_error`.
+
 **Rješenje** — datoteka `03_Template/T14_double_gt_k.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak T14 - double_gt_k (specijalizacija za char)   (Template, zadatak 14)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template funkcija, eksplicitna specijalizacija templata,
 //          std::find, std::for_each + lambda, iznimke (runtime_error),
 //          try/catch
@@ -8016,13 +9325,37 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+int prije: 1 5 3 8 2 5 
+int poslije: 1 10 3 16 2 10 
+double prije: 1.5 2.5 4 0.5 
+double poslije: 1.5 2.5 8 0.5 
+Greska (runtime_error): Vrijednost k nije pronadjena u vektoru
+Greska (char): Krivi tip podataka: double_gt_k nije definirana za char
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Ručna `for` petlja umjesto STL algoritama – zadatak izričito traži funkcije standardne biblioteke (`std::find`, `std::for_each`/`std::transform`).
+- Lambda koja prima element po vrijednosti (`T x`) pa mijenja kopiju – vektor ostaje nepromijenjen; treba `T& x`.
+- Specijalizacija napisana bez `template<>` ili s drukčijim potpisom (npr. `const char&` umjesto `char`) – prevoditelj to ne prepoznaje kao specijalizaciju nego kao grešku/obično preopterećenje.
+- Poziv `double_gt_k(vd, 2)` za `vector<double>` – dedukcija `T` daje `double` iz vektora i `int` iz `k`, pa je poziv dvosmislen; literal mora biti istog tipa (`2.0`) ili se `T` navede eksplicitno.
+- Zaboravljena provjera postojanja `k` prije transformacije ili hvatanje iznimke po vrijednosti umjesto `const exception&`.
+
+**Napomene uz tekst zadatka**
+
+Poruka iz zadatka "Vrijednost k nije pronađena u vektoru" napisana je ASCII-jem ("pronadjena") jer izvorni kod smije sadržavati samo ASCII. Tip iznimke za char nije zadan – odabran je `std::invalid_argument` (poruka o krivom tipu podataka); `k` se prima po vrijednosti prema uputi voditelja. Nema zadanog main-a, pa je napisan vlastiti koji pokriva sve četiri situacije.
+
 ---
 
 <a id="t15"></a>
 
-### T15 · maxElement (iteratori)  <span class="badge d0">? </span>
+### T15 · maxElement (iteratori)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Template, 15.) · **Težina:** ? 
+**Zadatak** (Template, 15.) · **Težina:** ★☆☆ lako
+ — Jedna kratka template funkcija koja omota `std::max_element`; jedini rubni slučaj je prazan raspon. Novost za studenta je da je template parametar tip iteratora i kako iz njega dobiti tip elementa.
 
 <blockquote markdown="1">
 
@@ -8030,12 +9363,18 @@ Napišite predložak funkcije maxElement koja prima dva iteratora i vraća najve
 
 </blockquote>
 
+**Ključni pojmovi:** template funkcija nad iteratorima, std::max_element, std::iterator_traits, genericnost prema spremniku (vector, list, polje), iznimka za prazan raspon
+
+**Ideja rješenja**
+
+Predložak `template <typename It> typename iterator_traits<It>::value_type maxElement(It first, It last)` ima kao template parametar **tip iteratora**, a ne tip spremnika – zato ista funkcija radi za `vector<int>::iterator`, `list<double>::iterator`, `int*` (obično polje) i bilo koji podraspon. Tip elementa (povratni tip) dobiva se iz iteratora preko `std::iterator_traits<It>::value_type` (ispred mora stajati `typename` jer je to zavisni tip); alternativa u C++14+ je jednostavno `auto`. Tijelo prvo provjerava `first == last` i za prazan raspon baca `std::invalid_argument`, jer `std::max_element` tada vraća `last` koji se ne smije dereferencirati. Inače vraća `*max_element(first, last)` – algoritam vraća **iterator** na najveći element, pa ga dereferenciramo i vraćamo kopiju vrijednosti. `main` demonstrira `vector<int>`, `list<double>` (dvosmjerni iteratori bez `operator[]`), `vector<string>` (leksikografska usporedba), obično polje preko `std::begin/std::end`, podraspon `vi.begin(), vi.begin()+3` te prazan vektor u `try/catch`.
+
 **Rješenje** — datoteka `03_Template/T15_max_element.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak T15 - maxElement (iteratori)   (Template, zadatak 15)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template funkcija nad iteratorima, std::max_element,
 //          std::iterator_traits, genericnost prema spremniku
 //          (vector, list, polje), iznimka za prazan raspon
@@ -8106,13 +9445,37 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+vector<int>     max = 9
+list<double>    max = 8.25
+vector<string>  max = sljiva
+int polje       max = 12
+vi prva 3       max = 9
+Greska (prazan vektor): Prazan raspon - nema najveceg elementa
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Template parametar postavljen na tip spremnika (`vector<T>&`) umjesto na tip iteratora – onda funkcija ne radi za `std::list` niti za podraspone, što zadatak izričito traži.
+- Vraćanje iteratora umjesto elementa, ili zaboravljena dereferenca `*max_element(...)`.
+- Nema provjere praznog raspona – `*max_element(first, last)` na praznom rasponu dereferencira `end()` (nedefinirano ponašanje).
+- Ispuštena riječ `typename` ispred `iterator_traits<It>::value_type` – kod se ne prevodi jer je riječ o zavisnom tipu.
+- Ručno pisanje petlje za traženje maksimuma umjesto zadanog algoritma `std::max_element`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne kaže vraća li se element ili iterator – "vraća najveći element" protumačeno je kao vrijednost (kopija). Ponašanje za prazan raspon nije zadano; prema uputi voditelja baca se `std::invalid_argument`. Nema zadanog main-a, pa je napisan vlastiti s vector, list, string, poljem, podrasponom i praznim rasponom.
+
 ---
 
 <a id="t16"></a>
 
-### T16 · Box  <span class="badge d0">? </span>
+### T16 · Box  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Template, 16.) · **Težina:** ? 
+**Zadatak** (Template, 16.) · **Težina:** ★☆☆ lako
+ — Jedna template klasa s jednim članom i dvije trivijalne metode; jedini koncept je instanciranje predloška s različitim tipovima.
 
 <blockquote markdown="1">
 
@@ -8120,17 +9483,106 @@ Napišite predložak (template) klase Box koja može pohraniti jedan element bil
 
 </blockquote>
 
+**Ključni pojmovi:** template klasa, set/get metode, const metoda, prijenos po const referenci, T() kao zadana vrijednost
+
+**Ideja rješenja**
+
+Klasa `Box<T>` ima jedan privatni član `T value`. Zadani konstruktor inicijalizira ga s `T()` (nula za brojeve, prazan string za `std::string`) da `Box<int> b;` ne sadrži smeće, a drugi konstruktor prima početnu vrijednost. `set()` prima `const T&` da se veliki tipovi ne kopiraju, a `get()` je `const` metoda koja vraća `const T&` — bez kopije, a pozivatelj ne može kroz referencu mijenjati sadržaj. Kompajler za svaki upotrijebljeni tip (`Box<int>`, `Box<double>`, `Box<string>`) generira zasebnu klasu. U `main()` se demonstrira `set()`/`get()` za sva tri tipa, korištenje `get()` unutar izraza (`bd.set(bd.get() * 2)`), implicitna pretvorba `"Pozdrav"` u `std::string` te poziv `get()` nad `const` objektom, što radi samo zato što je metoda označena kao `const`.
+
 **Rješenje** — datoteka `03_Template/T16_box.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak T16 - Box   (Template, zadatak 16)
+// Tezina: * (lako)
+// Pojmovi: template klasa, set/get metode, const metoda,
+//          prijenos po const referenci, T() kao zadana vrijednost,
+//          instanciranje templata (int, double, string)
+// ------------------------------------------------------------
+// Template klasa Box<T> cuva jedan element tipa T. set() postavlja
+// vrijednost, get() je vraca. U main() se stvaraju Box<int>,
+// Box<double> i Box<string> i demonstrira rad obje funkcije.
+// ============================================================
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+// T je "parametar tipa": kompajler za svaki upotrijebljeni tip
+// (Box<int>, Box<double>, ...) generira zasebnu klasu.
+template <typename T>
+class Box {
+private:
+    T value;
+
+public:
+    // T() je vrijednost "nula" za brojeve, prazan string za std::string...
+    // pa Box<int> b; ne ostavlja smece u value.
+    Box() : value(T()) {}
+    explicit Box(const T& v) : value(v) {}
+
+    // const referenca: za velike tipove (string) izbjegavamo kopiranje.
+    void set(const T& v) { value = v; }
+
+    // const metoda: dohvat ne smije mijenjati objekt, pa get() radi i
+    // nad const objektom. Vraca const referencu -> nema kopije, a
+    // pozivatelj ne moze kroz nju promijeniti sadrzaj kutije.
+    const T& get() const { return value; }
+};
+
+int main() {
+    // Box<int>: prazna kutija, pa set()
+    Box<int> bi;
+    cout << "Box<int> prije set(): " << bi.get() << endl;   // 0 (T() = int() = 0)
+    bi.set(42);
+    cout << "Box<int> nakon set(42): " << bi.get() << endl;
+
+    // Box<double>: vrijednost zadana u konstruktoru, pa promijenjena
+    Box<double> bd(3.14);
+    cout << "Box<double>: " << bd.get() << endl;
+    bd.set(bd.get() * 2);                 // get() se moze koristiti u izrazu
+    cout << "Box<double> nakon set(2 * 3.14): " << bd.get() << endl;
+
+    // Box<string>: "Pozdrav" (const char*) implicitno postaje std::string
+    Box<string> bs;
+    bs.set("Pozdrav");
+    cout << "Box<string>: " << bs.get()
+         << " (duljina " << bs.get().size() << ")" << endl;
+
+    // get() radi i nad const objektom jer je const metoda
+    const Box<string> bc("Konstantna kutija");
+    cout << "const Box<string>: " << bc.get() << endl;
+
+    return 0;
+}
+```
+
+**Ispis programa**
+
+```text
+Box<int> prije set(): 0
+Box<int> nakon set(42): 42
+Box<double>: 3.14
+Box<double> nakon set(2 * 3.14): 6.28
+Box<string>: Pozdrav (duljina 7)
+const Box<string>: Konstantna kutija
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboraviti `const` na `get()` — tada se `get()` ne može pozvati nad `const Box<T>` objektom (rješenje: `const T& get() const`).
+- Pisati `template <typename T>` samo iznad klase, a onda kod definicije metoda izvan klase zaboraviti ponoviti `template <typename T>` i `Box<T>::` — ovdje su metode definirane unutar klase pa toga nema.
+- Ostaviti član neinicijaliziran u zadanom konstruktoru; `value(T())` daje definiranu vrijednost za svaki tip.
+- Primati parametar `set(T v)` po vrijednosti — radi, ali nepotrebno kopira `std::string`; ispravno je `const T&`.
 
 ---
 
 <a id="t17"></a>
 
-### T17 · Pair (usporedba)  <span class="badge d0">? </span>
+### T17 · Pair (usporedba)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Template, 17.) · **Težina:** ? 
+**Zadatak** (Template, 17.) · **Težina:** ★☆☆ lako
+ — Jedna template klasa s dva get-a i jednom usporedbom; nema rubnih slučajeva, samo se mora znati sintaksa predloška s dva parametra i friend operator<<.
 
 <blockquote markdown="1">
 
@@ -8138,17 +9590,140 @@ Napišite predložak klase Pair koja pohranjuje par podataka bilo kojeg tipa. Im
 
 </blockquote>
 
+**Ključni pojmovi:** template klasa s dva parametra tipa, zadani template argument, funkcija za usporedbu / operator==, const get metode, friend operator<< u templatu, template funkcija nad template klasom
+
+**Ideja rješenja**
+
+Klasa je `Pair<T1, T2 = T1>`: dva parametra tipa omogućuju i miješane parove (`Pair<int, string>`), a zadani argument `T2 = T1` dopušta kraći zapis `Pair<int>` umjesto `Pair<int, int>`. `getFirst()` i `getSecond()` su `const` metode koje vraćaju `const` referencu. Funkcija za usporedbu `isEqual(const Pair& other) const` vraća `true` kad su jednaki i prvi i drugi element — oslanja se na `operator==` tipova `T1` i `T2`, pa radi za `int`, `double`, `string`... `operator==` i `operator!=` su samo ljepši zapis iste usporedbe. `operator<<` je `friend` definiran unutar klase jer je lijevi operand `ostream`; definicijom unutar predloška izbjegava se komplicirana sintaksa friend-templata. Pomoćna template funkcija `usporedi(const Pair<T1,T2>&, const Pair<T1,T2>&)` pokazuje kako kompajler sam deducira `T1` i `T2` iz argumenata. U `main()` se testira `Pair<int>`, `Pair<double>`, `Pair<string>` (usporedba je osjetljiva na velika/mala slova) i `Pair<int, string>`.
+
 **Rješenje** — datoteka `03_Template/T17_pair_compare.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak T17 - Pair (usporedba)   (Template, zadatak 17)
+// Tezina: * (lako)
+// Pojmovi: template klasa s dva parametra tipa, zadani template
+//          argument (T2 = T1), const get metode, funkcija za usporedbu,
+//          operator== i operator!=, friend operator<<
+// ------------------------------------------------------------
+// Template klasa Pair<T1, T2> cuva par vrijednosti. getFirst() i
+// getSecond() vracaju elemente, isEqual() (i operator==/!=) usporedjuje
+// dva para: jednaki su ako su im jednaki i prvi i drugi element.
+// Testira se s int, double, string i mjesovitim parom (int, string).
+// ============================================================
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+// Dva parametra tipa da par moze cuvati i razlicite tipove (int, string).
+// Zadani argument T2 = T1 dopusta kraci zapis Pair<int> umjesto Pair<int, int>.
+template <typename T1, typename T2 = T1>
+class Pair {
+private:
+    T1 first;
+    T2 second;
+
+public:
+    Pair(const T1& f, const T2& s) : first(f), second(s) {}
+
+    // const metode: dohvat ne mijenja par; const referenca -> bez kopiranja
+    const T1& getFirst() const { return first; }
+    const T2& getSecond() const { return second; }
+
+    // Funkcija za usporedbu: parovi su jednaki kad su im jednaki oba
+    // elementa. Radi za svaki tip koji ima operator== (int, double,
+    // string...). Parametar je const referenca, metoda je const jer
+    // ne mijenja ni jedan od dva para.
+    bool isEqual(const Pair& other) const {
+        return first == other.first && second == other.second;
+    }
+
+    // Operatori su samo "ljepsi" zapis iste usporedbe.
+    bool operator==(const Pair& other) const { return isEqual(other); }
+    bool operator!=(const Pair& other) const { return !isEqual(other); }
+
+    // friend jer je lijevi operand ostream. Definiran unutar templata pa
+    // za svaki Pair<T1,T2> nastaje obicna funkcija s pristupom privatnim
+    // clanovima (bez komplicirane sintakse za friend template).
+    friend ostream& operator<<(ostream& os, const Pair& p) {
+        return os << "(" << p.first << ", " << p.second << ")";
+    }
+};
+
+// Pomocna template funkcija: ispisuje rezultat usporedbe dva para
+// bilo kojeg tipa (T1, T2 se izvode iz argumenata).
+template <typename T1, typename T2>
+void usporedi(const Pair<T1, T2>& a, const Pair<T1, T2>& b) {
+    cout << a << " i " << b << " su "
+         << (a.isEqual(b) ? "jednaki" : "razliciti") << endl;
+}
+
+int main() {
+    // Pair<int> = Pair<int, int> zahvaljujuci zadanom argumentu T2 = T1
+    Pair<int> a(1, 2), b(1, 2), c(2, 1);
+    cout << "a = " << a << ": prvi = " << a.getFirst()
+         << ", drugi = " << a.getSecond() << endl;
+    usporedi(a, b);
+    usporedi(a, c);       // isti elementi, drugi redoslijed -> razliciti
+
+    Pair<double> d1(1.5, 2.25), d2(1.5, 2.5);
+    usporedi(d1, d2);
+    cout << "d1 != d2 ? " << (d1 != d2 ? "da" : "ne") << endl;
+
+    // string: usporedba je osjetljiva na velika/mala slova ("Ivo" != "ivo")
+    Pair<string> s1("Ana", "Ivo"), s2("Ana", "Ivo"), s3("Ana", "ivo");
+    usporedi(s1, s2);
+    usporedi(s1, s3);
+    cout << "s1 == s2 ? " << (s1 == s2 ? "da" : "ne") << endl;
+
+    // mjesoviti par: razliciti tipovi prvog i drugog elementa
+    Pair<int, string> m1(1, "jedan"), m2(1, "jedan"), m3(2, "dva");
+    cout << "m1 = " << m1 << ", drugi element ima "
+         << m1.getSecond().size() << " slova" << endl;
+    usporedi(m1, m2);
+    usporedi(m1, m3);
+
+    return 0;
+}
+```
+
+**Ispis programa**
+
+```text
+a = (1, 2): prvi = 1, drugi = 2
+(1, 2) i (1, 2) su jednaki
+(1, 2) i (2, 1) su razliciti
+(1.5, 2.25) i (1.5, 2.5) su razliciti
+d1 != d2 ? da
+(Ana, Ivo) i (Ana, Ivo) su jednaki
+(Ana, Ivo) i (Ana, ivo) su razliciti
+s1 == s2 ? da
+m1 = (1, jedan), drugi element ima 5 slova
+(1, jedan) i (1, jedan) su jednaki
+(1, jedan) i (2, dva) su razliciti
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Usporediti samo prvi element (ili samo drugi) — parovi su jednaki tek kad su jednaka OBA elementa (`first == other.first && second == other.second`).
+- Zaboraviti `const` na metodi usporedbe i na parametru; tada se usporedba ne može pozvati nad `const` parovima niti s privremenim objektima.
+- Pokušati definirati `operator<<` kao člansku funkciju — lijevi operand je `ostream`, pa mora biti slobodna (friend) funkcija.
+- Pisati `Pair<int, string>` s jednim parametrom `template <typename T>` — s jednim parametrom oba elementa moraju biti istog tipa.
+- Unutar template klase pisati `Pair<T1, T2>&` umjesto `Pair&` nije greška, ali `Pair` se unutar klase smije koristiti bez argumenata (injected class name).
+
+**Napomene uz tekst zadatka**
+
+Zadatak kaže "funkcija za usporedbu" bez preciziranja — odabrana je usporedba na jednakost (`isEqual`) uz `operator==`/`operator!=`, a ne leksikografski poredak. "Par podataka bilo kojeg tipa" protumačeno je kao dva neovisna parametra tipa `T1`, `T2` sa zadanim `T2 = T1`, pa rade i `Pair<int>` i `Pair<int, string>`.
 
 ---
 
 <a id="t18"></a>
 
-### T18 · Pair (getFirst, getSecond)  <span class="badge d0">? </span>
+### T18 · Pair (getFirst, getSecond)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Template, 18.) · **Težina:** ? 
+**Zadatak** (Template, 18.) · **Težina:** ★☆☆ lako
+ — Najjednostavnija varijanta Pair-a: dva člana, konstruktor i dva get-a; jedini koncept je predložak s dva parametra tipa.
 
 <blockquote markdown="1">
 
@@ -8156,17 +9731,117 @@ Napišite predložak (template) klase Pair koja pohranjuje dva elementa bilo koj
 
 </blockquote>
 
+**Ključni pojmovi:** template klasa s dva parametra tipa, const get metode, lista inicijalizacije, template funkcija nad template klasom, dedukcija argumenata templata
+
+**Ideja rješenja**
+
+Klasa `Pair<T1, T2>` ima privatne članove `T1 first` i `T2 second`; dva parametra tipa su nužna jer zadatak izričito traži elemente različitih tipova (`Pair<int, string>`). Konstruktor prima oba elementa po `const` referenci i puni članove kroz listu inicijalizacije (izravna konstrukcija umjesto zadani konstruktor + pridruživanje). `getFirst()` i `getSecond()` su `const` metode koje vraćaju `const T1&` odnosno `const T2&` — nema kopije, a par se izvana ne može promijeniti. Ispis je namjerno ostavljen izvan klase: template funkcija `ispisi(const string&, const Pair<T1,T2>&)` koristi isključivo javne get funkcije, a kompajler sam deducira `T1` i `T2` iz argumenta, pa se poziva samo `ispisi("p1", p1)`. U `main()` se stvaraju `Pair<int,string>`, `Pair<string,double>`, `Pair<int,int>`, `Pair<char,bool>` i `const Pair<string,string>`; posljednji pokazuje da get metode rade i nad `const` objektom, a zbrajanje `getFirst() + getSecond()` pokazuje da se vraćene vrijednosti mogu koristiti u izrazima.
+
 **Rješenje** — datoteka `03_Template/T18_pair_get.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak T18 - Pair (getFirst, getSecond)   (Template, zadatak 18)
+// Tezina: * (lako)
+// Pojmovi: template klasa s dva parametra tipa, const get metode,
+//          konstruktor s listom inicijalizacije, template funkcija
+//          nad template klasom, dedukcija argumenata templata
+// ------------------------------------------------------------
+// Template klasa Pair<T1, T2> cuva dva elementa (mogu biti razlicitih
+// tipova). getFirst() i getSecond() vracaju elemente. U main() se
+// stvaraju parovi Pair<int, string>, Pair<string, double>, ... i
+// ispisuju im se vrijednosti pomocu get funkcija.
+// ============================================================
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+// Dva parametra tipa: prvi i drugi element smiju biti razlicitih tipova
+// (npr. Pair<int, string>). Za isti tip pise se Pair<int, int>.
+template <typename T1, typename T2>
+class Pair {
+private:
+    T1 first;
+    T2 second;
+
+public:
+    // Lista inicijalizacije: clanovi se izravno konstruiraju iz argumenata
+    // (bez zadanog konstruktora + naknadnog pridruzivanja).
+    // const referenca: bez kopiranja velikih tipova (string).
+    Pair(const T1& f, const T2& s) : first(f), second(s) {}
+
+    // const metode: dohvat ne mijenja par, pa rade i nad const objektom.
+    // Vracaju const referencu -> nema kopije, a par se izvana ne moze
+    // promijeniti kroz vracenu referencu.
+    const T1& getFirst() const { return first; }
+    const T2& getSecond() const { return second; }
+};
+
+// Template funkcija koja radi s bilo kojim Pair<T1, T2>: tipove T1 i T2
+// kompajler sam izvodi iz argumenta (dedukcija), pa se poziva samo
+// ispisi(p). Ispis ide iskljucivo preko javnih get funkcija.
+template <typename T1, typename T2>
+void ispisi(const string& ime, const Pair<T1, T2>& p) {
+    cout << ime << ": prvi = " << p.getFirst()
+         << ", drugi = " << p.getSecond() << endl;
+}
+
+int main() {
+    // int i string: "jedan" (const char*) implicitno postaje std::string
+    Pair<int, string> p1(1, "jedan");
+    ispisi("p1 <int, string>", p1);
+
+    // string i double
+    Pair<string, double> p2("pi", 3.14159);
+    ispisi("p2 <string, double>", p2);
+
+    // dva ista tipa
+    Pair<int, int> p3(10, 20);
+    ispisi("p3 <int, int>", p3);
+    cout << "  zbroj elemenata p3: " << p3.getFirst() + p3.getSecond() << endl;
+
+    // char i bool
+    Pair<char, bool> p4('A', true);
+    cout << "p4 <char, bool>: prvi = " << p4.getFirst()
+         << ", drugi = " << boolalpha << p4.getSecond() << endl;
+
+    // get funkcije su const pa rade i nad const objektom
+    const Pair<string, string> p5("ime", "prezime");
+    ispisi("p5 const <string, string>", p5);
+    cout << "  spojeno: " << p5.getFirst() + " " + p5.getSecond() << endl;
+
+    return 0;
+}
+```
+
+**Ispis programa**
+
+```text
+p1 <int, string>: prvi = 1, drugi = jedan
+p2 <string, double>: prvi = pi, drugi = 3.14159
+p3 <int, int>: prvi = 10, drugi = 20
+  zbroj elemenata p3: 30
+p4 <char, bool>: prvi = A, drugi = true
+p5 const <string, string>: prvi = ime, drugi = prezime
+  spojeno: ime prezime
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Koristiti jedan parametar tipa `template <typename T>` — tada `Pair<int, string>` ne može postojati; trebaju dva parametra `T1` i `T2`.
+- Zaboraviti `const` na `getFirst()`/`getSecond()` pa ih nije moguće pozvati nad `const Pair` objektom ili kroz `const` referencu u funkciji `ispisi`.
+- Pisati konstruktor `Pair(T1 f, T2 s) { first = f; second = s; }` — radi, ali nepotrebno kopira i zahtijeva zadani konstruktor članova; ispravnije je `const T1&` + lista inicijalizacije.
+- Kod template funkcije koja prima `Pair` zaboraviti navesti `Pair<T1, T2>` (izvan klase ime `Pair` bez argumenata nije tip).
 
 ---
 
 <a id="t19"></a>
 
-### T19 · Point (udaljenost od ishodišta)  <span class="badge d0">? </span>
+### T19 · Point (udaljenost od ishodišta)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Template, 19.) · **Težina:** ? 
+**Zadatak** (Template, 19.) · **Težina:** ★☆☆ lako
+ — Jedna template klasa s dva člana, konstruktorom i jednom const metodom koja računa sqrt(x*x+y*y) i baca iznimku u ishodištu. Jedini detalj vrijedan pažnje je redoslijed ispisa u slučaju iznimke.
 
 <blockquote markdown="1">
 
@@ -8184,12 +9859,18 @@ Napomena: Udaljenost se računa kao `sqrt(x*x + y*y)`.
 
 </blockquote>
 
+**Ključni pojmovi:** template klasa, const metoda, sqrt iz <cmath>, std::runtime_error s porukom, try/catch u main-u, redoslijed evaluacije lanca <<
+
+**Ideja rješenja**
+
+`Point<T>` ima privatne članove `x`, `y`, konstruktor s podrazumijevanim vrijednostima `T()` i gettere. Metoda `distance_to_origin()` je `const` (ne mijenja točku) i vraća `double` neovisno o `T`, jer je korijen realan broj (npr. `Point<int>(1,1)` ima udaljenost 1.41421). Prvo se provjerava `x == T() && y == T()` i u tom slučaju baca `std::runtime_error` s porukom; tek onda se računa `sqrt(dx*dx + dy*dy)` gdje su `dx`, `dy` eksplicitno pretvoreni u `double` (izbjegava int overflow i osigurava poziv `sqrt(double)` na svakom kompajleru). U `main`-u se čitaju `x` i `y` uz upite `Unesi x: ` / `Unesi y: `, konstruira `Point<double>` i u `try` bloku se udaljenost **najprije sprema u varijablu**, pa tek onda ispisuje - inače bi tekst `Udaljenost od ishodista: ` bio ispisan prije nego što metoda baci iznimku. Podrazumijevani format `cout`-a ispisuje `5`, a ne `5.0`, kako traži primjer.
+
 **Rješenje** — datoteka `03_Template/T19_point_distance.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak T19 - Point (udaljenost od ishodista)   (Template, zadatak 19)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template klasa, const metoda, sqrt iz <cmath>,
 //          bacanje iznimke s porukom (std::runtime_error),
 //          try/catch u main-u
@@ -8266,6 +9947,26 @@ int main() {
     return 0;
 }
 ```
+
+**Ispis programa**
+
+```text
+Unesi x: Unesi y: Udaljenost od ishodista: 5
+
+Unesi x: Unesi y: Greska: tocka je u ishodistu - udaljenost nije definirana
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Pisati `cout << "Udaljenost...: " << p.distance_to_origin()` - u C++17 lanac `<<` se evaluira slijeva nadesno pa se labela ispiše prije iznimke i poruka o grešci završi u istom retku; rješenje: prvo izračunaj u varijablu, pa ispiši.
+- Zaboraviti `const` na `distance_to_origin()` (metoda ne mijenja objekt; bez `const` se ne može pozvati na `const Point`).
+- Vratiti `T` umjesto `double` - za `Point<int>` bi se korijen odrezao na cijeli broj.
+- Zaboraviti `#include <cmath>` (`sqrt`) ili `#include <stdexcept>` (`runtime_error`).
+- Nametnuti `fixed`/`setprecision` pa ispisati `5.00000` umjesto `5` iz primjera.
+
+**Napomene uz tekst zadatka**
+
+Primjer u PDF-u ima tipfeler 'šishodita' - ispisuje se 'Udaljenost od ishodista' (ASCII, bez dijakritika). Nije zadano koji tip koristiti u main-u; odabran je `Point<double>` da rade i realni unosi, a za 3 i 4 ispis je `5` kao u primjeru. Vrsta iznimke nije zadana - korišten je `std::runtime_error` s porukom.
 
 ---
 
@@ -8374,9 +10075,10 @@ Main je preuzet doslovno (samo uvučen). Stringovi u zadanom mainu nemaju razmak
 
 <a id="i01"></a>
 
-### I01 · Unos pozitivnih brojeva uz iznimke  <span class="badge d0">? </span>
+### I01 · Unos pozitivnih brojeva uz iznimke  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Iznimke, 1.) · **Težina:** ? 
+**Zadatak** (Iznimke, 1.) · **Težina:** ★☆☆ lako
+ — Jedna funkcija za unos i jedna pomocna za validaciju stringa; jedini koncepti su bacanje i hvatanje iznimke te provjera znamenki. Nema klasa ni slozene semantike.
 
 <blockquote markdown="1">
 
@@ -8384,20 +10086,33 @@ Napišite funkciju koji traži unos brojeva od korisnika i brojeve sprema u vekt
 
 </blockquote>
 
+**Ključni pojmovi:** iznimke (throw / try / catch), std::invalid_argument, validacija stringa (isdigit), std::stoi i std::out_of_range, vektor po referenci, redoslijed catch blokova
+
+**Ideja rješenja**
+
+Funkcija `unosBrojeva(vector<int>&)` u petlji cita string s `cin >> unos`, pretvara ga pomocnom funkcijom `pretvoriUBroj` u `int`, a rezultat 0 prekida petlju (0 se ne sprema). Vektor se prima **po referenci** pa `main` i nakon iznimke ima sve brojeve unesene prije greske i ispisuje ih u oba slucaja.
+
+`pretvoriUBroj(const string&)` radi u tri koraka. (1) Provjera oblika: eventualni vodeci `-` pa barem jedna znamenka i nista drugo (`isdigit` uz cast u `unsigned char`); sve ostalo (slova, decimalni brojevi, `+5`, sam `-`, `-abc`) baca `invalid_argument` s porukom "'...' nije pozitivan cijeli broj". (2) Kad znamo da je string cijeli broj, primjenjuju se pravila zadatka: vodeci `-` znaci negativan broj (posebna poruka), a string dulji od jednog znaka koji pocinje nulom ("007", "00") baca iznimku "broj ne smije pocinjati nulom" - nula smije biti samo sama, kao signal za kraj. (3) `stoi` pretvara string u broj; njegov `out_of_range` (prevelik broj) hvatamo i **prevodimo** u nas `invalid_argument` s razumljivom porukom, pa iz funkcije prema `main`-u izlazi samo `invalid_argument`.
+
+U `main`-u je poziv unutar `try`, a catch blokovi idu od izvedene klase (`invalid_argument`) prema baznoj (`exception`) jer bi obrnuti redoslijed "progutao" sve iznimke u prvom bloku. Bazni blok u praksi hvata samo `runtime_error` koji funkcija baca ako ulaz zavrsi bez unesene 0 (EOF, Ctrl+D), umjesto da se vrti u beskonacnoj petlji.
+
+Nakon recenzije ispravljeno: (a) brojevi s vodecom nulom sada bacaju iznimku, kako trazi uputa voditelja ("nula-vodeci broj -> baci iznimku"); (b) sam znak `-` vise se ne prijavljuje kao "negativan broj" nego prolazi kroz provjeru oblika i dobiva tocnu poruku da nije cijeli broj.
+
 **Rješenje** — datoteka `04_Iznimke/I01_unos_brojeva.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak I01 - Unos pozitivnih brojeva uz iznimke   (Iznimke, zadatak 1)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: iznimke (throw / try / catch), std::invalid_argument,
 //          validacija stringa (isdigit), std::stoi, vektor po referenci,
 //          redoslijed catch blokova (izvedena prije bazne)
 // ------------------------------------------------------------
 // Funkcija trazi od korisnika unos brojeva kao stringova i sprema ih u
 // vektor. Dozvoljeni su samo pozitivni cijeli brojevi; unos zavrsava s 0.
-// Nevazeci unos (slovo, negativan broj, decimalni broj...) baca iznimku
-// koju main hvata, a zatim ispisuje vektor s dotad unesenim brojevima.
+// Nevazeci unos (slovo, negativan broj, decimalni broj, broj s vodecom
+// nulom...) baca iznimku koju main hvata, a zatim ispisuje vektor s dotad
+// unesenim brojevima.
 // ============================================================
 #include <iostream>
 #include <string>
@@ -8406,22 +10121,28 @@ Napišite funkciju koji traži unos brojeva od korisnika i brojeve sprema u vekt
 #include <cctype>     // isdigit
 using namespace std;
 
-// Pretvara uneseni string u nenegativan cijeli broj.
+// Pretvara uneseni string u nenegativan cijeli broj (0 je signal za kraj).
 // Baca std::invalid_argument ako string nije ispravan unos.
 int pretvoriUBroj(const string& s) {
-    // negativan broj prepoznajemo posebno da bismo dali jasniju poruku
-    if (s[0] == '-')
-        throw invalid_argument("negativni brojevi nisu dozvoljeni: " + s);
-
-    // dozvoljene su samo znamenke: tako otpadaju slova, decimalni brojevi,
-    // predznak '+', razmaci... (cast u unsigned char: isdigit nije definiran
-    // za negativne vrijednosti char-a, npr. za znakove izvan ASCII-ja)
-    for (char c : s)
-        if (!isdigit(static_cast<unsigned char>(c)))
+    // 1) oblik: eventualni vodeci '-' pa barem jedna znamenka i NISTA drugo;
+    //    tako otpadaju slova, decimalni brojevi, predznak '+', sam '-'...
+    //    (cast u unsigned char: isdigit nije definiran za negativne vrijednosti
+    //    char-a, npr. za znakove izvan ASCII-ja)
+    size_t pocetak = (s[0] == '-') ? 1 : 0;
+    if (pocetak == s.size())   // prazan string ili sam '-' - nema znamenki
+        throw invalid_argument("'" + s + "' nije pozitivan cijeli broj");
+    for (size_t i = pocetak; i < s.size(); ++i)
+        if (!isdigit(static_cast<unsigned char>(s[i])))
             throw invalid_argument("'" + s + "' nije pozitivan cijeli broj");
 
-    // stoi sam baca std::out_of_range ako broj ne stane u int; tu iznimku
-    // "prevodimo" u nasu s razumljivom porukom (poruka od stoi je samo "stoi")
+    // 2) sada znamo da je s cijeli broj - provjeravamo dodatna pravila zadatka
+    if (pocetak == 1)
+        throw invalid_argument("negativni brojevi nisu dozvoljeni: " + s);
+    if (s.size() > 1 && s[0] == '0')   // "007", "00": nula smije biti samo sama
+        throw invalid_argument("broj ne smije pocinjati nulom: " + s);
+
+    // 3) stoi sam baca std::out_of_range ako broj ne stane u int; tu iznimku
+    //    "prevodimo" u nasu s razumljivom porukom (poruka od stoi je samo "stoi")
     try {
         return stoi(s);
     }
@@ -8463,7 +10184,7 @@ int main() {
     catch (const invalid_argument& e) {   // nas nevazeci unos
         cout << "Greska u unosu: " << e.what() << endl;
     }
-    catch (const exception& e) {          // ostalo: out_of_range iz stoi, runtime_error...
+    catch (const exception& e) {          // ostalo, npr. runtime_error (kraj ulaza bez 0)
         // bazna klasa mora doci NAKON izvedene, inace bi "progutala" sve iznimke
         cout << "Greska: " << e.what() << endl;
     }
@@ -8474,6 +10195,54 @@ int main() {
 }
 ```
 
+**Ispis programa** (ulaz: `3\n8\n0\n`)
+
+```text
+== printf '3\n8\n0\n' ==
+Unesite pozitivan cijeli broj (0 za kraj): Unesite pozitivan cijeli broj (0 za kraj): Unesite pozitivan cijeli broj (0 za kraj): Unos uspjesno zavrsen.
+Uneseni brojevi (2): 3 8 
+
+== printf '5\n7\nabc\n' ==
+Unesite pozitivan cijeli broj (0 za kraj): Unesite pozitivan cijeli broj (0 za kraj): Unesite pozitivan cijeli broj (0 za kraj): Greska u unosu: 'abc' nije pozitivan cijeli broj
+Uneseni brojevi (2): 5 7 
+
+== printf '1\n99999999999\n0\n' ==
+Unesite pozitivan cijeli broj (0 za kraj): Unesite pozitivan cijeli broj (0 za kraj): Greska u unosu: broj 99999999999 je prevelik za int
+Uneseni brojevi (1): 1 
+
+== printf '4\n-3\n0\n' ==
+Unesite pozitivan cijeli broj (0 za kraj): Unesite pozitivan cijeli broj (0 za kraj): Greska u unosu: negativni brojevi nisu dozvoljeni: -3
+Uneseni brojevi (1): 4 
+
+== printf '5\n007\n0\n' (vodeca nula) ==
+Unesite pozitivan cijeli broj (0 za kraj): Unesite pozitivan cijeli broj (0 za kraj): Greska u unosu: broj ne smije pocinjati nulom: 007
+Uneseni brojevi (1): 5 
+
+== printf '1\n-\n' (sam minus) ==
+Unesite pozitivan cijeli broj (0 za kraj): Unesite pozitivan cijeli broj (0 za kraj): Greska u unosu: '-' nije pozitivan cijeli broj
+Uneseni brojevi (1): 1 
+
+== printf '2\n6\n' (kraj ulaza bez 0) ==
+Unesite pozitivan cijeli broj (0 za kraj): Unesite pozitivan cijeli broj (0 za kraj): Unesite pozitivan cijeli broj (0 za kraj): Greska: neocekivan kraj unosa, nije unesena 0
+Uneseni brojevi (2): 2 6
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Provjera `if (broj < 0)` nakon `stoi` nije dovoljna: `stoi("12abc")` vraca 12 bez greske, a `stoi("abc")` baca `invalid_argument` s neinformativnom porukom "stoi". Rjesenje zato rucno provjerava da su SVI znakovi (nakon eventualnog `-`) znamenke prije poziva `stoi`.
+- Provjera `s[0] == '-'` prije provjere znamenki daje krivu poruku za unos koji je samo `-` ili `-abc` ("negativni brojevi nisu dozvoljeni: -"). Zato se prvo provjerava oblik (minus + barem jedna znamenka), a tek onda pravilo o negativnim brojevima.
+- Vodece nule: `stoi("007")` tiho vraca 7, a `"00"` bi se protumacilo kao kraj unosa; zadatak/uputa traze da takav unos baci iznimku, pa rjesenje odbija svaki string dulji od jednog znaka koji pocinje s '0'.
+- Predaja vektora po vrijednosti ili vracanje vektora kao rezultata: kad funkcija baci iznimku, dotad uneseni brojevi su izgubljeni. Rjesenje puni vektor iz `main`-a preko reference.
+- Catch blokovi u krivom redoslijedu: `catch (const exception&)` prije `catch (const invalid_argument&)` hvata sve, a specificni blok postaje mrtav kod (kompajler daje upozorenje). Uvijek izvedena klasa prije bazne.
+- Hvatanje po vrijednosti (`catch (exception e)`) reze objekt (slicing) i `e.what()` moze dati krivu poruku; hvatamo `const&`.
+- `isdigit(c)` s obicnim `char` je nedefinirano za negativne vrijednosti (znakovi izvan ASCII-ja; MSVC u debug modu asertira). Rjesenje castira u `unsigned char`.
+- Petlja `while (true)` bez provjere uspjeha `cin >> unos` vrti se beskonacno nakon kraja ulaza; rjesenje tada baca `runtime_error`.
+- Komentari moraju odgovarati stvarnom toku iznimaka: `out_of_range` iz `stoi` nikad ne stize do baznog catch bloka jer je vec preveden u `invalid_argument` unutar `pretvoriUBroj`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne kaze smije li se unos nastaviti nakon greske; prema uputi voditelja odabrano je da iznimka prekida unos, `main` je hvata i ispisuje dotad unesene brojeve. Znak `+` ispred broja i decimalni brojevi tretiraju se kao nevazeci unos (samo znamenke su dozvoljene). Brojevi s vodecom nulom ("007", "00") sada bacaju iznimku, u skladu s uputom voditelja ("nula-vodeci broj -> baci iznimku") - obje recenzentove primjedbe bile su tocne i ispravljene su; nula je dozvoljena samo kao samostalan znak "0" i znaci kraj unosa (ne sprema se u vektor). Unos "-0" prijavljuje se kao negativan broj (nije ni pozitivan broj ni signal za kraj). Prevelik broj (koji ne stane u int) i kraj ulaza bez unesene 0 takodjer se prijavljuju iznimkom, iako ih zadatak ne spominje.
+
 ---
 
 ## 5. STL
@@ -8482,9 +10251,10 @@ Algoritmi iz `<algorithm>` i `<numeric>` (`remove_if`+`erase`, `transform`, `cop
 
 <a id="s01"></a>
 
-### S01 · remove_if, transform, copy  <span class="badge d0">? </span>
+### S01 · remove_if, transform, copy  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 1.) · **Težina:** ? 
+**Zadatak** (STL, 1.) · **Težina:** ★☆☆ lako
+ — Tri kratke funkcije, svaka je jedan poziv STL algoritma s lambdom; nema klasa ni rubnih slučajeva. Jedini "trik" je erase-remove idiom.
 
 <blockquote markdown="1">
 
@@ -8496,17 +10266,125 @@ Koristeći funkcije standardne biblioteke, implementirajte sljedeće funkcije ko
 
 </blockquote>
 
+**Ključni pojmovi:** erase-remove idiom (std::remove_if + erase), std::transform na mjestu, std::copy_if + std::back_inserter, std::copy + ostream_iterator, lambda izrazi
+
+**Ideja rješenja**
+
+Svaka od tri funkcije prima `vector<int>&` (ili `const vector<int>&` za izvor koji se ne mijenja) i sastoji se od jednog poziva algoritma iz `<algorithm>` s lambdom kao predikatom. `ukloniNegativne` koristi **erase-remove idiom**: `remove_if` samo premjesti zadržane elemente na početak i vrati iterator na novi kraj, a tek `v.erase(novi_kraj, v.end())` stvarno smanji vektor. `apsolutneVrijednosti` poziva `transform(v.begin(), v.end(), v.begin(), ...)` - izvor i odredište su isti raspon, pa se rezultat `abs(x)` upisuje preko starog elementa. `kopirajParne` koristi `copy_if` (inačica `copy` s predikatom) i `back_inserter(odrediste)`, koji za svaki element poziva `push_back`, pa odredišni vektor može biti prazan. Pomoćna funkcija `ispisi` pokazuje i običan `copy` u `ostream_iterator<int>(cout, " ")`. U `main`-u se koristi isti niz brojeva kao u `brojevi.txt`, a svaka funkcija radi na svojoj kopiji kako bi sve dobile isti početni ulaz.
+
 **Rješenje** — datoteka `05_STL/S01_vector_remove_abs_copy.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak S01 - remove_if, transform, copy   (STL, zadatak 1)
+// Tezina: * (lako)
+// Pojmovi: erase-remove idiom (std::remove_if + erase), std::transform,
+//          std::copy_if / std::copy, std::back_inserter, ostream_iterator,
+//          lambda izrazi
+// ------------------------------------------------------------
+// Tri funkcije nad vector<int>: uklanjanje svih negativnih brojeva
+// (erase + remove_if), zamjena svakog elementa njegovom apsolutnom
+// vrijednoscu (transform) i kopiranje svih parnih brojeva iz jednog
+// vektora u drugi (copy_if + back_inserter).
+// ============================================================
+#include <iostream>
+#include <vector>
+#include <string>
+#include <algorithm>   // remove_if, transform, copy, copy_if
+#include <iterator>    // back_inserter, ostream_iterator
+#include <cstdlib>     // abs
+using namespace std;
+
+// Pomocna funkcija za ispis: std::copy iz vektora u ostream_iterator,
+// koji svaki element salje na cout i iza njega ispise razmak.
+void ispisi(const string& naslov, const vector<int>& v) {
+    cout << naslov;
+    copy(v.begin(), v.end(), ostream_iterator<int>(cout, " "));
+    cout << '\n';
+}
+
+// 1) Uklanjanje negativnih brojeva - "erase-remove" idiom.
+// remove_if NE mijenja velicinu vektora: elemente koje zadrzavamo
+// premjesti na pocetak i vrati iterator na "novi kraj"; iza njega ostaju
+// nedefinirane vrijednosti. Tek erase(novi_kraj, end) stvarno izbaci
+// suvisne elemente i smanji velicinu vektora.
+void ukloniNegativne(vector<int>& v) {
+    v.erase(remove_if(v.begin(), v.end(), [](int x) { return x < 0; }),
+            v.end());
+}
+
+// 2) Svaki element zamijeni njegovom apsolutnom vrijednoscu.
+// transform "na mjestu": izvor i odrediste su isti raspon, pa se rezultat
+// lambde upisuje preko ulaznog elementa.
+void apsolutneVrijednosti(vector<int>& v) {
+    transform(v.begin(), v.end(), v.begin(), [](int x) { return abs(x); });
+}
+
+// 3) Kopiranje parnih brojeva iz izvora u odrediste.
+// std::copy kopira SVE elemente (nema predikat), pa se za kopiranje
+// samo onih koji zadovoljavaju uvjet koristi njegova inacica copy_if.
+// back_inserter za svaki kopirani element poziva odrediste.push_back(),
+// pa odrediste ne mora unaprijed imati dovoljnu velicinu.
+// Izvor se ne mijenja - zato const referenca.
+void kopirajParne(const vector<int>& izvor, vector<int>& odrediste) {
+    copy_if(izvor.begin(), izvor.end(), back_inserter(odrediste),
+            [](int x) { return x % 2 == 0; });   // vrijedi i za negativne parne
+}
+
+int main() {
+    // isti brojevi kao u datoteci brojevi.txt
+    vector<int> v = {5, -3, 12, 7, -8, 0, 15, -1, 9, 4, 11, -6, 2, 8, 3};
+    ispisi("Pocetni vektor:        ", v);
+
+    // svaka funkcija radi na kopiji da bi sve dobile isti pocetni ulaz
+    vector<int> bezNegativnih = v;
+    ukloniNegativne(bezNegativnih);
+    ispisi("Bez negativnih:        ", bezNegativnih);
+    cout << "  (velicina " << v.size() << " -> " << bezNegativnih.size() << ")\n";
+
+    vector<int> apsolutne = v;
+    apsolutneVrijednosti(apsolutne);
+    ispisi("Apsolutne vrijednosti: ", apsolutne);
+
+    vector<int> parni;                 // prazan - back_inserter ga puni
+    kopirajParne(v, parni);
+    ispisi("Parni brojevi:         ", parni);
+    cout << "  (kopirano " << parni.size() << " parnih)\n";
+    return 0;
+}
+```
+
+**Ispis programa**
+
+```text
+Pocetni vektor:        5 -3 12 7 -8 0 15 -1 9 4 11 -6 2 8 3 
+Bez negativnih:        5 12 7 0 15 9 4 11 2 8 3 
+  (velicina 15 -> 11)
+Apsolutne vrijednosti: 5 3 12 7 8 0 15 1 9 4 11 6 2 8 3 
+Parni brojevi:         12 -8 0 4 -6 2 8 
+  (kopirano 7 parnih)
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Pozvati samo `remove_if` bez `erase` - vektor zadrži staru veličinu i na kraju ostaju "smeće" vrijednosti; rješenje uvijek spaja `v.erase(remove_if(...), v.end())`.
+- Koristiti obični `copy` za filtrirano kopiranje - `copy` nema predikat i kopira sve; za uvjet treba `copy_if`.
+- Kopirati u prazan vektor preko `odrediste.begin()` umjesto `back_inserter` - pisanje izvan granica (UB); `back_inserter` sam poziva `push_back`.
+- Kod `transform` zaboraviti treći argument (početak odredišta) ili ga postaviti na prazan vektor.
+- Provjera parnosti `x % 2 == 1` ne prepoznaje negativne neparne (u C++ je `-1 % 2 == -1`); rješenje koristi `x % 2 == 0`, što ispravno radi i za negativne brojeve.
+
+**Napomene uz tekst zadatka**
+
+Zadatak traži kopiranje parnih brojeva "koristeći copy", no `std::copy` nema predikat pa doslovno ne može filtrirati; korištena je njegova inačica `std::copy_if` (uz `back_inserter`), a obični `std::copy` je prikazan u pomoćnoj funkciji za ispis. Zadatak ne daje main - napisan je vlastiti koji demonstrira sve tri funkcije na brojevima iz `brojevi.txt`.
 
 ---
 
 <a id="s02"></a>
 
-### S02 · Riječi iz datoteke (copy, remove_if, transform)  <span class="badge d0">? </span>
+### S02 · Riječi iz datoteke (copy, remove_if, transform)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (STL, 2.) · **Težina:** ? 
+**Zadatak** (STL, 2.) · **Težina:** ★★☆ srednje
+ — Kombinacija četiri STL algoritma (copy s istream/ostream iteratorima, remove_if + erase, ugniježđeni transform) nad datotekom uz iznimku za neotvorivu datoteku; nema složene semantike, ali treba poznavati idiome.
 
 <blockquote markdown="1">
 
@@ -8519,12 +10397,18 @@ Koristeći funkcije standardne biblioteke, implementirajte sljedeće funkcije:
 
 </blockquote>
 
+**Ključni pojmovi:** istream_iterator + std::copy, erase-remove idiom (std::remove_if), std::transform (ugniježđeni), ostream_iterator, tolower / unsigned char, std::runtime_error
+
+**Ideja rješenja**
+
+Rješenje ima četiri kratke funkcije nad `vector<string>`. `ucitajRijeci` otvara `ifstream`, baca `runtime_error` ako otvaranje ne uspije, a zatim jednim pozivom `copy(istream_iterator<string>(ulaz), istream_iterator<string>(), back_inserter(rijeci))` učita riječ po riječ (razdvojeno bjelinama, kao `ulaz >> rijec`). `izbaciKratke` koristi erase-remove idiom: `remove_if` s lambdom `s.size() < 3` samo zgura zadržane elemente na početak i vrati novi logički kraj, a `erase` stvarno skrati vektor. Za mala slova postoji pomoćna `uMala(string s)` koja `transform`-om nad znakovima primjenjuje `tolower` (znak se prvo pretvara u `unsigned char`), a `uMalaSlova` `transform`-om nad vektorom svaku riječ zamijeni njezinom malom verzijom, pišući rezultat na isto mjesto (`rijeci.begin()`). `ispisi` kopira vektor u `ostream_iterator<string>(cout, " ")`. `main` demonstrira sve korake redom (učitaj, izbaci, mala slova, ispis) i zasebno hvata iznimku za nepostojeću datoteku.
+
 **Rješenje** — datoteka `05_STL/S02_datoteka_rijeci.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak S02 - Rijeci iz datoteke (copy, remove_if, transform)   (STL, zadatak 2)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: istream_iterator + std::copy, erase-remove idiom (std::remove_if),
 //          std::transform (ugnijezdeni), ostream_iterator, tolower, runtime_error
 // ------------------------------------------------------------
@@ -8621,13 +10505,42 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Ucitano rijeci: 52
+Programiranje u C++ je zabavno, a STL je mocan alat. Vektori, liste i mape su spremnici. Algoritmi kao sto su sort, copy i transform rade s iteratorima. Kad se nauci, STL je jednostavan; a kad se ne nauci, sve je tesko. Je li to tako? Da, to je tako. Programiranje je vjestina. 
+
+Nakon izbacivanja rijeci kracih od 3 znaka (31):
+Programiranje C++ zabavno, STL mocan alat. Vektori, liste mape spremnici. Algoritmi kao sto sort, copy transform rade iteratorima. Kad nauci, STL jednostavan; kad nauci, sve tesko. tako? Da, tako. Programiranje vjestina. 
+
+Nakon pretvaranja u mala slova:
+programiranje c++ zabavno, stl mocan alat. vektori, liste mape spremnici. algoritmi kao sto sort, copy transform rade iteratorima. kad nauci, stl jednostavan; kad nauci, sve tesko. tako? da, tako. programiranje vjestina. 
+
+--- nepostojeca datoteka ---
+Greska: Ne mogu otvoriti datoteku: nepostojeca.txt
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboravljen `erase` nakon `remove_if`: vektor ostaje iste veličine s "smećem" na kraju. Rješenje koristi puni erase-remove idiom.
+- `tolower(char)` s negativnim `char` vrijednostima je nedefinirano ponašanje; lambda prima `unsigned char` i rezultat vraća `static_cast<char>`.
+- Čitanje petljom `while (ulaz >> rijec)` umjesto traženog `copy`; rješenje koristi `istream_iterator<string>` + `back_inserter`.
+- Predaja vektora po vrijednosti u funkcije koje ga mijenjaju (promjene se gube); `izbaciKratke` i `uMalaSlova` primaju `vector<string>&`, a `ispisi` `const vector<string>&`.
+- Nema provjere je li datoteka otvorena; rješenje baca `runtime_error` i hvata ga u `main`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne zadaje ime datoteke ni main - korištena je postojeća `dat.txt`, a main sam napisao tako da demonstrira sve četiri funkcije i iznimku. Interpunkcija se ne uklanja jer je zadatak ne spominje, pa je npr. "alat." jedna riječ, a "C++" ima 3 znaka i ostaje. Redoslijed koraka (izbacivanje pa mala slova) slijedi redoslijed u zadatku.
+
 ---
 
 <a id="s03"></a>
 
-### S03 · replace_if, count_if, for_each  <span class="badge d0">? </span>
+### S03 · replace_if, count_if, for_each  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 3.) · **Težina:** ? 
+**Zadatak** (STL, 3.) · **Težina:** ★☆☆ lako
+ — Tri jednolinijske funkcije, svaka je jedan STL algoritam s lambdom; jedini novi detalj je hvatanje granice u lambdu i tip koji vraća count_if.
 
 <blockquote markdown="1">
 
@@ -8639,17 +10552,107 @@ Koristeći funkcije standardne biblioteke, implementirajte sljedeće funkcije ko
 
 </blockquote>
 
+**Ključni pojmovi:** std::replace_if, std::count_if, std::for_each, lambda s hvatanjem varijable [granica], difference_type / static_cast<int>
+
+**Ideja rješenja**
+
+`zamijeniNegativneNulom` poziva `replace_if(v.begin(), v.end(), [](int x){ return x < 0; }, 0)` - četvrti argument je nova vrijednost koja se upisuje gdje god predikat vrati `true`; radi na mjestu i ne mijenja veličinu. `prebrojiVeceOd(const vector<int>&, int granica)` koristi `count_if` s lambdom koja **hvata** `granica` po vrijednosti (`[granica](int x){ return x > granica; }`), jer granica nije poznata dok se piše lambda. `count_if` vraća `difference_type` (`ptrdiff_t`), pa se rezultat eksplicitno pretvara u `int` sa `static_cast` da s `-Wall -Wextra` nema upozorenja. `ispisi` koristi `for_each`, koji lambdu poziva jednom za svaki element redom, a lambda samo ispiše element i razmak. `main` pokazuje brojanje s tri različite granice, zatim zamjenu negativnih i ponovno brojanje (nakon zamjene svi elementi su veći od -1, što je jednako veličini vektora).
+
 **Rješenje** — datoteka `05_STL/S03_replace_count_foreach.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak S03 - replace_if, count_if, for_each   (STL, zadatak 3)
+// Tezina: * (lako)
+// Pojmovi: std::replace_if, std::count_if, std::for_each, lambda izrazi,
+//          hvatanje varijable u lambdi ([granica]), difference_type
+// ------------------------------------------------------------
+// Tri funkcije nad vector<int>: zamjena svih negativnih brojeva nulom
+// (replace_if), brojanje elemenata vecih od zadane vrijednosti (count_if)
+// i ispis svih elemenata (for_each).
+// ============================================================
+#include <iostream>
+#include <vector>
+#include <algorithm>   // replace_if, count_if, for_each
+using namespace std;
+
+// 1) Svaki negativni broj zamijeni nulom.
+// replace_if(pocetak, kraj, predikat, nova_vrijednost): za svaki element
+// za koji predikat vrati true upisuje nova_vrijednost. Radi na mjestu,
+// velicina vektora se ne mijenja.
+void zamijeniNegativneNulom(vector<int>& v) {
+    replace_if(v.begin(), v.end(), [](int x) { return x < 0; }, 0);
+}
+
+// 2) Broj elemenata vecih od zadane granice.
+// Granica nije poznata u trenutku pisanja lambde, pa se "hvata" po
+// vrijednosti u [granica]. count_if vraca difference_type (ptrdiff_t),
+// pa ga eksplicitno pretvaramo u int da ne bude upozorenja.
+int prebrojiVeceOd(const vector<int>& v, int granica) {
+    return static_cast<int>(
+        count_if(v.begin(), v.end(), [granica](int x) { return x > granica; }));
+}
+
+// 3) Ispis svih elemenata.
+// for_each poziva lambdu jednom za svaki element raspona, redom.
+void ispisi(const vector<int>& v) {
+    for_each(v.begin(), v.end(), [](int x) { cout << x << ' '; });
+    cout << '\n';
+}
+
+int main() {
+    // isti brojevi kao u datoteci brojevi.txt
+    vector<int> v = {5, -3, 12, 7, -8, 0, 15, -1, 9, 4, 11, -6, 2, 8, 3};
+
+    cout << "Pocetni vektor:  ";
+    ispisi(v);
+
+    cout << "Brojeva vecih od 5:  " << prebrojiVeceOd(v, 5) << '\n';
+    cout << "Brojeva vecih od 0:  " << prebrojiVeceOd(v, 0) << '\n';
+    cout << "Brojeva vecih od 20: " << prebrojiVeceOd(v, 20) << '\n';
+
+    zamijeniNegativneNulom(v);
+    cout << "Nakon replace_if: ";
+    ispisi(v);
+
+    // nakon zamjene vise nema negativnih, pa je broj vecih od -1 = velicina
+    cout << "Brojeva vecih od -1 nakon zamjene: " << prebrojiVeceOd(v, -1)
+         << " (velicina vektora " << v.size() << ")\n";
+    return 0;
+}
+```
+
+**Ispis programa**
+
+```text
+Pocetni vektor:  5 -3 12 7 -8 0 15 -1 9 4 11 -6 2 8 3 
+Brojeva vecih od 5:  6
+Brojeva vecih od 0:  10
+Brojeva vecih od 20: 0
+Nakon replace_if: 5 0 12 7 0 0 15 0 9 4 11 0 2 8 3 
+Brojeva vecih od -1 nakon zamjene: 15 (velicina vektora 15)
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zamijeniti redoslijed argumenata `replace_if` (npr. staviti novu vrijednost prije predikata) - ispravno je `(first, last, predikat, nova_vrijednost)`.
+- Pokušati koristiti `replace` umjesto `replace_if` - `replace` zamjenjuje samo elemente jednake zadanoj vrijednosti, ne one koji zadovoljavaju uvjet.
+- Zaboraviti uhvatiti granicu u lambdu (`[]` umjesto `[granica]`) - lambda ne vidi lokalnu varijablu i kod se ne prevodi.
+- Vraćati `count_if` izravno kao `int` bez pretvorbe - moguća upozorenja o suženju (`ptrdiff_t` -> `int`); rješenje koristi `static_cast<int>`.
+- Predati vektor po vrijednosti funkciji koja ga mijenja - `replace_if` bi tada promijenio kopiju; rješenje prima `vector<int>&`, a funkcije koje samo čitaju `const vector<int>&`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne daje main niti podatke - napisan je vlastiti main s brojevima iz `brojevi.txt`; granica za `count_if` je parametar funkcije, a u mainu se demonstrira s više vrijednosti (5, 0, 20, -1).
 
 ---
 
 <a id="s04"></a>
 
-### S04 · Riječi iz datoteke u novu datoteku  <span class="badge d0">? </span>
+### S04 · Riječi iz datoteke u novu datoteku  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (STL, 4.) · **Težina:** ? 
+**Zadatak** (STL, 4.) · **Težina:** ★★☆ srednje
+ — Ista obrada kao S02 (copy, remove_if, transform), ali s dodatnim zapisom u novu datoteku preko ostream_iteratora nad ofstream-om i dvije vrste iznimaka (ulazna i izlazna datoteka).
 
 <blockquote markdown="1">
 
@@ -8662,12 +10665,18 @@ Koristeći funkcije standardne biblioteke, implementirajte sljedeće funkcije:
 
 </blockquote>
 
+**Ključni pojmovi:** istream_iterator + std::copy, erase-remove idiom (std::remove_if), std::transform (ugniježđeni), ostream_iterator nad ofstream, tolower / unsigned char, std::runtime_error
+
+**Ideja rješenja**
+
+Prve tri funkcije su iste kao u S02: `ucitajRijeci` čita riječi `copy`-jem iz `istream_iterator<string>` u `back_inserter`, `izbaciKratke` primjenjuje erase-remove idiom s predikatom `s.size() < 3`, a `uMalaSlova` `transform`-om nad vektorom poziva pomoćnu `uMala` koja `transform`-om nad znakovima primjenjuje `tolower` (preko `unsigned char`). Ključna razlika je `spremiRijeci(const vector<string>&, const string&)`: otvori `ofstream`, provjeri uspjeh (inače `runtime_error`) i zatim `copy(rijeci.begin(), rijeci.end(), ostream_iterator<string>(izlaz, "\n"))` zapiše svaku riječ u svoj redak - `ostream_iterator` radi nad bilo kojim `ostream`-om, pa je jedina razlika u odnosu na ispis na ekran to što se umjesto `cout` preda `ofstream`. Datoteku nije potrebno ručno zatvarati jer je destruktor `ofstream`-a zatvara i isprazni buffer (RAII). `main` obradi `dat.txt`, zapiše rezultat u `S04_rijeci_out.txt`, za provjeru ponovno učita izlaznu datoteku i ispiše je, a zatim demonstrira obje iznimke (nepostojeća ulazna datoteka i izlazna datoteka u nepostojećem direktoriju).
+
 **Rješenje** — datoteka `05_STL/S04_datoteka_rijeci_spremi.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak S04 - Rijeci iz datoteke u novu datoteku   (STL, zadatak 4)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: istream_iterator + std::copy, erase-remove idiom (std::remove_if),
 //          std::transform (ugnijezdeni), ostream_iterator nad ofstream,
 //          tolower, runtime_error
@@ -8780,13 +10789,42 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Ucitano rijeci iz dat.txt: 52
+Nakon izbacivanja rijeci kracih od 3 znaka: 31
+Rijeci zapisane u: S04_rijeci_out.txt
+Sadrzaj izlazne datoteke (31 rijeci):
+programiranje c++ zabavno, stl mocan alat. vektori, liste mape spremnici. algoritmi kao sto sort, copy transform rade iteratorima. kad nauci, stl jednostavan; kad nauci, sve tesko. tako? da, tako. programiranje vjestina. 
+
+--- nepostojeca ulazna datoteka ---
+Greska: Ne mogu otvoriti datoteku: nepostojeca.txt
+
+--- izlazna datoteka u nepostojecem direktoriju ---
+Greska: Ne mogu stvoriti datoteku: nepostojeci_dir/izlaz.txt
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zapis bez separatora (`ostream_iterator<string>(izlaz)`) zalijepi sve riječi u jedan niz; rješenje daje `"\n"` kao separator, pa je svaka riječ u svom retku.
+- Provjerava se samo ulazna, a ne i izlazna datoteka; `ofstream` također može ne uspjeti (npr. nepostojeći direktorij), pa i tu bacamo `runtime_error`.
+- Zaboravljen `erase` nakon `remove_if` - u datoteku bi otišle i "zaostale" riječi s kraja vektora.
+- `tolower` nad negativnim `char`-om je UB; lambda prima `unsigned char`.
+- Funkcija za spremanje prima vektor po vrijednosti (nepotrebno kopiranje); rješenje koristi `const vector<string>&`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne zadaje imena datoteka ni main: ulaz je postojeća `dat.txt`, izlaz je nova `S04_rijeci_out.txt` (jedna riječ po retku), a main sam napisao. Interpunkcija se ne uklanja jer zadatak to ne traži.
+
 ---
 
 <a id="s05"></a>
 
-### S05 · fill, count_if, sort, replace_if  <span class="badge d0">? </span>
+### S05 · fill, count_if, sort, replace_if  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 5.) · **Težina:** ? 
+**Zadatak** (STL, 5.) · **Težina:** ★☆☆ lako
+ — Četiri kratke funkcije, svaka jedan poziv STL algoritma; jedino treba znati da sort za silazni redoslijed traži komparator i da fill ne mijenja veličinu vektora.
 
 <blockquote markdown="1">
 
@@ -8799,17 +10837,125 @@ Koristeći funkcije standardne biblioteke, implementirajte sljedeće funkcije:
 
 </blockquote>
 
+**Ključni pojmovi:** std::fill, std::count_if, std::sort s komparatorom (std::greater<int>), std::replace_if, lambda izrazi, ostream_iterator
+
+**Ideja rješenja**
+
+`inicijaliziraj(vector<int>& v, int vrijednost)` poziva `fill(v.begin(), v.end(), vrijednost)` - `fill` postavlja sve **postojeće** elemente, pa vektor mora već imati veličinu (u mainu `vector<int> popunjen(8)`), a na praznom vektoru ne radi ništa. `prebrojiVeceOd` koristi `count_if` s lambdom koja hvata granicu po vrijednosti i rezultat pretvara u `int` (`count_if` vraća `ptrdiff_t`). `sortirajSilazno` poziva `sort(v.begin(), v.end(), greater<int>())` - bez trećeg argumenta `sort` sortira uzlazno pomoću `operator<`, a `greater<int>` iz `<functional>` daje silazni redoslijed (ekvivalentno lambdi `[](int a, int b){ return a > b; }`). `zamijeniNegativneNulom` koristi `replace_if(begin, end, predikat, 0)`. `main` prvo pokaže `fill` na vektoru od 8 elemenata, a zatim ostale tri funkcije redom na brojevima iz `brojevi.txt`, s kontrolnim brojanjem nakon zamjene.
+
 **Rješenje** — datoteka `05_STL/S05_fill_count_sort_replace.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak S05 - fill, count_if, sort, replace_if   (STL, zadatak 5)
+// Tezina: * (lako)
+// Pojmovi: std::fill, std::count_if, std::sort s komparatorom
+//          (std::greater<int>), std::replace_if, lambda izrazi, ostream_iterator
+// ------------------------------------------------------------
+// Cetiri funkcije nad vector<int>: punjenje svih elemenata zadanom
+// vrijednoscu (fill), brojanje elemenata vecih od zadane vrijednosti
+// (count_if), sortiranje u silaznom redoslijedu (sort + greater<int>)
+// i zamjena svih negativnih brojeva nulom (replace_if).
+// ============================================================
+#include <iostream>
+#include <vector>
+#include <string>
+#include <algorithm>   // fill, count_if, sort, replace_if, copy
+#include <functional>  // greater<int>
+#include <iterator>    // ostream_iterator
+using namespace std;
+
+// Pomocna funkcija za ispis (copy u ostream_iterator).
+void ispisi(const string& naslov, const vector<int>& v) {
+    cout << naslov;
+    copy(v.begin(), v.end(), ostream_iterator<int>(cout, " "));
+    cout << '\n';
+}
+
+// 1) Inicijalizacija: svi POSTOJECI elementi dobivaju zadanu vrijednost.
+// fill ne mijenja velicinu vektora - na praznom vektoru ne radi nista,
+// pa vektor mora imati velicinu prije poziva (npr. vector<int> v(8)).
+void inicijaliziraj(vector<int>& v, int vrijednost) {
+    fill(v.begin(), v.end(), vrijednost);
+}
+
+// 2) Broj elemenata vecih od granice. Granica se hvata u lambdu po
+// vrijednosti; count_if vraca ptrdiff_t, pa se pretvara u int.
+int prebrojiVeceOd(const vector<int>& v, int granica) {
+    return static_cast<int>(
+        count_if(v.begin(), v.end(), [granica](int x) { return x > granica; }));
+}
+
+// 3) Sortiranje silazno. sort bez treceg argumenta koristi operator<
+// (uzlazno); za silazni redoslijed predajemo komparator greater<int>
+// (isto bi dala lambda [](int a, int b) { return a > b; }).
+void sortirajSilazno(vector<int>& v) {
+    sort(v.begin(), v.end(), greater<int>());
+}
+
+// 4) Svaki negativni broj zamijeni nulom: replace_if(pocetak, kraj,
+// predikat, nova_vrijednost) upisuje 0 gdje predikat vrati true.
+void zamijeniNegativneNulom(vector<int>& v) {
+    replace_if(v.begin(), v.end(), [](int x) { return x < 0; }, 0);
+}
+
+int main() {
+    // --- fill: vektor od 8 elemenata, svi postavljeni na 7 ---
+    vector<int> popunjen(8);            // 8 nula; fill im daje vrijednost
+    inicijaliziraj(popunjen, 7);
+    ispisi("Nakon fill(7):      ", popunjen);
+
+    // --- count_if, sort, replace_if na brojevima iz brojevi.txt ---
+    vector<int> v = {5, -3, 12, 7, -8, 0, 15, -1, 9, 4, 11, -6, 2, 8, 3};
+    ispisi("Pocetni vektor:     ", v);
+
+    cout << "Brojeva vecih od 5:  " << prebrojiVeceOd(v, 5) << '\n';
+    cout << "Brojeva vecih od 10: " << prebrojiVeceOd(v, 10) << '\n';
+
+    sortirajSilazno(v);
+    ispisi("Sortirano silazno:  ", v);
+
+    zamijeniNegativneNulom(v);
+    ispisi("Negativni -> 0:     ", v);
+
+    cout << "Brojeva vecih od -1 nakon zamjene: " << prebrojiVeceOd(v, -1)
+         << " (velicina " << v.size() << ")\n";
+    return 0;
+}
+```
+
+**Ispis programa**
+
+```text
+Nakon fill(7):      7 7 7 7 7 7 7 7 
+Pocetni vektor:     5 -3 12 7 -8 0 15 -1 9 4 11 -6 2 8 3 
+Brojeva vecih od 5:  6
+Brojeva vecih od 10: 3
+Sortirano silazno:  15 12 11 9 8 7 5 4 3 2 0 -1 -3 -6 -8 
+Negativni -> 0:     15 12 11 9 8 7 5 4 3 2 0 0 0 0 0 
+Brojeva vecih od -1 nakon zamjene: 15 (velicina 15)
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Pozvati `fill` na praznom vektoru i očekivati da se napuni - `fill` ne dodaje elemente; treba prije `vector<int> v(n)` ili `v.resize(n)` (ili koristiti `assign`/`fill_n` s `back_inserter`).
+- Za silazno sortiranje pozvati `sort` bez komparatora pa `reverse` - radi, ali dva prolaza; jednostavnije je `sort(..., greater<int>())` i ne zaboraviti `#include <functional>`.
+- Napisati komparator s `>=` umjesto `>` - `sort` zahtijeva strogi poredak, s `>=` je ponašanje nedefinirano.
+- Zaboraviti uhvatiti granicu u lambdu za `count_if` ili vratiti `ptrdiff_t` bez pretvorbe u `int`.
+- Zamijeniti `replace` i `replace_if` - `replace` traži konkretnu vrijednost, a uvjet (negativan) traži `replace_if`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne kaže ima li vektor za `fill` već zadanu veličinu; odabrano je da funkcija puni sve postojeće elemente (`fill` po definiciji ne mijenja veličinu), pa se u mainu vektor stvara s `vector<int> popunjen(8)`. Zadatak ne daje main - napisan je vlastiti s brojevima iz `brojevi.txt`.
 
 ---
 
 <a id="s06a"></a>
 
-### S06a · Proizvodi iz datoteke (filtriranje po cijeni)  <span class="badge d0">? </span>
+### S06a · Proizvodi iz datoteke (filtriranje po cijeni)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (STL, 6a.) · **Težina:** ? 
+**Zadatak** (STL, 6a.) · **Težina:** ★★☆ srednje
+ — Kombinira vlastitu strukturu s operatorima >> i <<, istream/ostream_iterator, copy_if s lambdom koja hvata varijablu te rad s datotekama uz iznimke. Više povezanih koncepata, ali svaki je standardan.
 
 <blockquote markdown="1">
 
@@ -8817,12 +10963,18 @@ Napišite program koji koristi STL algoritme za učitavanje popisa proizvoda iz 
 
 </blockquote>
 
+**Ključni pojmovi:** struct s operator>> i operator<<, istream_iterator + std::copy, std::copy_if s lambdom, ostream_iterator, ifstream/ofstream, std::runtime_error
+
+**Ideja rješenja**
+
+Redak datoteke `naziv cijena` modeliran je strukturom `Proizvod` s dva javna člana, a slobodne funkcije `operator>>` i `operator<<` čitaju/pišu točno taj format (friend nije potreban jer su članovi javni). Zahvaljujući `operator>>`, `istream_iterator<Proizvod>` zna pročitati jedan zapis, pa se cijela datoteka učita jednim pozivom `copy(istream_iterator<Proizvod>(ulaz), istream_iterator<Proizvod>(), back_inserter(v))`. Nakon učitavanja provjerava se `ulaz.eof()`: ako čitanje nije stalo zbog kraja datoteke, sadržaj je neispravan i baca se `runtime_error`. Filtriranje radi `copy_if` s lambdom `[granica](const Proizvod& p) { return p.cijena > granica; }` u novi vektor, tako da izvorni podaci ostaju netaknuti. Spremanje je opet `copy` u `ostream_iterator<Proizvod>(izlaz, "\n")`, pa izlazna datoteka `S06a_skupi.txt` ima isti format kao ulazna i program je odmah ponovno učita kao provjeru. Sve greške s datotekama javljaju se iznimkama koje `main` hvata i ispisuje; demonstrira se i nepostojeća datoteka.
+
 **Rješenje** — datoteka `05_STL/S06a_proizvodi_filter.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak S06a - Proizvodi iz datoteke (filtriranje po cijeni)   (STL, zadatak 6a)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: struct s operator>> i operator<<, istream_iterator, ostream_iterator,
 //          back_inserter, std::copy, std::copy_if, lambda s hvatanjem varijable,
 //          ifstream/ofstream, std::runtime_error
@@ -8945,13 +11097,55 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Ucitano iz proizvodi.txt (7 proizvoda):
+kruh 1.49
+mlijeko 1.09
+sir 4.99
+maslac 2.99
+jabuke 1.89
+kava 7.49
+cokolada 2.29
+
+Proizvodi s cijenom vecom od 2.00 (4):
+sir 4.99
+maslac 2.99
+kava 7.49
+cokolada 2.29
+
+Rezultat spremljen u: S06a_skupi.txt
+Sadrzaj datoteke S06a_skupi.txt:
+sir 4.99
+maslac 2.99
+kava 7.49
+cokolada 2.29
+
+--- nepostojeca datoteka ---
+Greska: ne mogu otvoriti datoteku 'nepostojeca.txt'
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboraviti definirati `operator>>` za vlastiti tip: `istream_iterator<Proizvod>` bez njega ne prolazi kompilaciju.
+- `istream_iterator` tiho stane na prvom neispravnom zapisu i program "radi" s pola podataka; rješenje nakon `copy` provjerava `eof()` i baca iznimku.
+- Prosljeđivati vektor po vrijednosti u funkcije koje ga samo čitaju; ovdje je svugdje `const vector<Proizvod>&`.
+- Ne provjeriti je li datoteka otvorena (`if (!ulaz)`) prije čitanja/pisanja.
+- Filtriranje s `remove_if` nad izvornim vektorom umjesto `copy_if` u novi: gubi se originalni popis, a zadatak traži spremanje rezultata u novu datoteku.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne kaže koja je granična cijena, pa je u `main` konstanta `granica = 2.0` (4 od 7 proizvoda prolaze). Izlazna datoteka nazvana je `S06a_skupi.txt`. Cijene se ispisuju s dvije decimale (`fixed`, `setprecision(2)`).
+
 ---
 
 <a id="s06b"></a>
 
-### S06b · Imena studenata (replace, find_if, transform)  <span class="badge d0">? </span>
+### S06b · Imena studenata (replace, find_if, transform)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (STL, 6b.) · **Težina:** ? 
+**Zadatak** (STL, 6b.) · **Težina:** ★★☆ srednje
+ — Tri STL algoritma nad vektorom stringova, svaki s malom zamkom: dedukcija tipa u `replace`, provjera `end()` kod `find_if` i ugniježđeni `transform` s `toupper` nad `unsigned char`. Nema klasa ni datoteka.
 
 <blockquote markdown="1">
 
@@ -8963,12 +11157,18 @@ Napišite program koji koristi STL algoritme nad vektorom stringova koji sadrze 
 
 </blockquote>
 
+**Ključni pojmovi:** std::replace, std::find_if + provjera end(), std::transform (ugniježđeni), toupper i unsigned char, lambda s hvatanjem, std::distance
+
+**Ideja rješenja**
+
+Vektor imena obrađuje se redom kako zadatak traži. `replace(begin, end, string("Ana"), string("Anja"))` zamijeni **sve** elemente jednake staroj vrijednosti; obje vrijednosti moraju biti `string` jer se tip `T` deducira iz oba argumenta, a goli literali `"Ana"` i `"Anja"` imaju različite tipove (`const char[4]` i `const char[5]`). Pomoćna funkcija `ispisiPrvoDuzeOd(imena, n)` koristi `find_if` s lambdom `[n](const string& ime) { return ime.size() > n; }`, obavezno provjerava `it != end()` prije dereferenciranja i ispisuje ime i indeks (`distance(begin, it)`); poziva se za 5 (nađe `Kristina`) i za 10 (ne nađe ništa) da se vide oba ishoda. Pretvaranje u velika slova radi `transform` nad vektorom s funkcijom `uVelika`, koja opet koristi `transform` nad znakovima stringa: znak se prima kao `unsigned char` (jer `toupper` nije definiran za negativne vrijednosti `char`-a) i rezultat se eksplicitno pretvara u `char`. Odredišni raspon je isti kao izvorni, pa se vektor mijenja na mjestu.
+
 **Rješenje** — datoteka `05_STL/S06b_imena_studenata.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak S06b - Imena studenata (replace, find_if, transform)   (STL, zadatak 6b)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: vector<string>, std::replace, std::find_if, std::transform,
 //          lambda predikat s hvatanjem, toupper (unsigned char),
 //          std::distance, ostream_iterator
@@ -9042,13 +11242,35 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Pocetna imena:  Ana Marko Ivana Petar Ana Kristina Luka 
+Nakon replace:  Anja Marko Ivana Petar Anja Kristina Luka 
+Prvo ime duze od 5 slova: Kristina (indeks 5)
+Nema imena duzeg od 10 slova.
+Velika slova:   ANJA MARKO IVANA PETAR ANJA KRISTINA LUKA
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- `replace(b, e, "Ana", "Anja")` s golim literalima ne prolazi kompilaciju (različiti tipovi nizova); rješenje koristi `string("Ana")`, `string("Anja")`.
+- Dereferencirati rezultat `find_if` bez provjere `it != end()` je nedefinirano ponašanje kad imena nema; rješenje uvijek provjerava.
+- `transform(s.begin(), s.end(), s.begin(), ::toupper)` je krhko (višeznačna preopterećenja s `<locale>`, negativni `char`); rješenje koristi lambdu s `unsigned char` i `static_cast<char>`.
+- Očekivati da `replace` mijenja samo jednu pojavu: mijenja sve jednake elemente (obje `Ana`); za jednu pojavu trebalo bi `find` pa dodjela.
+
+**Napomene uz tekst zadatka**
+
+"zamjena jednog imena" protumačeno je kao zamjena jedne vrijednosti imena drugom (`Ana` -> `Anja`); `std::replace` pritom zamijeni sve jednake elemente, što je namjerno demonstrirano duplikatom u podacima. Popis imena je zadan u kodu jer zadatak ne spominje unos ni datoteku.
+
 ---
 
 <a id="s07"></a>
 
-### S07 · Lista brojeva (remove_if, sort, count)  <span class="badge d0">? </span>
+### S07 · Lista brojeva (remove_if, sort, count)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 7.) · **Težina:** ? 
+**Zadatak** (STL, 7.) · **Težina:** ★☆☆ lako
+ — Tri jednolinijska poziva algoritama nad jednim kontejnerom bez rubnih slučajeva; jedina prava zamka je erase-remove idiom (i to da `std::sort` ne radi na `std::list`).
 
 <blockquote markdown="1">
 
@@ -9060,12 +11282,18 @@ Napišite program koji koristi STL algoritme za rad s listom brojeva:
 
 </blockquote>
 
+**Ključni pojmovi:** erase-remove idiom (std::remove_if + erase), std::sort, std::count, lambda predikat, std::list::sort i list::remove_if, ostream_iterator
+
+**Ideja rješenja**
+
+Osnovna verzija radi nad `vector<int>` jer zadatak traži STL algoritme. `remove_if` s lambdom `[](int x) { return x < 0; }` samo premjesti zadržane elemente na početak i vrati iterator na novi logički kraj, veličina vektora se ne mijenja, pa se rep stvarno briše s `erase` (erase-remove idiom). `sort(begin, end)` sortira uzlazno, a `count(begin, end, 5)` vraća broj petica (tip rezultata je `difference_type`, zato `auto`). Ispis je zajednički template `ispisi` koji radi za bilo koji kontejner preko `copy` u `ostream_iterator`. Budući da je u zadatku riječ o "listi", na kraju je ista obrada nad `std::list<int>`: `std::sort` na listi ne prolazi kompilaciju (traži random-access iteratore), pa se koristi članska `lista.sort()`; članska `lista.remove_if` odmah briše elemente (nije potreban `erase`), dok `std::count` radi i na listi jer mu je dovoljan ulazni iterator. Podaci sadrže više petica i jednu `-5` da se vidi da se negativna petica ukloni i ne broji.
+
 **Rješenje** — datoteka `05_STL/S07_lista_brojeva.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak S07 - Lista brojeva (remove_if, sort, count)   (STL, zadatak 7)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: erase-remove idiom (std::remove_if + erase), std::sort, std::count,
 //          lambda predikat, ostream_iterator, std::list (clanske remove_if i sort)
 // ------------------------------------------------------------
@@ -9136,13 +11364,40 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Pocetni brojevi: 5 -3 12 5 7 -8 0 5 15 -5 9 4 -1 5 2 
+Bez negativnih:  5 12 5 7 0 5 15 9 4 5 2 
+Sortirano:       0 2 4 5 5 5 5 7 9 12 15 
+Broj 5 pojavljuje se 4 puta.
+
+--- std::list ---
+Pocetna lista:   5 -3 12 5 7 -8 0 5 15 -5 9 4 -1 5 2 
+Bez negativnih:  5 12 5 7 0 5 15 9 4 5 2 
+Sortirana:       0 2 4 5 5 5 5 7 9 12 15 
+Broj 5 pojavljuje se 4 puta.
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Pozvati `remove_if` bez `erase`: vektor zadrži staru veličinu, a na kraju ostanu "smeće" elementi; rješenje koristi `v.erase(remove_if(...), v.end())`.
+- `std::sort(lista.begin(), lista.end())` nad `std::list` ne kompilira; za listu treba `lista.sort()`.
+- Spremati rezultat `count` u `int` umjesto `difference_type`/`auto` (formalno sužavanje tipa).
+- Miješati `std::remove_if` (algoritam, ne briše) i `list::remove_if` (članska, briše) - kod liste je članska funkcija ispravan i efikasniji izbor.
+
+**Napomene uz tekst zadatka**
+
+"lista brojeva" može značiti bilo koji niz ili baš `std::list`. Glavna verzija koristi `vector<int>` jer samo tako sva tri zahtjeva idu kroz STL algoritme (`std::sort` ne radi na `std::list`); dodatno je prikazana ista obrada nad `std::list` s članskim `sort`/`remove_if`. Podaci su zadani u kodu (zadatak ne spominje datoteku), s više petica radi smislenog `count`.
+
 ---
 
 <a id="s08"></a>
 
-### S08 · Zbroj neparnih, zbroj različitih, množenje  <span class="badge d0">? </span>
+### S08 · Zbroj neparnih, zbroj različitih, množenje  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 8.) · **Težina:** ? 
+**Zadatak** (STL, 8.) · **Težina:** ★☆☆ lako
+ — Tri neovisne jednolinijske primjene algoritama (dva `accumulate` s lambdom i jedan `transform`), bez klasa i bez rubnih slučajeva.
 
 <blockquote markdown="1">
 
@@ -9154,9 +11409,106 @@ Koristeći funkcije standardne biblioteke (algorithm) za vektor cijelih brojeva 
 
 </blockquote>
 
+**Ključni pojmovi:** std::accumulate s vlastitom binarnom operacijom, std::transform na mjestu, lambda s hvatanjem varijable, const referenca, ostream_iterator
+
+**Ideja rješenja**
+
+Rješenje ima tri male funkcije, po jednu za svaki podzadatak. **(a)** `zbrojNeparnih` koristi `accumulate(v.begin(), v.end(), 0, op)` gdje je `op` lambda `[](int zbroj, int x)` – prvi argument je dosadašnji zbroj (akumulator), drugi tekući element; neparan element se dodaje, a za paran se samo vrati akumulator nepromijenjen. **(b)** `zbrojRazlicitihOd(v, vrijednost)` radi po istom načelu, ali lambda mora uhvatiti `vrijednost` (`[vrijednost]`) jer je to parametar funkcije koji lambda inače ne vidi. **(c)** `pomnozi(v, k)` koristi `transform(v.begin(), v.end(), v.begin(), ...)` – izlazni iterator je opet `v.begin()`, pa se rezultat upisuje preko starih vrijednosti ("na mjestu"); zato taj vektor ide po ne-const referenci, dok (a) i (b) primaju `const vector<int>&` jer ga ne mijenjaju. Ispis je preko `copy` u `ostream_iterator<int>(cout, " ")`. Test u `main` je izabran tako da se rezultati lako provjere ručno: neparni 5, -3, 7, 15, 7 daju 31; ukupan zbroj 39 minus dvije sedmice daje 25.
+
 **Rješenje** — datoteka `05_STL/S08_accumulate_transform.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak S08 - Zbroj neparnih, zbroj razlicitih, mnozenje   (STL, zadatak 8)
+// Tezina: * (lako)
+// Pojmovi: std::accumulate s vlastitom binarnom operacijom (uvjetno zbrajanje),
+//          std::transform na mjestu, lambda koja hvata vanjsku varijablu,
+//          ostream_iterator, const referenca
+// ------------------------------------------------------------
+// Za vektor cijelih brojeva, koristeci algoritme standardne biblioteke:
+// (a) zbrojiti sve neparne vrijednosti,
+// (b) zbrojiti sve vrijednosti razlicite od zadane vrijednosti,
+// (c) pomnoziti sve elemente vektora zadanim brojem.
+// ============================================================
+#include <iostream>
+#include <vector>
+#include <string>
+#include <algorithm>   // transform, copy
+#include <numeric>     // accumulate
+#include <iterator>    // ostream_iterator
+using namespace std;
+
+// (a) accumulate s vlastitom binarnom operacijom: prvi argument lambde je
+//     dosadasnji zbroj (akumulator), drugi je trenutni element. Neparan
+//     element dodajemo, paran preskacemo tako da vratimo akumulator kakav jest.
+//     Uvjet x % 2 != 0 radi i za negativne brojeve (-3 % 2 == -1), dok bi
+//     x % 2 == 1 negativne neparne brojeve krivo preskocio.
+int zbrojNeparnih(const vector<int>& v) {
+    return accumulate(v.begin(), v.end(), 0,
+                      [](int zbroj, int x) { return x % 2 != 0 ? zbroj + x : zbroj; });
+}
+
+// (b) isto nacelo; lambda mora uhvatiti vrijednost ([vrijednost]) jer je to
+//     parametar funkcije, a lambda bez hvatanja ne vidi lokalne varijable.
+int zbrojRazlicitihOd(const vector<int>& v, int vrijednost) {
+    return accumulate(v.begin(), v.end(), 0,
+                      [vrijednost](int zbroj, int x) { return x != vrijednost ? zbroj + x : zbroj; });
+}
+
+// (c) transform: izlazni iterator je opet v.begin(), pa se rezultat upisuje
+//     preko starih vrijednosti - vektor se mijenja "na mjestu", zato ga
+//     primamo po ne-const referenci.
+void pomnozi(vector<int>& v, int k) {
+    transform(v.begin(), v.end(), v.begin(), [k](int x) { return x * k; });
+}
+
+void ispisi(const string& naslov, const vector<int>& v) {
+    cout << naslov;
+    copy(v.begin(), v.end(), ostream_iterator<int>(cout, " "));
+    cout << endl;
+}
+
+int main() {
+    vector<int> v = { 5, -3, 12, 7, -8, 0, 15, 7, 4 };
+    ispisi("Vektor: ", v);
+
+    // (a) neparni su 5, -3, 7, 15, 7 -> 31
+    cout << "(a) Zbroj neparnih: " << zbrojNeparnih(v) << endl;
+
+    // (b) ukupni zbroj je 39, dvije sedmice se preskacu -> 25
+    const int vrijednost = 7;
+    cout << "(b) Zbroj razlicitih od " << vrijednost << ": "
+         << zbrojRazlicitihOd(v, vrijednost) << endl;
+
+    // (c) svaki element pomnozen s k
+    const int k = 3;
+    pomnozi(v, k);
+    ispisi("(c) Pomnozeno s " + to_string(k) + ": ", v);
+
+    return 0;
+}
+```
+
+**Ispis programa**
+
+```text
+Vektor: 5 -3 12 7 -8 0 15 7 4 
+(a) Zbroj neparnih: 31
+(b) Zbroj razlicitih od 7: 25
+(c) Pomnozeno s 3: 15 -9 36 21 -24 0 45 21 12
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Uvjet neparnosti pisan kao `x % 2 == 1` krivo preskače negativne neparne brojeve (u C++ je `-3 % 2 == -1`); rješenje koristi `x % 2 != 0`.
+- Zaboravljeno hvatanje `[vrijednost]` u lambdi – lambda bez hvatanja ne vidi lokalne varijable i ne prevodi se.
+- Redoslijed argumenata lambde u `accumulate`: prvi je akumulator, drugi element; zamjena daje krivi rezultat.
+- Zaboraviti `#include <numeric>` – `accumulate` NIJE u `<algorithm>`.
+- Nulta početna vrijednost `0` određuje tip zbroja; za velike brojeve ili `double` treba `0LL`/`0.0`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak kaže "funkcije standardne biblioteke (algorithm)", ali `accumulate` se nalazi u zaglavlju `<numeric>`, pa su uključena oba zaglavlja. Zadatak ne daje `main` ni podatke; vektor i konstante (`vrijednost = 7`, `k = 3`) su izabrani tako da rezultati budu ručno provjerljivi.
 
 ---
 
@@ -9513,9 +11865,10 @@ Greska: Ne mogu otvoriti datoteku: nepostojeca.txt
 
 <a id="s10"></a>
 
-### S10 · FillAscending (generate, funkcijski objekt)  <span class="badge d0">? </span>
+### S10 · FillAscending (generate, funkcijski objekt)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 10.) · **Težina:** ? 
+**Zadatak** (STL, 10.) · **Težina:** ★☆☆ lako
+ — Jedan mali funkcijski objekt sa stanjem i jedan poziv `std::generate`; jedina zamka je nesklad između teksta zadatka i prikazanog ispisa.
 
 <blockquote markdown="1">
 
@@ -9538,12 +11891,18 @@ Ispis:
 
 </blockquote>
 
+**Ključni pojmovi:** std::generate, funkcijski objekt sa stanjem, predložak funkcije nad iteratorima, defaultni argumenti, ostream_iterator
+
+**Ideja rješenja**
+
+`std::generate(first, last, gen)` poziva `gen()` jednom po elementu i rezultat upisuje u element, pa generator mora **pamtiti** koju vrijednost vraća sljedeći put – zato je to funkcijski objekt (klasa `Ascending`) s članovima `value` i `step`, a ne obična funkcija. `operator()` nije `const` jer mijenja stanje: vrati trenutnu vrijednost i poveća je za korak. `FillAscending` je predložak nad iteratorima (radi za `vector`, `list`, obično polje...) s defaultnim parametrima `start = 0, step = 1`, pa zadani `main` daje `0 1 2 3 4 5` kako kaže tekst zadatka, a poziv `FillAscending(w.begin() + 4, w.end(), 2, 2)` reproducira ispis iz zadatka `0 0 0 0 2 4 6 8 10 12`. Važno: `generate` prima generator **po vrijednosti** (radi na svojoj kopiji), pa svaki poziv `FillAscending` kreće ispočetka od `start`. Konstruktor je `explicit` jer bi se inače `int` implicitno pretvarao u `Ascending`.
+
 **Rješenje** — datoteka `05_STL/S10_fill_ascending_generate.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak S10 - FillAscending (generate, funkcijski objekt)   (STL, zadatak 10)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::generate, funkcijski objekt sa stanjem (operator()),
 //          predlozak funkcije nad iteratorima, defaultni argumenti,
 //          ostream_iterator
@@ -9611,13 +11970,33 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+0 0 0 0 0 1 2 3 4 5 
+0 0 0 0 2 4 6 8 10 12 
+10 7 4 1 -2
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Pokušaj rješenja običnom funkcijom ili lambdom bez stanja – generator nema odakle znati koji je element na redu; treba član objekta (ili `[n = 0]() mutable`).
+- Zaboravljena obrada nesklada 0,1,2 vs. 2,4,6: rješenje parametrizira početak i korak i u komentaru jasno kaže koja varijanta daje koji ispis.
+- Statički brojač u funkciji (`static int n`) – radi samo za prvi poziv, drugi poziv nastavlja gdje je prvi stao.
+- Ime parametra konstruktora jednako imenu člana (`step(step)`) – radi, ali sjenčanje zbunjuje i MSVC ga prijavljuje kao upozorenje; parametar je preimenovan u `increment`.
+
+**Napomene uz tekst zadatka**
+
+Tekst zadatka traži vrijednosti 0, 1, 2, ..., a prikazani ispis je `0 0 0 0 2 4 6 8 10 12` (početak 2, korak 2). Zadani `main` je zadržan doslovno (daje `0 0 0 0 0 1 2 3 4 5` prema tekstu), dodan je samo `std::cout << std::endl` iza ispisa, a nakon njega drugi primjer s `start = 2, step = 2` koji daje ispis iz zadatka; nesklad je komentiran u zaglavlju i u `main`-u.
+
 ---
 
 <a id="s11"></a>
 
-### S11 · Lista sa standardnog ulaza (replace_if, transform)  <span class="badge d0">? </span>
+### S11 · Lista sa standardnog ulaza (replace_if, transform)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 11.) · **Težina:** ? 
+**Zadatak** (STL, 11.) · **Težina:** ★☆☆ lako
+ — Jedna petlja za unos i dva standardna algoritma (replace_if, transform) nad std::list; nema klasa ni rubnih slučajeva osim prekida unosa.
 
 <blockquote markdown="1">
 
@@ -9625,12 +12004,18 @@ Napišite program koji sa standardnog ulaza učitava nenegativne cijele brojeve 
 
 </blockquote>
 
+**Ključni pojmovi:** std::list, čitanje sa stdin do neispravnog unosa, std::replace_if s lambdom, std::transform na mjestu, std::copy + ostream_iterator
+
+**Ideja rješenja**
+
+Brojevi se čitaju petljom `while (cin >> x)`: čim korisnik unese nešto što nije cijeli broj (npr. slovo `q`), `cin >> x` ne uspije, postavi se failbit i petlja prirodno završi – to je upravo traženi "dok se ne unese neki znak" (isto vrijedi i za kraj ulaza, Ctrl+D/Ctrl+Z). Negativni brojevi se preskaču uz poruku jer zadatak traži nenegativne, a ostali se dodaju s `push_back` u `list<int>`. Zatim `replace_if(begin, end, [](int v){ return v > 31; }, 31)` sve elemente veće od 31 postavi na 31, a `transform(begin, end, begin, [](int v){ return 2*v; })` svaki element preslika u 2x i rezultat upiše na isto mjesto (odredišni iterator je opet `begin()` iste liste). Oba algoritma traže samo forward iteratore pa rade i nad listom (za razliku od npr. `std::sort`). Ispis je `copy` na `ostream_iterator<int>(cout, " ")`, a pomoćna funkcija `ispisi` prima listu po `const&`.
+
 **Rješenje** — datoteka `05_STL/S11_lista_stdin.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak S11 - Lista sa standardnog ulaza (replace_if, transform)   (STL, zadatak 11)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::list, citanje sa stdin do neispravnog unosa (while (cin >> x)),
 //          std::replace_if s lambdom, std::transform na mjestu,
 //          ispis pomocu std::copy + ostream_iterator
@@ -9642,6 +12027,7 @@ Napišite program koji sa standardnog ulaza učitava nenegativne cijele brojeve 
 // ============================================================
 #include <iostream>
 #include <list>
+#include <string>
 #include <algorithm>   // replace_if, transform, copy
 #include <iterator>    // ostream_iterator
 using namespace std;
@@ -9690,13 +12076,35 @@ int main() {
 }
 ```
 
+**Ispis programa** (ulaz: `5 40 31 -2 32 0 100 17 q\n`)
+
+```text
+Unesite nenegativne cijele brojeve (bilo koji znak za kraj):   (preskacem negativan broj -2)
+Ucitana lista:       5 40 31 32 0 100 17 
+Nakon zamjene >31:   5 31 31 31 0 31 17 
+Nakon udvostrucenja: 10 62 62 62 0 62 34
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Provjera kraja unosa preko `cin.fail()` ili posebnog "stop broja" umjesto jednostavnog `while (cin >> x)` – neuspjeli unos sam prekida petlju.
+- Pisanje ručne petlje za zamjenu umjesto standardnih algoritama, što zadatak izričito zabranjuje; rješenje koristi `replace_if` i `transform`.
+- `transform` bez trećeg (odredišnog) iteratora ili s odredištem u praznu listu bez `back_inserter` – ovdje je odredište `begin()` iste liste pa se elementi prepisuju na mjestu.
+- Pokušaj korištenja `std::sort` ili indeksiranja `l[i]` nad listom – lista nema random-access iteratore; `replace_if`/`transform` rade jer im trebaju samo forward iteratori.
+- Zamjena redoslijeda koraka (prvo 2x pa onda >31) daje drugačiji rezultat; zadatak traži prvo ograničenje na 31, pa udvostručenje.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne kaže što s negativnim brojem ako ga korisnik ipak unese – odabrano je da se preskoči uz poruku (ne prekida unos). Prazna lista (odmah unesen znak) ispisuje poruku i završava.
+
 ---
 
 <a id="s12"></a>
 
-### S12 · BiasedSort (sort, funkcijski objekt)  <span class="badge d0">? </span>
+### S12 · BiasedSort (sort, funkcijski objekt)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 12.) · **Težina:** ? 
+**Zadatak** (STL, 12.) · **Težina:** ★☆☆ lako
+ — Jedan komparator kao funkcijski objekt i jedan poziv `std::sort`; jedino treba paziti da usporedba bude strogo slabo uređenje.
 
 <blockquote markdown="1">
 
@@ -9719,12 +12127,18 @@ cherry cherry apple apple banana
 
 </blockquote>
 
+**Ključni pojmovi:** std::sort s komparatorom, funkcijski objekt sa stanjem, strogo slabo uređenje, ostream_iterator, const operator()
+
+**Ideja rješenja**
+
+Komparator za `std::sort` mora odgovoriti na pitanje „ide li `a` prije `b`?“, a ovdje odgovor ovisi o stringu `first` – zato je komparator funkcijski objekt `BiasedLess` koji `first` čuva kao član (obična funkcija s dva parametra nema gdje spremiti taj podatak). Pravilo u `operator()`: ako je `a == first`, ide prije svega osim samog `first` (`return b != first`); ako je `b == first`, ništa ne ide prije njega (`return false`); inače običan `a < b`. Time je `comp(x, x)` uvijek `false`, što `sort` zahtijeva (strogo slabo uređenje) – u suprotnom je ponašanje nedefinirano i program se može srušiti. `operator()` je `const` i prima `const string&` da se stringovi ne kopiraju pri svakoj usporedbi. `BiasedSort` prima vektor po ne-const referenci (mijenja ga) i `first` po `const&`, a sortira jednim pozivom `sort(vec.begin(), vec.end(), BiasedLess(first))`.
+
 **Rješenje** — datoteka `05_STL/S12_biased_sort.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak S12 - BiasedSort (sort, funkcijski objekt)   (STL, zadatak 12)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::sort s vlastitim komparatorom, funkcijski objekt sa
 //          stanjem, strogo slabo uredjenje (strict weak ordering),
 //          ostream_iterator
@@ -9786,13 +12200,33 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+cherry cherry apple apple banana 
+jaja jaja kruh mlijeko sir 
+mlijeko jaja jaja kruh sir
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Komparator koji za `a == first` uvijek vraća `true` – tada je `comp(first, first) == true`, nije strogo slabo uređenje i `std::sort` može čitati izvan raspona; rješenje vraća `b != first`.
+- Pokušaj da se `first` proslijedi običnoj funkciji-komparatoru preko globalne varijable – radi, ali je loš stil; funkcijski objekt drži stanje.
+- Zaboraviti `const` na `operator()` ili primati stringove po vrijednosti (nepotrebno kopiranje).
+- Pokušaj rješenja u dva koraka (`partition` + `sort` na ostatku) umjesto jednog `sort`-a s komparatorom kako zadatak traži.
+
+**Napomene uz tekst zadatka**
+
+Zadani `main` je zadržan doslovno; dodan je samo `cout << endl` iza ispisa i zatim dodatni primjeri (string kojeg nema u vektoru, string u sredini abecede). Zadani `main` nema `return 0;` – dodan je na kraju.
+
 ---
 
 <a id="s13"></a>
 
-### S13 · Zamjena * i +  <span class="badge d0">? </span>
+### S13 · Zamjena * i +  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 13.) · **Težina:** ? 
+**Zadatak** (STL, 13.) · **Težina:** ★☆☆ lako
+ — Jedna funkcija s jednim `std::transform` i lambdom; jedina zamka je da zamjena mora biti istovremena.
 
 <blockquote markdown="1">
 
@@ -9800,12 +12234,18 @@ Dan je string u kojem su svi samoglasnici zamjenjeni znakom ”\*” ili znakom 
 
 </blockquote>
 
+**Ključni pojmovi:** std::transform s lambdom, std::replace, istovremena zamjena dvaju znakova, iteratori stringa, const-ispravnost
+
+**Ideja rješenja**
+
+Ključno je da zamjena bude **istovremena**: dva uzastopna `std::replace` (`*`→`+` pa `+`→`*`) bi nakon prvog koraka sve zvjezdice već pretvorila u `+`, pa bi drugi korak sve pretvorio u `*`. Zato glavna funkcija `zamijeni` koristi `std::transform(s.begin(), s.end(), s.begin(), lambda)` – svaki znak se pogleda točno jednom i lambda vrati `+` za `*`, `*` za `+`, a sve ostalo nepromijenjeno; izlazni iterator je opet `s.begin()` pa se piše na isto mjesto. Kao alternativa prikazan je i `std::replace` u **tri** koraka preko privremenog znaka (`'\x01'`, koji se ne može pojaviti u tekstu) – isti princip kao zamjena dviju varijabli preko treće. Treća varijanta `zamijenjeno(const string&)` ne dira original nego vraća novi string. U `main`-u je namjerno prikazan i pogrešan pristup s dva `replace`-a da se vidi zašto ne radi.
+
 **Rješenje** — datoteka `05_STL/S13_zamjena_zvjezdica_plus.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak S13 - Zamjena * i +   (STL, zadatak 13)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::transform s lambdom (na mjestu), std::replace,
 //          istovremena zamjena dvaju znakova (privremeni znak),
 //          rad s iteratorima stringa
@@ -9876,13 +12316,38 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Original:            pr*gr+m*r+nj*
+transform:           pr+gr*m+r*nj+
+replace (3 koraka):  pr+gr*m+r*nj+
+novi string:         pr+gr*m+r*nj+
+POGRESNO (2 replace): pr*gr*m*r*nj*
+
+Original: *bj+ktn* *r+j*nt+r*n* pr+gr*m+r*nj+!
+Zamjena:  +bj*ktn+ +r*j+nt*r+n+ pr*gr+m*r+nj*!
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Dva uzastopna `std::replace` – nije istovremeno, sve završi kao `*`; rješenje koristi `transform` (ili tri `replace`-a s privremenim znakom).
+- Lambda u `transform`-u koja ne vraća znak za „sve ostalo“ (zaboravljen `return c`) – ostali znakovi bi se izgubili ili ne bi kompajliralo.
+- Miješanje tipova povratne vrijednosti u lambdi (npr. `return "+"` kao string umjesto `'+'` kao char) – lambda mora vraćati `char`.
+- Ručna `for` petlja umjesto funkcija standardne biblioteke – zadatak izričito traži STL.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne daje `main` ni primjer, pa je demonstrirano na primjeru iz uputa `pr*gr+m*r+nj*` -> `pr+gr*m+r*nj+` i na duljoj rečenici s razmacima i interpunkcijom. Navodnici u zadatku (”*”, ”+”) tumačeni su kao pojedinačni znakovi `'*'` i `'+'`.
+
 ---
 
 <a id="s14"></a>
 
-### S14 · Riječi (sortiranje po duljini, funkcijski objekti)  <span class="badge d0">? </span>
+### S14 · Riječi (sortiranje po duljini, funkcijski objekti)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (STL, 14.) · **Težina:** ? 
+**Zadatak** (STL, 14.) · **Težina:** ★★☆ srednje
+ — Traži pisanje dvaju funkcijskih objekata (komparator bez stanja i predikat sa stanjem n) i njihovo uklapanje u stable_sort i remove_if, uz čitanje datoteke copy-jem i iznimku; više koncepata, ali svaki je standardan.
 
 <blockquote markdown="1">
 
@@ -9895,12 +12360,18 @@ Koristeći algorithm iz standardne biblioteke i funkcijske objekte napišite fun
 
 </blockquote>
 
+**Ključni pojmovi:** funkcijski objekt (operator()), funkcijski objekt sa stanjem, std::stable_sort s komparatorom, erase-remove idiom (std::remove_if), istream_iterator / ostream_iterator + std::copy, std::runtime_error
+
+**Ideja rješenja**
+
+Funkcijski objekt je klasa s `operator()`, pa ga algoritam može pozivati kao funkciju. `KracaJe` je komparator za sortiranje: `operator()(const string& a, const string& b) const` vraća `a.size() < b.size()` - stroga relacija "<" koju `sort` zahtijeva. `KracaOd` je predikat SA STANJEM: granicu `n` dobije kroz `explicit` konstruktor i pamti je u članu, pa ga `remove_if` može zvati s jednim argumentom, a `n` ne mora biti hardkodiran. `ucitajRijeci` otvara datoteku (`runtime_error` ako ne uspije) i `copy`-jem iz `istream_iterator<string>` u `back_inserter` puni vektor. `sortirajPoDuljini` zove `stable_sort(begin, end, KracaJe())` - privremeni objekt s zagradama; `stable_sort` umjesto `sort` zato što `sort` nije stabilan i riječi jednake duljine bi mogle završiti u različitom redoslijedu na različitim prevoditeljima. `izbaciKraceOd(rijeci, n)` primjenjuje erase-remove idiom s `KracaOd(n)`, a `ispisi` kopira vektor u `ostream_iterator<string>(cout, " ")`. `main` s `n = 5` pokazuje sve korake i iznimku za nepostojeću datoteku.
+
 **Rješenje** — datoteka `05_STL/S14_rijeci_funkcijski_objekti.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak S14 - Rijeci (sortiranje po duljini, funkcijski objekti)   (STL, zadatak 14)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: funkcijski objekt (operator()), funkcijski objekt sa stanjem,
 //          std::stable_sort s komparatorom, erase-remove idiom (std::remove_if),
 //          istream_iterator/ostream_iterator + std::copy, runtime_error
@@ -10006,13 +12477,42 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Ucitano rijeci: 52
+Programiranje u C++ je zabavno, a STL je mocan alat. Vektori, liste i mape su spremnici. Algoritmi kao sto su sort, copy i transform rade s iteratorima. Kad se nauci, STL je jednostavan; a kad se ne nauci, sve je tesko. Je li to tako? Da, to je tako. Programiranje je vjestina. 
+
+Sortirano po duljini:
+u a i i s a je je su su se je se ne je Je li to to je je C++ STL kao sto Kad STL kad sve Da, mape copy rade mocan alat. liste sort, tako? tako. nauci, nauci, tesko. zabavno, Vektori, Algoritmi transform vjestina. spremnici. iteratorima. jednostavan; Programiranje Programiranje 
+
+Nakon izbacivanja rijeci kracih od 5 znakova (19):
+mocan alat. liste sort, tako? tako. nauci, nauci, tesko. zabavno, Vektori, Algoritmi transform vjestina. spremnici. iteratorima. jednostavan; Programiranje Programiranje 
+
+--- nepostojeca datoteka ---
+Greska: Ne mogu otvoriti datoteku: nepostojeca.txt
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Komparator koji vraća `<=` umjesto `<` nije strict weak ordering i uzrokuje nedefinirano ponašanje u `sort`-u; `KracaJe` koristi `<`.
+- Predaja tipa umjesto objekta (`stable_sort(..., KracaJe)`) ne kompajlira - treba instanca `KracaJe()`; isto za `KracaOd(n)`.
+- `operator()` bez `const` - algoritmi često rade s const kopijom predikata, pa je dobar običaj (i ovdje) označiti ga `const`.
+- Hardkodirana granica u predikatu (npr. `s.size() < 5`) umjesto člana klase; rješenje pamti `n` u objektu, pa isti razred radi za bilo koji n.
+- Zaboravljen `erase` nakon `remove_if` - vektor ostaje jednako dug.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne zadaje vrijednost n, ime datoteke ni main: odabran je n = 5 kao konstanta u main-u, ulaz je `dat.txt`, a main sam napisao. "Funkcijski objekt" tumačen je kao klasa s `operator()` (ne lambda). Za sortiranje je korišten `stable_sort` umjesto `sort` radi determinističkog ispisa riječi jednake duljine - na ispitu bi i `sort` bio prihvaćen. Interpunkcija ostaje dio riječi jer zadatak ne traži čišćenje.
+
 ---
 
 <a id="s15"></a>
 
-### S15 · Zamjena brojeva manjih od m (iznimka)  <span class="badge d0">? </span>
+### S15 · Zamjena brojeva manjih od m (iznimka)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 15.) · **Težina:** ? 
+**Zadatak** (STL, 15.) · **Težina:** ★☆☆ lako
+ — Jedna funkcija s dva standardna algoritma (find, replace_if) i jednom iznimkom; jedini detalj na koji treba paziti je redoslijed provjere i zamjene te hvatanje m u lambdi.
 
 <blockquote markdown="1">
 
@@ -10020,12 +12520,18 @@ Napisati funkciju u kojem će se u vektoru brojeva svako pojavljivanje broja man
 
 </blockquote>
 
+**Ključni pojmovi:** std::find, std::replace_if s lambdom koja hvata m, vlastita klasa iznimke (runtime_error), try/catch u main-u, ostream_iterator
+
+**Ideja rješenja**
+
+Funkcija `zamijeniManjeOd(vector<int>& v, int m, int n)` prima vektor po ne-const referenci jer ga mijenja. Prvo `find(v.begin(), v.end(), m)` provjerava postoji li m u vektoru – ako vrati `end()`, baca se iznimka `NemaBroja` (mala klasa izvedena iz `runtime_error`, s porukom sastavljenom preko `to_string(m)`), i to PRIJE bilo kakve izmjene, pa vektor ostaje netaknut. Zatim `replace_if(v.begin(), v.end(), [m](int x){ return x < m; }, n)` svaki element manji od m zamijeni s n; lambda mora uhvatiti `m` jer je to parametar funkcije. Pomoćna funkcija `testiraj` prima kopiju vektora (po vrijednosti) i zamata poziv u `try/catch`, pa `main` na istom početnom vektoru pokazuje tri slučaja: m postoji i ima manjih (zamjena), m postoji ali nema manjih (vektor nepromijenjen) i m ne postoji (iznimka uhvaćena po `const NemaBroja&` i ispisana s `what()`). Ispis je `copy` na `ostream_iterator`.
+
 **Rješenje** — datoteka `05_STL/S15_zamjena_manjih_od_m.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak S15 - Zamjena brojeva manjih od m (iznimka)   (STL, zadatak 15)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::find, std::replace_if s lambdom koja hvata m,
 //          vlastita klasa iznimke (nasljedjuje runtime_error),
 //          try/catch u main-u, ostream_iterator
@@ -10093,6 +12599,35 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+
+m = 7, n = 0
+  prije:   5 -3 12 7 -8 0 15 7 4 
+  poslije: 0 0 12 7 0 0 15 7 0 
+
+m = -8, n = 100
+  prije:   5 -3 12 7 -8 0 15 7 4 
+  poslije: 5 -3 12 7 -8 0 15 7 4 
+
+m = 100, n = 0
+  prije:   5 -3 12 7 -8 0 15 7 4 
+  Iznimka: broj 100 ne postoji u vektoru
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboravljena provjera postoji li m (`find`) ili provjera napravljena nakon `replace_if` – rješenje provjerava prije izmjene pa je vektor nepromijenjen kad se baci iznimka.
+- Lambda `[](int x){ return x < m; }` bez hvatanja `m` ne prevodi se; potrebno je `[m]`.
+- Miješanje `replace` (zamjenjuje točno jednu vrijednost) i `replace_if` (zamjenjuje po predikatu) – ovdje treba `replace_if` jer uvjet je `x < m`.
+- Iznimka koja nije uhvaćena u `main`-u ruši program; ovdje je poziv u `try/catch` i hvata se po const referenci.
+- Predaja vektora po vrijednosti u funkciju za zamjenu – tada bi se mijenjala kopija; funkcija zato prima `vector<int>&`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne propisuje tip iznimke – odabrana je vlastita klasa `NemaBroja` izvedena iz `runtime_error` (mogla bi biti i obična `runtime_error`/`invalid_argument`). Testni vektor i vrijednosti m, n su odabrani u rješenju jer ih zadatak ne zadaje.
+
 ---
 
 <a id="s16"></a>
@@ -10100,7 +12635,7 @@ int main() {
 ### S16 · Izbacivanje prostih, kopiranje parnih  <span class="badge d2">★★ srednje</span>
 
 **Zadatak** (STL, 16.) · **Težina:** ★★☆ srednje
- — Kombinacija četiri STL algoritma (copy s istream/ostream_iteratorom, remove_if + erase, copy_if) uz čitanje datoteke i iznimku; svaki dio je jednostavan, ali treba znati erase-remove idiom i da transform_if ne postoji.
+ — Kombinacija cetiri STL algoritma (copy s istream/ostream_iteratorom, remove_if + erase, copy_if) uz citanje datoteke i iznimku; svaki dio je jednostavan, ali treba znati erase-remove idiom, da transform_if ne postoji i napisati robustan predikat za proste brojeve.
 
 <blockquote markdown="1">
 
@@ -10113,11 +12648,11 @@ Koristeći funkcije iz algorithm napišite:
 
 </blockquote>
 
-**Ključni pojmovi:** std::copy + istream_iterator/ostream_iterator, back_inserter, erase-remove idiom (remove_if), std::copy_if, lambda predikat, čitanje datoteke uz iznimku
+**Ključni pojmovi:** std::copy + istream_iterator/ostream_iterator, back_inserter, erase-remove idiom (remove_if), std::copy_if, lambda predikat, citanje datoteke uz iznimku, predikat za proste bez prekoracenja int
 
 **Ideja rješenja**
 
-Rješenje je podijeljeno u četiri funkcije, točno kako zadatak traži. `ucitajIzDatoteke` otvara `ifstream`, baca `runtime_error` ako datoteka ne postoji i puni vektor s `copy(istream_iterator<int>(dat), istream_iterator<int>(), back_inserter(v))` – prazni `istream_iterator` označava kraj toka, a `back_inserter` poziva `push_back` pa vektor ne treba dimenzionirati unaprijed. `izbaciProste` koristi erase-remove idiom: `remove_if` s pomoćnim predikatom `jeProst` (brojevi manji od 2 nisu prosti) gura zadržane elemente na početak i vraća novi logički kraj, a `erase` stvarno skrati vektor. `kopirajParne` umjesto nepostojećeg `std::transform_if` koristi `copy_if` s lambdom `x % 2 == 0` (radi i za 0 i negativne brojeve) u novi vektor koji vraća po vrijednosti. `ispisi` ispisuje vektor s `copy` u `ostream_iterator<int>(cout, " ")`. `main` sve poziva unutar `try` bloka i ispisuje početni vektor, vektor bez prostih i drugi (parni) vektor.
+Rjesenje je podijeljeno u cetiri funkcije, tocno kako zadatak trazi. `ucitajIzDatoteke` otvara `ifstream`, baca `runtime_error` ako datoteka ne postoji i puni vektor s `copy(istream_iterator<int>(dat), istream_iterator<int>(), back_inserter(v))` - prazni `istream_iterator` oznacava kraj toka, a `back_inserter` poziva `push_back` pa vektor ne treba dimenzionirati unaprijed. `izbaciProste` koristi erase-remove idiom: `remove_if` s pomocnim predikatom `jeProst` (brojevi manji od 2 nisu prosti) gura zadrzane elemente na pocetak i vraca novi logicki kraj, a `erase` stvarno skrati vektor. Petlja u `jeProst` koristi uvjet `d <= n / d` umjesto `d * d <= n`, pa nema prekoracenja int-a ni za proste blizu INT_MAX (npr. 2147483647). `kopirajParne` umjesto nepostojeceg `std::transform_if` koristi `copy_if` s lambdom `x % 2 == 0` (radi i za 0 i negativne brojeve) u novi vektor koji vraca po vrijednosti. `ispisi` ispisuje vektor s `copy` u `ostream_iterator<int>(cout, " ")`. `main` sve poziva unutar `try` bloka i ispisuje pocetni vektor, vektor bez prostih i drugi (parni) vektor.
 
 **Rješenje** — datoteka `05_STL/S16_prosti_parni.cpp`
 
@@ -10157,9 +12692,11 @@ vector<int> ucitajIzDatoteke(const string& ime) {
 }
 
 // Pomocni predikat: je li n prost? (0, 1 i negativni brojevi nisu prosti)
+//    Uvjet d <= n / d umjesto d * d <= n: za proste blizu INT_MAX (npr. 2147483647)
+//    bi d * d = 46341 * 46341 premasio int (nedefinirano ponasanje).
 bool jeProst(int n) {
     if (n < 2) return false;
-    for (int d = 2; d * d <= n; ++d)
+    for (int d = 2; d <= n / d; ++d)
         if (n % d == 0) return false;
     return true;
 }
@@ -10217,15 +12754,16 @@ Parni (drugi vektor): 12 -8 0 4 -6 8
 
 **Na što paziti (česte greške na kolokviju)**
 
-- Pozvati `remove_if` bez `erase` – veličina vektora se ne mijenja, na kraju ostaju "smeće" elementi; rješenje koristi `v.erase(remove_if(...), v.end())`.
-- Pokušaj korištenja `std::transform_if` koji ne postoji u standardu (ne kompajlira se); ispravno je `copy_if` (ili `remove_copy_if` s obrnutim predikatom).
-- Predikat za proste koji za 0, 1 ili negativne brojeve vraća `true`; `jeProst` prvo provjerava `n < 2`.
-- `copy` u vektor bez `back_inserter` (pisanje preko `begin()` praznog vektora je nedefinirano ponašanje).
-- Ne provjeriti je li datoteka otvorena – program bi tiho radio s praznim vektorom.
+- Pozvati `remove_if` bez `erase` - velicina vektora se ne mijenja, na kraju ostaju "smece" elementi; rjesenje koristi `v.erase(remove_if(...), v.end())`.
+- Pokusaj koristenja `std::transform_if` koji ne postoji u standardu (ne kompajlira se); ispravno je `copy_if` (ili `remove_copy_if` s obrnutim predikatom).
+- Predikat za proste koji za 0, 1 ili negativne brojeve vraca `true`; `jeProst` prvo provjerava `n < 2`.
+- Uvjet petlje `d * d <= n` za proste blizu INT_MAX (2147483647) prekoraci int (46341 * 46341 > INT_MAX, nedefinirano ponasanje, prost broj ostane u vektoru); ispravno je `d <= n / d` (ili `long long`). Provjereno s UBSan-om na ulazu 2147483647, 2147483629, 46349.
+- `copy` u vektor bez `back_inserter` (pisanje preko `begin()` praznog vektora je nedefinirano ponasanje).
+- Ne provjeriti je li datoteka otvorena - program bi tiho radio s praznim vektorom.
 
 **Napomene uz tekst zadatka**
 
-U zadatku piše `std::transform_if` – ta funkcija ne postoji u standardnoj biblioteci, korišten je `std::copy_if` (označeno NAPOMENOM u kodu). Riječ "prebaci" protumačena je kao kopiranje parnih u drugi vektor (izvorni vektor ostaje nepromijenjen), u skladu s uputom voditelja. Ulazna datoteka je postojeća `brojevi.txt`.
+U zadatku pise `std::transform_if` - ta funkcija ne postoji u standardnoj biblioteci, koristen je `std::copy_if` (oznaceno NAPOMENOM u kodu). Rijec "prebaci" protumacena je kao kopiranje parnih u drugi vektor (izvorni vektor ostaje nepromijenjen), u skladu s uputom voditelja. Ulazna datoteka je postojeca `brojevi.txt`. Recenzentov nalaz o prekoracenju u `jeProst` je tocan i ispravljen (uvjet `d <= n / d`); izlaz na uzorku brojevi.txt ostaje isti.
 
 ---
 
@@ -10388,9 +12926,10 @@ Zadatak kaže "korisnik unosi brojeve u datoteku" – po uputi to je samo objaš
 
 <a id="s18"></a>
 
-### S18 · sort, transform, accumulate  <span class="badge d0">? </span>
+### S18 · sort, transform, accumulate  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 18.) · **Težina:** ? 
+**Zadatak** (STL, 18.) · **Težina:** ★☆☆ lako
+ — Jedna funkcija s tri uzastopna standardna poziva (`sort`, `transform`, `accumulate`), svaki u jednoj liniji, bez rubnih slučajeva.
 
 <blockquote markdown="1">
 
@@ -10402,17 +12941,95 @@ Napišite C++ program koji koristi std::vector za pohranu cijelih brojeva. Imple
 
 </blockquote>
 
+**Ključni pojmovi:** std::sort, std::transform na mjestu, std::accumulate, lambda koja hvata k, ne-const referenca
+
+**Ideja rješenja**
+
+Sva tri zahtjeva su u jednoj funkciji `int obradi(vector<int>& v, int k)`. Vektor ide po ne-const referenci jer ga funkcija mijenja (sortira i množi), a zbroj se vraća kao povratna vrijednost. Prvo `sort(v.begin(), v.end())` sortira uzlazno zadanom usporedbom `operator<`. Zatim `transform(v.begin(), v.end(), v.begin(), [k](int x){ return x * k; })` množi svaki element s `k` – izlazni iterator je opet `v.begin()`, pa se rezultat upisuje preko starih vrijednosti; lambda hvata `k` jer je to parametar funkcije. Na kraju `accumulate(v.begin(), v.end(), 0)` zbraja sve elemente počevši od 0. U `main` se ispisuje vektor prije i poslije (preko `copy` u `ostream_iterator`) te vraćeni zbroj: zbroj originala je 58, pomnožen s 3 daje 174.
+
 **Rješenje** — datoteka `05_STL/S18_sort_transform_accumulate.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak S18 - sort, transform, accumulate   (STL, zadatak 18)
+// Tezina: * (lako)
+// Pojmovi: std::sort, std::transform na mjestu, std::accumulate,
+//          lambda koja hvata k, ne-const referenca, ostream_iterator
+// ------------------------------------------------------------
+// Program cuva cijele brojeve u std::vector. Funkcija obradi(v, k) pomocu
+// STL algoritama sortira brojeve (sort), pomnozi svaki element s k
+// (transform) i vrati zbroj svih elemenata (accumulate).
+// Vektor se sortira i mnozi na mjestu, a zbroj je povratna vrijednost.
+// ============================================================
+#include <iostream>
+#include <vector>
+#include <string>
+#include <algorithm>   // sort, transform, copy
+#include <numeric>     // accumulate
+#include <iterator>    // ostream_iterator
+using namespace std;
+
+// Vektor se mijenja (sortira i mnozi) pa ga primamo po ne-const referenci;
+// rezultat zbrajanja vracamo kao povratnu vrijednost.
+int obradi(vector<int>& v, int k) {
+    // 1) sort: uzlazno, zadana usporedba je operator<
+    sort(v.begin(), v.end());
+
+    // 2) transform: ulaz [begin, end), izlaz opet od begin -> upisuje preko
+    //    starih vrijednosti. Lambda hvata k ([k]) jer je k parametar funkcije.
+    transform(v.begin(), v.end(), v.begin(), [k](int x) { return x * k; });
+
+    // 3) accumulate: zbraja sve elemente pocevsi od pocetne vrijednosti 0.
+    //    Tip pocetne vrijednosti odredjuje tip zbroja (0 -> int).
+    return accumulate(v.begin(), v.end(), 0);
+}
+
+void ispisi(const string& naslov, const vector<int>& v) {
+    cout << naslov;
+    copy(v.begin(), v.end(), ostream_iterator<int>(cout, " "));
+    cout << endl;
+}
+
+int main() {
+    vector<int> brojevi = { 5, -3, 12, 7, -8, 0, 15, -1, 9, 4, 11, -6, 2, 8, 3 };
+    const int k = 3;
+
+    ispisi("Prije:   ", brojevi);
+    int zbroj = obradi(brojevi, k);
+    ispisi("Poslije (sortirano i pomnozeno s " + to_string(k) + "): ", brojevi);
+    cout << "Zbroj svih elemenata: " << zbroj << endl;
+
+    return 0;
+}
+```
+
+**Ispis programa**
+
+```text
+Prije:   5 -3 12 7 -8 0 15 -1 9 4 11 -6 2 8 3 
+Poslije (sortirano i pomnozeno s 3): -24 -18 -9 -3 0 6 9 12 15 21 24 27 33 36 45 
+Zbroj svih elemenata: 174
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Zaboraviti `#include <numeric>` za `accumulate` (nije u `<algorithm>`).
+- Primiti vektor po vrijednosti ili `const&` – onda `sort`/`transform` mijenjaju kopiju ili se uopće ne prevode.
+- Lambda bez hvatanja `[k]` ne vidi parametar `k` i ne prevodi se.
+- Krivi tip početne vrijednosti u `accumulate` (npr. `0.0` daje `double` zbroj, a `0` uz `double` elemente reže decimale).
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne propisuje potpis funkcije ni `main`; izabrano je da funkcija mijenja vektor na mjestu i vraća zbroj kao `int`. Brojevi u `main` su isti kao u `brojevi.txt`, ali se ne čitaju iz datoteke jer zadatak traži samo `std::vector` kao pohranu.
 
 ---
 
 <a id="s19"></a>
 
-### S19 · Uklanjanje negativnih (remove_if)  <span class="badge d0">? </span>
+### S19 · Uklanjanje negativnih (remove_if)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 19.) · **Težina:** ? 
+**Zadatak** (STL, 19.) · **Težina:** ★☆☆ lako
+ — Jedna funkcija s jednim algoritmom (`remove_if` + `erase`), rubrika ju izričito navodi kao lak zadatak.
 
 <blockquote markdown="1">
 
@@ -10420,17 +13037,94 @@ Napišite program koji koristi std::vector za pohranu brojeva. Implementirajte f
 
 </blockquote>
 
+**Ključni pojmovi:** std::remove_if + erase (erase-remove idiom), lambda predikat, ne-const referenca, ostream_iterator
+
+**Ideja rješenja**
+
+Funkcija `ukloniNegativne(vector<int>& v)` prima vektor po ne-const referenci jer ga mijenja. Ključno je razumjeti da `remove_if` **ne mijenja veličinu** vektora – algoritam radi samo s iteratorima i ne zna za spremnik. On elemente koje treba zadržati "pregura" na početak raspona i vrati iterator na kraj tog korisnog dijela; ostatak `[noviKraj, end())` je smeće. Tek `v.erase(noviKraj, v.end())` stvarno izbaci te elemente – to je tzv. *erase-remove idiom*. Predikat je lambda `[](int x){ return x < 0; }`. `main` ispisuje vektor prije i poslije (uz `size()` da se vidi da se veličina doista smanjila) i dodatno pokazuje rubni slučaj u kojem su svi elementi negativni pa vektor ostane prazan.
+
 **Rješenje** — datoteka `05_STL/S19_remove_if_negativni.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak S19 - Uklanjanje negativnih (remove_if)   (STL, zadatak 19)
+// Tezina: * (lako)
+// Pojmovi: std::remove_if + erase (erase-remove idiom), lambda predikat,
+//          ne-const referenca, ostream_iterator
+// ------------------------------------------------------------
+// Program cuva brojeve u std::vector. Funkcija ukloniNegativne(v) pomocu
+// std::remove_if (i vector::erase) izbaci sve negativne brojeve iz vektora,
+// a main zatim ispise izmijenjeni vektor.
+// ============================================================
+#include <iostream>
+#include <vector>
+#include <string>
+#include <algorithm>   // remove_if, copy
+#include <iterator>    // ostream_iterator
+using namespace std;
+
+// Vektor se mijenja pa ga primamo po ne-const referenci.
+void ukloniNegativne(vector<int>& v) {
+    // remove_if NE mijenja velicinu vektora (algoritam ne zna za spremnik):
+    // samo elemente koje treba zadrzati "pregura" na pocetak i vrati iterator
+    // na kraj tog korisnog dijela. Ostatak [noviKraj, end()) je smece
+    // koje tek erase stvarno izbaci iz vektora - tzv. erase-remove idiom.
+    auto noviKraj = remove_if(v.begin(), v.end(), [](int x) { return x < 0; });
+    v.erase(noviKraj, v.end());
+}
+
+void ispisi(const string& naslov, const vector<int>& v) {
+    cout << naslov;
+    copy(v.begin(), v.end(), ostream_iterator<int>(cout, " "));
+    cout << "(velicina " << v.size() << ")" << endl;
+}
+
+int main() {
+    vector<int> brojevi = { 5, -3, 12, 7, -8, 0, 15, -1, 9, 4, 11, -6, 2, 8, 3 };
+
+    ispisi("Prije:   ", brojevi);
+    ukloniNegativne(brojevi);
+    ispisi("Poslije: ", brojevi);
+
+    // rubni slucaj: svi elementi negativni -> vektor ostaje prazan
+    vector<int> samoNegativni = { -1, -2, -3 };
+    ispisi("\nPrije:   ", samoNegativni);
+    ukloniNegativne(samoNegativni);
+    ispisi("Poslije: ", samoNegativni);
+
+    return 0;
+}
+```
+
+**Ispis programa**
+
+```text
+Prije:   5 -3 12 7 -8 0 15 -1 9 4 11 -6 2 8 3 (velicina 15)
+Poslije: 5 12 7 0 15 9 4 11 2 8 3 (velicina 11)
+
+Prije:   -1 -2 -3 (velicina 3)
+Poslije: (velicina 0)
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Pozvati samo `remove_if` bez `erase` – vektor zadrži staru veličinu, a na kraju ostanu "smeće" vrijednosti.
+- Brisati u petlji preko indeksa/iteratora uz `v.erase(it)` bez ažuriranja iteratora – preskakanje elemenata ili nevaljani iterator.
+- Predikat mora vratiti `true` za elemente koje treba UKLONITI (`x < 0`), ne za one koje treba zadržati.
+- Nula nije negativna – uvjet `x <= 0` bi krivo izbacio i nule.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne daje `main` ni podatke; korišteni su brojevi iz `brojevi.txt` (sadrže negativne i nulu), a dodan je i rubni slučaj s isključivo negativnim brojevima. "Brojeve" je protumačeno kao cijele brojeve (`int`).
 
 ---
 
 <a id="s20"></a>
 
-### S20 · transform_to_abs  <span class="badge d0">? </span>
+### S20 · transform_to_abs  <span class="badge d1">★ lako</span>
 
-**Zadatak** (STL, 20.) · **Težina:** ? 
+**Zadatak** (STL, 20.) · **Težina:** ★☆☆ lako
+ — Jedna funkcija s jednim pozivom `transform`; jedina finesa je što zadani `main` zahtijeva promjenu vektora na mjestu.
 
 <blockquote markdown="1">
 
@@ -10452,9 +13146,68 @@ Ispis:
 
 </blockquote>
 
+**Ključni pojmovi:** std::transform na mjestu, lambda umjesto preopterećene funkcije abs, parametar po referenci, zadani main, ostream_iterator
+
+**Ideja rješenja**
+
+Zadani `main` poziva `transform_to_abs(vec)` i **ignorira povratnu vrijednost**, a zatim ispisuje sam `vec`. To znači da funkcija mora mijenjati vektor na mjestu, pa parametar ide po ne-const referenci. Da bi ujedno "vraćala vektor" kako zadatak kaže, vraća referencu na taj isti vektor (`vector<int>&`), slično kao što `operator=` vraća `*this` – rezultat se može odmah dalje iskoristiti, a nema nepotrebnog kopiranja. Sam posao radi `transform(v.begin(), v.end(), v.begin(), [](int x){ return abs(x); })`: ulaz je cijeli raspon, izlaz opet od `begin()`, pa se rezultati upisuju preko starih vrijednosti. Lambda se koristi umjesto samog imena `abs` jer je `abs` preopterećen (`int`, `long`, `double`, ...) i prevoditelj ga ne bi mogao jednoznačno proslijediti kao argument algoritma. Zadani `main` je preuzet doslovno i daje traženi ispis `5 10 3 4 8`.
+
 **Rješenje** — datoteka `05_STL/S20_transform_to_abs.cpp`
 
-_(rješenje još nije generirano)_
+```cpp
+// ============================================================
+// Zadatak S20 - transform_to_abs   (STL, zadatak 20)
+// Tezina: * (lako)
+// Pojmovi: std::transform na mjestu, lambda umjesto preopterecene funkcije abs,
+//          parametar po referenci, ostream_iterator, zadani main
+// ------------------------------------------------------------
+// Funkcija transform_to_abs prima vektor cijelih brojeva i sve negativne
+// brojeve zamijeni njihovim apsolutnim vrijednostima pomocu std::transform.
+// Zadani main nakon poziva ispisuje sam vektor: 5 10 3 4 8
+// ============================================================
+#include <iostream>
+#include <vector>
+#include <algorithm>   // transform, copy
+#include <iterator>    // ostream_iterator
+#include <cstdlib>     // abs(int)
+using namespace std;
+
+// Zadani main poziva transform_to_abs(vec) i zatim ispisuje sam vec, dakle
+// funkcija mora mijenjati vektor NA MJESTU - parametar po (ne-const) referenci.
+// Da bi ujedno "vracala vektor" kako zadatak trazi, vraca referencu na taj
+// isti vektor (pa se rezultat moze odmah iskoristiti, npr. za ispis).
+vector<int>& transform_to_abs(vector<int>& v) {
+    // transform: ulaz [begin, end), izlaz opet od begin -> upisuje preko
+    // starih vrijednosti. Koristimo lambdu umjesto samog imena abs, jer je
+    // abs preopterecen (int, long, double, ...) pa ga prevoditelj ne bi
+    // mogao jednoznacno proslijediti kao argument algoritma.
+    transform(v.begin(), v.end(), v.begin(), [](int x) { return abs(x); });
+    return v;
+}
+
+int main() {
+    vector<int> vec = {-5, 10, -3, 4, -8};
+    transform_to_abs(vec);
+    copy(vec.begin(), vec.end(), ostream_iterator<int>(cout, " "));
+}
+```
+
+**Ispis programa**
+
+```text
+5 10 3 4 8
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Vratiti novi vektor po vrijednosti, a parametar primiti po vrijednosti ili `const&` – zadani `main` ignorira rezultat pa bi ispisao nepromijenjeni `-5 10 -3 4 -8`.
+- Proslijediti golo ime `abs` u `transform` – uz `using namespace std;` poziv je dvosmislen zbog preopterećenja; rješenje koristi lambdu (alternativa je `static_cast<int(*)(int)>(abs)`).
+- Zaboraviti `#include <iterator>` za `ostream_iterator` ili `<cstdlib>` za `abs`.
+- Kod `transform` navesti isti iterator za ulaz i izlaz je ispravno i uobičajeno – nije greška, ali student mora znati da se stari podaci gube.
+
+**Napomene uz tekst zadatka**
+
+Zadatak kaže da funkcija "vraća vektor", ali zadani `main` ne koristi povratnu vrijednost nego ispisuje sam `vec`; izabrano je da funkcija mijenja vektor na mjestu i vraća referencu na njega. Zadani `main` je korišten doslovno (nema `return 0;`, što je u C++ dopušteno za `main`). Ispis ima završni razmak zbog `ostream_iterator<int>(cout, " ")`, kao i u primjeru iz zadatka.
 
 ---
 
@@ -11513,7 +14266,7 @@ Završna "Napomena: Korisnik unosi brojeve u datoteku, a program ih zatim učita
 ### D06 · Brojevi iz datoteke (validacija, find_if)  <span class="badge d2">★★ srednje</span>
 
 **Zadatak** (Datoteke, 6.) · **Težina:** ★★☆ srednje
- — Kombinira čitanje datoteke uz dvije vrste iznimki (nepostojeća datoteka, neispravan sadržaj), ručnu validaciju tokena i `std::find_if` s lambdom. Nema složene semantike, ali ima više rubnih slučajeva (predznak, prazan token, k = 0).
+ — Kombinira citanje datoteke uz dvije vrste iznimki (nepostojeca datoteka, neispravan sadrzaj), rucnu validaciju tokena i std::find_if s lambdom. Nema slozene semantike, ali ima vise rubnih slucajeva (predznak, prazan token, broj izvan raspona int, k = 0).
 
 <blockquote markdown="1">
 
@@ -11525,11 +14278,11 @@ Napišite C++ program koji čita brojeve iz datoteke i pohranjuje ih u std::vect
 
 </blockquote>
 
-**Ključni pojmovi:** ifstream + iznimke, validacija ulaza (string token), std::find_if + lambda, stoi, runtime_error / invalid_argument, vector<int>
+**Ključni pojmovi:** ifstream + iznimke, validacija ulaza (string token), std::find_if + lambda, stoi + out_of_range, runtime_error / invalid_argument, vector<int>
 
 **Ideja rješenja**
 
-Funkcija `ucitajBrojeve(const string&)` otvara `ifstream`; ako otvaranje ne uspije, baca `runtime_error`. Tokeni se čitaju s `dat >> token` **kao `string`**, a ne odmah kao `int`, jer tako pomoćna funkcija `jeCijeliBroj` može provjeriti svaki token (opcionalni predznak + samo znamenke) i u iznimci `invalid_argument` točno reći koji je podatak neispravan; tek provjeren token se pretvara sa `stoi` i sprema u `vector<int>`. Funkcija `pronadjiDjeljiv(const vector<int>&, int k)` prvo odbija `k == 0` (dijeljenje s nulom), a zatim poziva `find_if` s lambdom `[k](int x){ return x % k == 0; }` – lambda hvata `k` po vrijednosti. Ako `find_if` vrati `end()`, ispisuje se poruka da element nije pronađen, inače vrijednost i indeks (`distance`). `main` učitava `k` od korisnika (uz provjeru `cin`), pa istu obradu `obradiDatoteku` pokreće redom za `brojevi.txt` (ispravna), `ne_postoji.txt` (iznimka) i `D06_brojevi_los.txt` (sadrži `abc` → iznimka); sve hvata jedan `catch (const exception&)` jer obje iznimke nasljeđuju `std::exception`.
+Funkcija `ucitajBrojeve(const string&)` otvara `ifstream`; ako otvaranje ne uspije, baca `runtime_error`. Tokeni se citaju s `dat >> token` kao `string`, a ne odmah kao `int`, jer tako pomocna funkcija `jeCijeliBroj` moze provjeriti svaki token (opcionalni predznak + samo znamenke) i u iznimci `invalid_argument` tocno reci koji je podatak neispravan. Provjeren token se pretvara sa `stoi` unutar try/catch: ako je broj prevelik za `int`, `stoi` baca `std::out_of_range` s beskorisnom porukom "stoi", pa se ona zamjenjuje iznimkom `invalid_argument` koja imenuje datoteku i token ('sadrzi broj koji ne stane u int: ...'). Funkcija `pronadjiDjeljiv(const vector<int>&, int k)` prvo odbija `k == 0` (dijeljenje s nulom), a zatim poziva `find_if` s lambdom `[k](int x){ return x % k == 0; }` - lambda hvata `k` po vrijednosti. Ako `find_if` vrati `end()`, ispisuje se poruka da element nije pronadjen, inace vrijednost i indeks (`distance`). `main` ucitava `k` od korisnika (uz provjeru `cin`), pa istu obradu `obradiDatoteku` pokrece redom za `brojevi.txt` (ispravna), `ne_postoji.txt` (iznimka), `D06_brojevi_los.txt` (sadrzi `abc` -> iznimka) i `D06_brojevi_prevelik.txt` (sadrzi 99999999999999999 -> iznimka s imenom tokena); sve hvata jedan `catch (const exception&)` jer sve iznimke nasljedjuju `std::exception`.
 
 **Rješenje** — datoteka `06_Datoteke/D06_brojevi_find_if.cpp`
 
@@ -11677,6 +14430,9 @@ Greska: Datoteka 'ne_postoji.txt' ne postoji ili se ne moze otvoriti!
 Datoteka: D06_brojevi_los.txt
 Greska: Datoteka 'D06_brojevi_los.txt' sadrzi znak koji nije broj: 'abc'
 
+Datoteka: D06_brojevi_prevelik.txt
+Greska: Datoteka 'D06_brojevi_prevelik.txt' sadrzi broj koji ne stane u int: '99999999999999999'
+
 Unesite k: 
 Datoteka: brojevi.txt
 Ucitani brojevi (8): 7 12 5 18 21 9 14 30 
@@ -11687,19 +14443,23 @@ Greska: Datoteka 'ne_postoji.txt' ne postoji ili se ne moze otvoriti!
 
 Datoteka: D06_brojevi_los.txt
 Greska: Datoteka 'D06_brojevi_los.txt' sadrzi znak koji nije broj: 'abc'
+
+Datoteka: D06_brojevi_prevelik.txt
+Greska: Datoteka 'D06_brojevi_prevelik.txt' sadrzi broj koji ne stane u int: '99999999999999999'
 ```
 
 **Na što paziti (česte greške na kolokviju)**
 
-- Čitanje s `dat >> broj` (int) i ignoriranje stanja toka: petlja tiho stane na prvom ne-broju i program "uspije" s pola podataka. Rješenje čita tokene kao string i validira ih.
-- Provjera samo `isdigit` bez predznaka bi odbila `-5`; provjera s `isdigit(char)` bez casta na `unsigned char` je nedefinirano ponašanje za znakove izvan ASCII-ja.
-- Zaboraviti provjeriti `it == end()` prije `*it` – dereferenciranje `end()` je UB; rješenje uvijek prvo provjerava rezultat `find_if`.
-- `x % k` uz `k == 0` ruši program (dijeljenje s nulom) – rješenje baca `invalid_argument` prije poziva `find_if`.
+- Citanje s `dat >> broj` (int) i ignoriranje stanja toka: petlja tiho stane na prvom ne-broju i program "uspije" s pola podataka. Rjesenje cita tokene kao string i validira ih.
+- Token koji prodje validaciju (samo znamenke) ali ne stane u int: `stoi` baca `std::out_of_range` ciji je `what()` samo "stoi", pa bi korisnik vidio neinformativno 'Greska: stoi'. Rjesenje hvata `out_of_range` i baca `invalid_argument` s imenom datoteke i tokena.
+- Provjera samo `isdigit` bez predznaka bi odbila `-5`; provjera s `isdigit(char)` bez casta na `unsigned char` je nedefinirano ponasanje za znakove izvan ASCII-ja.
+- Zaboraviti provjeriti `it == end()` prije `*it` - dereferenciranje `end()` je UB; rjesenje uvijek prvo provjerava rezultat `find_if`.
+- `x % k` uz `k == 0` rusi program (dijeljenje s nulom) - rjesenje baca `invalid_argument` prije poziva `find_if`.
 - Lambda bez zahvata `[k]` ne kompajlira; hvatanje po vrijednosti je ispravno jer se `k` ne mijenja.
 
 **Napomene uz tekst zadatka**
 
-Zadatak ne kaže odakle dolazi k – odabrano je da ga unosi korisnik (cin), uz provjeru neispravnog unosa. Nije zadan format datoteke; pretpostavljeni su cijeli brojevi odvojeni razmacima/redovima (kao u brojevi.txt), a decimalni broj poput 3.5 tretira se kao neispravan. Dodana je provjera k = 0 koja nije u zadatku, ali sprječava rušenje.
+Zadatak ne kaze odakle dolazi k - odabrano je da ga unosi korisnik (cin), uz provjeru neispravnog unosa. Nije zadan format datoteke; pretpostavljeni su cijeli brojevi odvojeni razmacima/redovima (kao u brojevi.txt), a decimalni broj poput 3.5 tretira se kao neispravan. Dodana je provjera k = 0 koja nije u zadatku, ali sprjecava rusenje. Broj koji ne stane u int tretira se kao neispravan podatak (ista vrsta iznimke kao za ne-broj), a ne kao tiho odbacen ili skracen. Teoretski slucaj INT_MIN % -1 (prekoracenje) namjerno nije posebno obradjen - reviewer ga je oznacio kao zanemariv, a poseban slucaj bi samo zakomplicirao ispitno rjesenje.
 
 ---
 
@@ -11866,9 +14626,10 @@ Pametni pokazivači (`std::unique_ptr`), kombinacija datoteka i STL algoritama.
 
 <a id="o01"></a>
 
-### O01 · Document (unique_ptr)  <span class="badge d0">? </span>
+### O01 · Document (unique_ptr)  <span class="badge d1">★ lako</span>
 
-**Zadatak** (Ostale teme, 1.) · **Težina:** ? 
+**Zadatak** (Ostale teme, 1.) · **Težina:** ★☆☆ lako
+ — Jedna mala klasa s konstruktorom i jednom const metodom; jedini novi pojam je std::unique_ptr u vektoru i potreba za std::move jer se unique_ptr ne može kopirati.
 
 <blockquote markdown="1">
 
@@ -11881,12 +14642,18 @@ U main funkciji napravite vektor dinamički stvorenih objekata, te ih iteracijom
 
 </blockquote>
 
+**Ključni pojmovi:** std::unique_ptr, std::make_unique, vektor pametnih pokazivača, std::move (zabrana kopiranja), RAII / automatsko oslobađanje, const metoda
+
+**Ideja rješenja**
+
+Klasa `Document` čuva `string sadrzaj`, ima `explicit` konstruktor koji prima `const string&` i `void print() const` koji ispisuje sadržaj. U `main`-u se deklarira `vector<unique_ptr<Document>>` — svaki `unique_ptr` je **jedini vlasnik** svog objekta na heapu. Objekti se stvaraju s `make_unique<Document>("...")` (nema golog `new`) i dodaju s `push_back`; privremeni `unique_ptr` se implicitno premješta. Dodatno je prikazan slučaj kad `unique_ptr` već postoji u lokalnoj varijabli `d`: tada u vektor ide `std::move(d)`, jer se `unique_ptr` ne može kopirati, a nakon toga `d` je `nullptr`. Iteracija ide preko `for (const auto& dok : dokumenti) dok->print();` — referenca, ne kopija. Na kraju `main`-a vektor uništava svoje `unique_ptr`-ove, a svaki od njih automatski poziva `delete` — u kodu nema ni `new` ni `delete`, što je i poanta zadatka.
+
 **Rješenje** — datoteka `07_Ostale_teme/O01_unique_ptr_document.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak O01 - Document (unique_ptr)   (Ostale teme, zadatak 1)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::unique_ptr, std::make_unique, vector pametnih pokazivaca,
 //          std::move (unique_ptr se ne moze kopirati), RAII / automatsko
 //          oslobadjanje memorije, const metoda
@@ -11944,13 +14711,36 @@ int main() {
 }
 ```
 
+**Ispis programa**
+
+```text
+Broj dokumenata: 4
+Dokument: Ugovor o radu
+Dokument: Zapisnik sa sastanka
+Dokument: Izvjestaj za rujan
+Dokument: Ponuda br. 17
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- Pisanje `for (auto dok : dokumenti)` — to pokušava KOPIRATI `unique_ptr` i ne prevodi se; treba `const auto&`.
+- `push_back(d)` s postojećim `unique_ptr d` ne prolazi; potrebno je `push_back(std::move(d))`.
+- Neqvalificirani `move(d)` uz `using namespace std` clang (od v15) prijavljuje kao grešku uz `-Werror`; zato je u rješenju eksplicitno `std::move`.
+- Ručno pozivanje `delete` nad `unique_ptr`-om ili nad `dok.get()` — dvostruko oslobađanje; `unique_ptr` to radi sam.
+- Zaboravljen `const` na `print()` — metoda koja ništa ne mijenja treba biti `const`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak ne zadaje main niti sadržaj dokumenata, pa su odabrana četiri proizvoljna dokumenta (tri preko make_unique izravno u push_back, jedan preko lokalne varijable + std::move radi demonstracije). Ispravljen jedini nedostatak postojeće datoteke: `move(d)` -> `std::move(d)` (clang -Wunqualified-std-cast-call uz -Werror).
+
 ---
 
 <a id="o02"></a>
 
-### O02 · Cijene proizvoda (copy_if, max_element)  <span class="badge d0">? </span>
+### O02 · Cijene proizvoda (copy_if, max_element)  <span class="badge d2">★★ srednje</span>
 
-**Zadatak** (Ostale teme, 2.) · **Težina:** ? 
+**Zadatak** (Ostale teme, 2.) · **Težina:** ★★☆ srednje
+ — Kombinacija rada s datotekama (ifstream/ofstream), tri STL algoritma s iteratorima toka (copy s istream_iterator, copy_if s back_inserter, max_element) te iznimke std::runtime_error uz unos korisnika i rubni slučaj praznog vektora.
 
 <blockquote markdown="1">
 
@@ -11972,12 +14762,18 @@ Ispisati na ekran: ukupan broj proizvoda, broj filtriranih i najvišu cijenu (ko
 
 </blockquote>
 
+**Ključni pojmovi:** std::copy + istream_iterator, std::copy_if + back_inserter, std::max_element, ostream_iterator za zapis u datoteku, std::runtime_error, ifstream / ofstream
+
+**Ideja rješenja**
+
+Funkcija `ucitajCijene(const string&)` otvara `ifstream`; ako `!in`, baca `runtime_error` s porukom. Cijene se učitavaju jednim pozivom `copy(istream_iterator<double>(in), istream_iterator<double>(), back_inserter(cijene))` — prazan `istream_iterator` označava kraj toka, a `back_inserter` radi `push_back` u prazan vektor. U `main`-u se prvo namjerno pokuša otvoriti `nepostojeca.txt` i iznimka se uhvati i ispiše (demonstracija), a zatim se učita `cijene.txt`. Korisnik unosi prag `t` (neispravan unos također baca `runtime_error`). Filtriranje: `copy_if(cijene.begin(), cijene.end(), back_inserter(skuplji), [t](double c){ return c > t; })` — lambda hvata `t` po vrijednosti. Rezultat se zapisuje u `skuplji.txt` s `copy(..., ostream_iterator<double>(out, "\n"))`, pa je opet jedna cijena po retku. `max_element` vraća **iterator**, pa se dereferencira `*max_element(...)`; prazan vektor je isključen ranije, jer bi tada vratio `end()`. Ispis je uz `fixed << setprecision(2)` da se 4.50 ne ispiše kao 4.5.
+
 **Rješenje** — datoteka `07_Ostale_teme/O02_cijene_copy_if.cpp`
 
 ```cpp
 // ============================================================
 // Zadatak O02 - Cijene proizvoda (copy_if, max_element)   (Ostale teme, zadatak 2)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: ifstream/ofstream, std::copy s istream_iterator i ostream_iterator,
 //          std::copy_if + back_inserter, lambda, std::max_element,
 //          std::runtime_error, fixed/setprecision
@@ -12067,6 +14863,33 @@ int main() {
     return 0;
 }
 ```
+
+**Ispis programa** (ulaz: `2\n`)
+
+```text
+Greska: Ne mogu otvoriti datoteku 'nepostojeca.txt'!
+Unesite prag cijene t: Prag t = 2.00
+Ukupan broj proizvoda: 7
+Broj proizvoda skupljih od 2.00: 4 (spremljeno u skuplji.txt)
+Najvisa cijena: 7.25
+--- skuplji.txt ---
+2.99
+4.50
+7.25
+3.10
+```
+
+**Na što paziti (česte greške na kolokviju)**
+
+- `copy_if` u prazan vektor preko `skuplji.begin()` umjesto `back_inserter(skuplji)` — piše u nepostojeće elemente (UB); rješenje koristi `back_inserter`.
+- Zaboraviti da `max_element` vraća iterator, a ne vrijednost — potrebna je zvjezdica; i nikad ga ne dereferencirati nad praznim vektorom (provjera `cijene.empty()`).
+- Provjera otvaranja datoteke tek nakon čitanja ili uopće ne — `if (!in) throw runtime_error(...)` odmah nakon otvaranja.
+- Lambda bez hvatanja praga (`[](double c){ return c > t; }`) se ne prevodi; treba `[t]`.
+- Ispis bez `fixed/setprecision(2)` daje 4.5 i 0.99 pomiješano; postavljen je i na `cout` i na `ofstream`.
+
+**Napomene uz tekst zadatka**
+
+Zadatak kaže 'proizvodi' ali datoteka sadrži samo cijene (jedan double po retku), pa je vektor `vector<double>`. Ime izlazne datoteke `skuplji.txt` zadržano doslovno prema zadatku i uputi voditelja (a ne O02_skuplji.txt). Prag se čita s cin, ali se za determinističan ispis odmah i ispisuje ('Prag t = ...'). Za filtriranje je uzeto strogo `> t` kako piše u zadatku.
 
 ---
 

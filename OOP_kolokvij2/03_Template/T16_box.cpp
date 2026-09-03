@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T16 - Box   (Template, zadatak 16)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template klasa, set/get metode, const metoda,
 //          prijenos po const referenci, T() kao zadana vrijednost,
 //          instanciranje templata (int, double, string)

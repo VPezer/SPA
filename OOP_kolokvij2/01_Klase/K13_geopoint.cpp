@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K13 - GeoPoint   (Klase, zadatak 13)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: klasa, konstruktor s validacijom (invalid_argument),
 //          predznacena geografska duzina, operatori ==, <, >,
 //          binarni operator- koji vraca double, const metode

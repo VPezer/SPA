@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S06a - Proizvodi iz datoteke (filtriranje po cijeni)   (STL, zadatak 6a)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: struct s operator>> i operator<<, istream_iterator, ostream_iterator,
 //          back_inserter, std::copy, std::copy_if, lambda s hvatanjem varijable,
 //          ifstream/ofstream, std::runtime_error

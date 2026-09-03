@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T08 - Matrix<T> (at, transpose, operator<<)   (Template, zadatak 8)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa, std::vector<T> kao spremnik (r*c elemenata,
 //          "row-major" indeksiranje i*c+j), at() s provjerom granica
 //          (std::out_of_range) u const i non-const verziji, operator+

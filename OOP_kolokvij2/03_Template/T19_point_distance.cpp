@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T19 - Point (udaljenost od ishodista)   (Template, zadatak 19)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template klasa, const metoda, sqrt iz <cmath>,
 //          bacanje iznimke s porukom (std::runtime_error),
 //          try/catch u main-u

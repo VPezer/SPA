@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K17 - StudentManager   (Klase, zadatak 17)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: klasa koja upravlja vectorom zapisa, struct kao zapis,
 //          vector<double> u zapisu, find_if + lambda, erase preko
 //          iteratora, iznimke (invalid_argument), const metode

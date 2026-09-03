@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A05 - Storage / CloudStorage / LocalStorage   (Apstraktne klase i interface, zadatak 5)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, virtualne metode s podrazumijevanom implementacijom, std::map, iznimke, operator<< preko virtualnog print()
 // ------------------------------------------------------------
 // Apstraktna klasa Storage predstavlja spremnik podataka (kljuc -> sadrzaj)

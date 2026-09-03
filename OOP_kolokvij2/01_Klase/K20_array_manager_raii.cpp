@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K20 - ArrayManager (RAII, int*)   (Klase, zadatak 20)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: RAII, new[]/delete[], pravilo tri (destruktor, kopirajuci
 //          konstruktor, operator=), duboka kopija, samododjela, doseg (scope)
 // ------------------------------------------------------------

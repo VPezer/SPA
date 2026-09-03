@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K18 - Employee / FullTimeEmployee / PartTimeEmployee   (Klase, zadatak 18)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: nasljedjivanje, apstraktna klasa (cisto virtualna funkcija),
 //          polimorfizam preko vector<Employee*>, virtualni destruktor,
 //          override, poziv metode bazne klase iz izvedene, iznimke

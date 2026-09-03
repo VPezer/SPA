@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K21 - Rectangle / Manager (staticka metoda)   (Klase, zadatak 21)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: staticka metoda, vector pokazivaca (bez vlasnistva),
 //          const referenca kao parametar, delegiranje, zadani main bez izmjena
 // ------------------------------------------------------------

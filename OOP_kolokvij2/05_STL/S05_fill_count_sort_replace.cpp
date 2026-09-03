@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S05 - fill, count_if, sort, replace_if   (STL, zadatak 5)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::fill, std::count_if, std::sort s komparatorom
 //          (std::greater<int>), std::replace_if, lambda izrazi, ostream_iterator
 // ------------------------------------------------------------

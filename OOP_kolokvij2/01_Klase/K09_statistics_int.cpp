@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K09 - StatisticsInt   (Klase, zadatak 9)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: klasa, const metode, iznimke (logic_error), std::vector,
 //          std::min_element / std::max_element, std::accumulate, std::sort,
 //          medijan (paran/neparan broj elemenata), citanje iz datoteke (ifstream)

@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S02 - Rijeci iz datoteke (copy, remove_if, transform)   (STL, zadatak 2)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: istream_iterator + std::copy, erase-remove idiom (std::remove_if),
 //          std::transform (ugnijezdeni), ostream_iterator, tolower, runtime_error
 // ------------------------------------------------------------

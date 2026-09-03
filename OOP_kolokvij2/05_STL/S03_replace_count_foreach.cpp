@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S03 - replace_if, count_if, for_each   (STL, zadatak 3)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::replace_if, std::count_if, std::for_each, lambda izrazi,
 //          hvatanje varijable u lambdi ([granica]), difference_type
 // ------------------------------------------------------------

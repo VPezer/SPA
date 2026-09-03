@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S18 - sort, transform, accumulate   (STL, zadatak 18)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::sort, std::transform na mjestu, std::accumulate,
 //          lambda koja hvata k, ne-const referenca, ostream_iterator
 // ------------------------------------------------------------

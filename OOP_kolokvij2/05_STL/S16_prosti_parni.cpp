@@ -33,9 +33,11 @@ vector<int> ucitajIzDatoteke(const string& ime) {
 }
 
 // Pomocni predikat: je li n prost? (0, 1 i negativni brojevi nisu prosti)
+//    Uvjet d <= n / d umjesto d * d <= n: za proste blizu INT_MAX (npr. 2147483647)
+//    bi d * d = 46341 * 46341 premasio int (nedefinirano ponasanje).
 bool jeProst(int n) {
     if (n < 2) return false;
-    for (int d = 2; d * d <= n; ++d)
+    for (int d = 2; d <= n / d; ++d)
         if (n % d == 0) return false;
     return true;
 }

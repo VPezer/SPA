@@ -74,7 +74,7 @@ int main() {
     catch (const invalid_argument& e) {   // nas nevazeci unos
         cout << "Greska u unosu: " << e.what() << endl;
     }
-    catch (const exception& e) {          // ostalo: out_of_range iz stoi, runtime_error...
+    catch (const exception& e) {          // ostalo, npr. runtime_error (kraj ulaza bez 0)
         // bazna klasa mora doci NAKON izvedene, inace bi "progutala" sve iznimke
         cout << "Greska: " << e.what() << endl;
     }

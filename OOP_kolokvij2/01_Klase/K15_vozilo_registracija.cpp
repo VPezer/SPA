@@ -3,7 +3,8 @@
 // Tezina: **  (srednje)
 // Pojmovi: operatori usporedbe (<, >, <=, >=, ==, !=) kao friend funkcije,
 //          parsiranje stringa (find, substr, stoi), validacija u konstruktoru
-//          + iznimka, std::min_element / std::max_element, operator<<
+//          + iznimka (i out_of_range iz stoi -> invalid_argument),
+//          std::min_element / std::max_element, operator<<
 // ------------------------------------------------------------
 // Klasa Vozilo ima marku, model i registraciju oblika "ST-broj-znak".
 // Vozilo je "starije" ako mu je znak leksikografski ispred znaka drugog
@@ -42,7 +43,14 @@ private:
             if (!isdigit(static_cast<unsigned char>(c)))
                 throw invalid_argument("Neispravna registracija: " + reg);
 
-        broj = stoi(brojStr);
+        // stoi baca out_of_range ako broj ne stane u int (npr. "99999999999");
+        // pretvaramo ga u invalid_argument da konstruktor UVIJEK baca istu
+        // vrstu iznimke i da je pozivatelj moze uhvatiti jednim catch-om.
+        try {
+            broj = stoi(brojStr);
+        } catch (const out_of_range&) {
+            throw invalid_argument("Neispravna registracija (prevelik broj): " + reg);
+        }
         znak = reg.substr(p2 + 1);
     }
 
@@ -116,6 +124,14 @@ int main() {
     try {
         Vozilo lose("Fiat", "Punto", "ZG-123-A");
         cout << "Stvoreno: " << lose << endl;
+    } catch (const invalid_argument& e) {
+        cout << "Greska: " << e.what() << endl;
+    }
+
+    // broj koji ne stane u int -> takodjer invalid_argument (a ne out_of_range)
+    try {
+        Vozilo prevelik("Fiat", "Tipo", "ST-99999999999-A");
+        cout << "Stvoreno: " << prevelik << endl;
     } catch (const invalid_argument& e) {
         cout << "Greska: " << e.what() << endl;
     }

@@ -64,7 +64,9 @@ public:
         const size_t n = kopija.size();
         if (n % 2 == 1)
             return kopija[n / 2];                          // neparan broj: srednji element
-        return (kopija[n / 2 - 1] + kopija[n / 2]) / 2.0;  // paran broj: prosjek dva srednja
+        // Paran broj: prosjek dva srednja. Prvi element pretvaramo u double PRIJE
+        // zbrajanja, inace se dva int-a zbroje kao int i mogu prelijati.
+        return (static_cast<double>(kopija[n / 2 - 1]) + kopija[n / 2]) / 2.0;
     }
 };
 
@@ -86,13 +88,20 @@ int main() {
     for (int b : brojevi) cout << ' ' << b;
     cout << endl;
 
-    // Statistike ucitanog skupa (try za slucaj da je datoteka prazna)
+    // Statistike ucitanog skupa (try za slucaj da je datoteka prazna).
+    // Rezultate prvo spremamo u varijable, a tek onda ispisujemo: kod
+    // cout << "min = " << s.min() tekst "min = " bi se ispisao PRIJE nego
+    // metoda stigne baciti iznimku, pa bi ispis bio pokvaren.
     try {
         StatisticsInt s(brojevi);
-        cout << "min    = " << s.min() << endl;      // 3
-        cout << "max    = " << s.max() << endl;      // 21
-        cout << "mean   = " << s.mean() << endl;     // 9.6
-        cout << "median = " << s.median() << endl;   // 8.5
+        const int    najmanji = s.min();
+        const int    najveci  = s.max();
+        const double sredina  = s.mean();
+        const double medijan  = s.median();
+        cout << "min    = " << najmanji << endl;   // 3
+        cout << "max    = " << najveci  << endl;   // 21
+        cout << "mean   = " << sredina  << endl;   // 9.6
+        cout << "median = " << medijan  << endl;   // 8.5
     } catch (const logic_error& e) {
         cout << "Greska: " << e.what() << endl;
     }

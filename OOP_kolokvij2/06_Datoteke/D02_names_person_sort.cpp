@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak D02 - names.txt: Person, sortiranje po prezimenu   (Datoteke, zadatak 2)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: klasa Person, operator>> i operator<< (friend), istream_iterator/ostream_iterator, std::copy, std::sort s lambdom
 // ------------------------------------------------------------
 // Datoteka names.txt sadrzi u svakom retku ime i prezime. Ucitati osobe u

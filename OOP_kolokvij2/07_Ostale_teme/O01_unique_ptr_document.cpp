@@ -43,7 +43,7 @@ int main() {
     // unique_ptr se NE moze kopirati (samo jedan vlasnik), pa se u vector
     // prebacuje sa std::move - nakon toga je 'd' prazan (nullptr)
     unique_ptr<Document> d = make_unique<Document>("Ponuda br. 17");
-    dokumenti.push_back(move(d));
+    dokumenti.push_back(std::move(d));
 
     cout << "Broj dokumenata: " << dokumenti.size() << endl;
 

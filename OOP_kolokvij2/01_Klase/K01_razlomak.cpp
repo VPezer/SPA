@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K01 - Razlomak (operator+, operator<<)   (Klase, zadatak 1)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: klasa, konstruktor s parametrima, operator+ (funkcija clan),
 //          operator<< (globalna friend funkcija), skracivanje razlomka
 //          (Euklidov algoritam), iznimka

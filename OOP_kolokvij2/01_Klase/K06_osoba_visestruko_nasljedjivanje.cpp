@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K06 - Osoba / Zaposlenik / Student (visestruko nasljedjivanje)   (Klase, zadatak 6)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: nasljedjivanje, virtualne funkcije + override, virtualni destruktor,
 //          virtualno nasljedjivanje (priprema za dijamant), polimorfizam
 //          preko reference/pokazivaca na baznu klasu, friend operator<<

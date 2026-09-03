@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A08 - Device / Laptop / Desktop   (Apstraktne klase i interface, zadatak 8)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualne metode, operator<< preko virtualne print(ostream&), polimorfizam, iznimke, virtualni destruktor
 // ------------------------------------------------------------
 // Apstraktna klasa Device ima metode power() (potrosnja u W) i print().

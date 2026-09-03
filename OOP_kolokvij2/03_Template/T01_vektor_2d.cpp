@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T01 - Vektor (2D, skalarni produkt)   (Template, zadatak 1)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template klasa, preopterecenje operatora, visestruko
 //          preopterecenje istog operatora (*), friend funkcija,
 //          const metode

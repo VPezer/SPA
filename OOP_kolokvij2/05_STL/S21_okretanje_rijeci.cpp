@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S21 - Okretanje znakova svake rijeci   (STL, zadatak 21)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: std::reverse, istringstream (rastavljanje na rijeci),
 //          std::find / std::find_if na iteratorima stringa, getline
 // ------------------------------------------------------------

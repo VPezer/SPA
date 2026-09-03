@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S09a - Brojevi iz datoteke (istream_iterator, ostream_iterator)   (STL, zadatak 9a)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: istream_iterator, ostream_iterator, back_inserter, std::copy,
 //          erase-remove idiom (std::remove_if), std::transform, std::sort,
 //          ifstream/ofstream, std::runtime_error

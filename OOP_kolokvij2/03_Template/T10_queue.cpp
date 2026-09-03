@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T10 - Queue   (Template, zadatak 10)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa, jednostruko vezana lista (head/tail), pravilo trojke,
 //          iznimke (std::out_of_range), const metode, try/catch
 // ------------------------------------------------------------

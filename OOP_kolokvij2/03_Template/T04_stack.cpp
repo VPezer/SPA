@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T04 - Stack   (Template, zadatak 4)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa, std::vector kao spremnik, iznimke (std::out_of_range),
 //          const metode i const/ne-const preopterecenje, try/catch
 // ------------------------------------------------------------

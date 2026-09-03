@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T03 - Calculator (+, -, *, /)   (Template, zadatak 3)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa, generic metode, iznimke, try/catch, lijena instancijacija templata
 // ------------------------------------------------------------
 // Template klasa Calculator<T> s metodama add, subtract, multiply i divide

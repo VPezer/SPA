@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T02 - Calculator (mnozenje, dijeljenje)   (Template, zadatak 2)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa s dva tipa, std::common_type_t, iznimke, try/catch, const metode
 // ------------------------------------------------------------
 // Template klasa Calculator<T, U> cuva dva operanda (moguce razlicitih tipova)

@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak D04 - Complex (operatori, citanje iz datoteke)   (Datoteke, zadatak 4)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: preopterecenje operatora +, -, *, operator<< i operator>>,
 //          friend funkcija, ifstream, iznimke (runtime_error), vector
 // ------------------------------------------------------------

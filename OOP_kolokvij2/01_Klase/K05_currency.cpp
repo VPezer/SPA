@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K05 - Currency   (Klase, zadatak 5)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: klasa, preopterecenje operatora (clanske funkcije),
 //          iznimke (invalid_argument), const metode, friend operator<<
 // ------------------------------------------------------------

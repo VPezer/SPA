@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T06a - MatLista   (Template, zadatak 6a)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template klasa, std::vector kao spremnik, prosjek kao
 //          double, std::count_if + lambda, const metode, rubni
 //          slucaj prazne liste

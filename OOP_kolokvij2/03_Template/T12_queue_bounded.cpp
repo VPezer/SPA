@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T12 - Red s ogranicenom velicinom   (Template, zadatak 12)
-// Tezina: ***  (tesko)
+// Tezina: *** (tesko)
 // Pojmovi: template klasa, kruzni buffer (modulo indeksiranje), vlastite klase
 //          iznimaka (nasljedjivanje std::runtime_error), friend operator<<,
 //          explicit konstruktor, const metode

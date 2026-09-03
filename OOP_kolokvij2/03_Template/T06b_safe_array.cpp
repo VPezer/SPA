@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T06b - SafeArray<T, N>   (Template, zadatak 6b)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa s non-type parametrom (std::size_t N),
 //          iznimke (std::out_of_range), operator[] s const i non-const
 //          verzijom, begin()/end() za range-based for, static_assert

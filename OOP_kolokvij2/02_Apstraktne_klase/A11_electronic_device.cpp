@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A11 - ElectronicDevice / Laptop / Smartphone / Tablet   (Apstraktne klase i interface, zadatak 11)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualne metode, stanje objekta, privatni atribut u izvedenoj klasi, polimorfizam, vektor pokazivaca
 // ------------------------------------------------------------
 // Apstraktna klasa ElectronicDevice pamti je li uredjaj ukljucen i deklarira

@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A09 - Measurement (unique_ptr, sort)   (Apstraktne klase i interface, zadatak 9)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa (sucelje), friend operator<< preko virtualnog print(), unique_ptr, std::sort s lambdom, polimorfizam
 // ------------------------------------------------------------
 // Measurement je apstraktna baza s convertToBaseUnit() i print(ostream&).

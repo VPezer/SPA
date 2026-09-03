@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K02 - Fraction   (Klase, zadatak 2)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: klasa, konstruktor s parametrima, operator+ (funkcija clan),
 //          operator<< (globalna friend funkcija), metoda reduce(),
 //          std::gcd (C++17), iznimka

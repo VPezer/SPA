@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K07 - ZaposleniStudent (ukupni sati, vektor pokazivaca na baznu klasu)   (Klase, zadatak 7)
-// Tezina: ***  (tesko)
+// Tezina: *** (tesko)
 // Pojmovi: visestruko nasljedjivanje, dijamantno (virtualno) nasljedjivanje,
 //          konstruktor virtualne bazne klase, obavezno nadjacavanje kod
 //          visesmislenosti, vector<Osoba*> + polimorfizam, virtualni destruktor

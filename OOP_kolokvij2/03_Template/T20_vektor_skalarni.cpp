@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T20 - vektor (operator<<, operator*)   (Template, zadatak 20)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: template klasa, friend operator<< u template klasi,
 //          operator* kao skalarni produkt, zadani main, const metode
 // ------------------------------------------------------------

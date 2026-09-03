@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S17 - Prvi negativni (find_if, replace_if, iznimke)   (STL, zadatak 17)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: citanje datoteke uz iznimke, std::find_if, std::replace_if,
 //          vlastita klasa iznimke (nasljedjuje runtime_error), lambda predikat,
 //          ostream_iterator

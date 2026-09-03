@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A02 - Vehicle / Car / Truck (potrosnja goriva)   (Apstraktne klase i interface, zadatak 2)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualna metoda, polimorfizam, vector pokazivaca, virtualni destruktor
 // ------------------------------------------------------------
 // Apstraktna klasa Vehicle ima cisto virtualne metode fuel_consumption() i

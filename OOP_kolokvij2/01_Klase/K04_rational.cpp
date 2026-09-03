@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K04 - Rational   (Klase, zadatak 4)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: klasa, konstruktor, operatori + - / (funkcije clanovi),
 //          simplify(), toDouble() const, std::gcd (C++17),
 //          iznimka (nazivnik 0, dijeljenje s nulom)

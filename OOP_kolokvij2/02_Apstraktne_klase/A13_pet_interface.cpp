@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A13 - Pet / Dog / Cat (interface)   (Apstraktne klase i interface, zadatak 13)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: interface (sucelje), cisto virtualne funkcije, polimorfizam, niz pokazivaca na baznu klasu, virtualni destruktor
 // ------------------------------------------------------------
 // Interface Pet sadrzi samo cisto virtualne funkcije makeSound() i printInfo()

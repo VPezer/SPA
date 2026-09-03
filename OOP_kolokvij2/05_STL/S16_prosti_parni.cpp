@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S16 - Izbacivanje prostih, kopiranje parnih   (STL, zadatak 16)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: std::copy + istream_iterator/ostream_iterator, back_inserter,
 //          erase-remove idiom (remove_if), copy_if, predikat (lambda),
 //          citanje datoteke uz iznimku

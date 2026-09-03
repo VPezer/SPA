@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak D03 - Book (operator<<, citanje iz datoteke)   (Datoteke, zadatak 3)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: ifstream, getline, string::find/substr, preopterecenje operator<<,
 //          friend funkcija, iznimke (runtime_error), vector
 // ------------------------------------------------------------

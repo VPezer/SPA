@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak T05 - VectorOperations   (Template, zadatak 5)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: template klasa, staticke metode, std::vector, iznimke
 //          (std::invalid_argument), try/catch, const referenca
 // ------------------------------------------------------------

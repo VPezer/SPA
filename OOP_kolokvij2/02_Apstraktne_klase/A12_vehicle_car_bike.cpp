@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A12 - Vehicle / Car / Bike (interface)   (Apstraktne klase i interface, zadatak 12)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: interface (cisto apstraktna klasa), cisto virtualne metode, polimorfizam, niz pokazivaca, virtualni destruktor
 // ------------------------------------------------------------
 // Bazna klasa Vehicle je interface: nema podataka, samo cisto virtualne

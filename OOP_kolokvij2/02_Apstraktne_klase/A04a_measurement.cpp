@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A04a - Measurement / Temperature / Distance   (Apstraktne klase i interface, zadatak 4a)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualne metode, operator<< preko virtualnog print(), konverzija jedinica, unique_ptr, iznimke
 // ------------------------------------------------------------
 // Apstraktna klasa Measurement cuva vrijednost mjerenja i propisuje

@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K08 - TimeSpan   (Klase, zadatak 8)
-// Tezina: ***  (tesko)
+// Tezina: *** (tesko)
 // Pojmovi: klasa, parsiranje i validacija stringa, normalizacija,
 //          preopterecenje operatora (+, -, <, ==), friend operator<<,
 //          iznimke (invalid_argument), std::stoi / std::stoll, setw/setfill

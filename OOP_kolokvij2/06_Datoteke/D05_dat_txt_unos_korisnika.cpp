@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak D05 - dat.txt: umetanje rijeci koju unosi korisnik   (Datoteke, zadatak 5)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: ifstream/ofstream, iznimke (runtime_error), vector::insert, unos s cin, std::copy + ostream_iterator
 // ------------------------------------------------------------
 // Datoteka dat.txt sadrzi rijeci. Jedna funkcija ucitava rijeci u vektor

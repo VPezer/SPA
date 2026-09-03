@@ -1,8 +1,9 @@
 // ============================================================
 // Zadatak D06 - Brojevi iz datoteke (validacija, find_if)   (Datoteke, zadatak 6)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: ifstream, validacija ulaza (string token), stoi, iznimke
-//          (runtime_error, invalid_argument), std::find_if, lambda, vector
+//          (runtime_error, invalid_argument, out_of_range), std::find_if,
+//          lambda, vector
 // ------------------------------------------------------------
 // Program cita cijele brojeve iz datoteke u vector<int>. Ako datoteka ne
 // postoji ili sadrzi nesto sto nije broj, baca se iznimka. Zatim se pomocu
@@ -38,6 +39,7 @@ bool jeCijeliBroj(const string& s) {
 // Cita brojeve iz datoteke i vraca ih u vektoru.
 // - datoteka se ne moze otvoriti -> runtime_error
 // - token koji nije broj         -> invalid_argument
+// - broj koji ne stane u int     -> invalid_argument
 // Tokene citamo kao string (a ne odmah kao int) da mozemo tocno reci
 // koji je podatak neispravan; s "dat >> broj" samo bismo znali da je
 // stream presao u stanje greske.
@@ -52,7 +54,16 @@ vector<int> ucitajBrojeve(const string& imeDatoteke) {
         if (!jeCijeliBroj(token))
             throw invalid_argument("Datoteka '" + imeDatoteke +
                                    "' sadrzi znak koji nije broj: '" + token + "'");
-        brojevi.push_back(stoi(token));   // token je vec provjeren
+        try {
+            brojevi.push_back(stoi(token));   // token je vec provjeren, ali moze biti prevelik
+        }
+        catch (const out_of_range&) {
+            // stoi za prevelik broj baca out_of_range s porukom samo "stoi", koja
+            // korisniku nista ne govori - zato je zamjenjujemo iznimkom koja
+            // imenuje datoteku i neispravan podatak, kao i za ostale greske.
+            throw invalid_argument("Datoteka '" + imeDatoteke +
+                                   "' sadrzi broj koji ne stane u int: '" + token + "'");
+        }
     }
     return brojevi;                  // ifstream se zatvara u destruktoru
 }
@@ -96,11 +107,12 @@ int main() {
     }
     cout << endl;
 
-    // Sve tri situacije prolaze kroz isti try/catch: catch (const exception&)
+    // Sve situacije prolaze kroz isti try/catch: catch (const exception&)
     // hvata i runtime_error i invalid_argument jer obje nasljedjuju std::exception.
-    const string datoteke[] = { "brojevi.txt",          // ispravna datoteka
-                                "ne_postoji.txt",       // datoteka ne postoji
-                                "D06_brojevi_los.txt" };// sadrzi tekst umjesto broja
+    const string datoteke[] = { "brojevi.txt",              // ispravna datoteka
+                                "ne_postoji.txt",           // datoteka ne postoji
+                                "D06_brojevi_los.txt",      // sadrzi tekst umjesto broja
+                                "D06_brojevi_prevelik.txt" };// sadrzi broj izvan raspona int
     for (const string& ime : datoteke) {
         try {
             obradiDatoteku(ime, k);

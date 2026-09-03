@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak K03 - ComplexNumber   (Klase, zadatak 3)
-// Tezina: *  (lako)
+// Tezina: * (lako)
 // Pojmovi: klasa, konstruktor s podrazumijevanim vrijednostima,
 //          preopterecenje operatora, friend funkcija, const metode
 // ------------------------------------------------------------

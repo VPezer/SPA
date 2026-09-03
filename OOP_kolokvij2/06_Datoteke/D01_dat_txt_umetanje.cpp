@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak D01 - dat.txt: ucitavanje, umetanje u sredinu, spremanje   (Datoteke, zadatak 1)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: ifstream/ofstream, iznimke (runtime_error), vector::insert, iteratori
 // ------------------------------------------------------------
 // Datoteka dat.txt sadrzi stringove odvojene razmacima. Napisati funkciju

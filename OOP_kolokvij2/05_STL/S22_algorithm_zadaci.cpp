@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S22 - Zadaci s <algorithm> (a-e)   (STL, zadatak 22)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: std::transform, std::copy_if + back_inserter, std::find_if,
 //          erase-remove idiom (remove_if), std::for_each, lambda s hvatanjem
 // ------------------------------------------------------------

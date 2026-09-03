@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A03 - Appliance / WashingMachine / Refrigerator   (Apstraktne klase i interface, zadatak 3)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualne metode, polimorfizam, vektor pokazivaca, virtualni destruktor
 // ------------------------------------------------------------
 // Apstraktna klasa Appliance ima cisto virtualne metode powerUsage() i

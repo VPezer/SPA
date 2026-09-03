@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak S09b - Rijeci iz datoteke (interpunkcija, duplikati, sortiranje po duljini)   (STL, zadatak 9b)
-// Tezina: ***  (tesko)
+// Tezina: *** (tesko)
 // Pojmovi: istream_iterator, ostream_iterator, std::transform, erase-remove
 //          idiom (std::remove_if), std::sort + std::unique, sortiranje po
 //          vise kriterija (lambda), ispunct/tolower, std::runtime_error

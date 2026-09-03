@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak D07 - Brojanje rijeci u tekstu (posebna rijec)   (Datoteke, zadatak 7)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: ifstream, citanje rijeci s >>, normalizacija rijeci (tolower,
 //          isalnum), vlastita klasa iznimke, runtime_error, try/catch
 // ------------------------------------------------------------

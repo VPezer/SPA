@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A01 - Animal / Dog / Cat   (Apstraktne klase i interface, zadatak 1)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualna funkcija, polimorfizam, vektor pokazivaca, virtualni destruktor
 // ------------------------------------------------------------
 // Apstraktna klasa Animal ima cisto virtualne metode sound() i print().

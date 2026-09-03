@@ -1,6 +1,6 @@
 // ============================================================
 // Zadatak A10 - Vehicle / Car / Bicycle / Truck (getMaxSpeed)   (Apstraktne klase i interface, zadatak 10)
-// Tezina: **  (srednje)
+// Tezina: ** (srednje)
 // Pojmovi: apstraktna klasa, cisto virtualne metode, polimorfizam, unique_ptr, vector, override
 // ------------------------------------------------------------
 // Apstraktna bazna klasa Vehicle deklarira getMaxSpeed() i printInfo().

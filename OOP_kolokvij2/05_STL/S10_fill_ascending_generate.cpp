@@ -27,7 +27,7 @@ class Ascending {
     int value;   // vrijednost koju ce vratiti sljedeci poziv
     int step;    // korak izmedju dva uzastopna elementa
 public:
-    explicit Ascending(int start = 0, int step = 1) : value(start), step(step) {}
+    explicit Ascending(int start = 0, int increment = 1) : value(start), step(increment) {}
 
     // nije const jer mijenja stanje objekta
     int operator()() {

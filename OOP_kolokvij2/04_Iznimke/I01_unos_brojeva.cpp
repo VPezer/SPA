@@ -7,8 +7,9 @@
 // ------------------------------------------------------------
 // Funkcija trazi od korisnika unos brojeva kao stringova i sprema ih u
 // vektor. Dozvoljeni su samo pozitivni cijeli brojevi; unos zavrsava s 0.
-// Nevazeci unos (slovo, negativan broj, decimalni broj...) baca iznimku
-// koju main hvata, a zatim ispisuje vektor s dotad unesenim brojevima.
+// Nevazeci unos (slovo, negativan broj, decimalni broj, broj s vodecom
+// nulom...) baca iznimku koju main hvata, a zatim ispisuje vektor s dotad
+// unesenim brojevima.
 // ============================================================
 #include <iostream>
 #include <string>
@@ -17,22 +18,28 @@
 #include <cctype>     // isdigit
 using namespace std;
 
-// Pretvara uneseni string u nenegativan cijeli broj.
+// Pretvara uneseni string u nenegativan cijeli broj (0 je signal za kraj).
 // Baca std::invalid_argument ako string nije ispravan unos.
 int pretvoriUBroj(const string& s) {
-    // negativan broj prepoznajemo posebno da bismo dali jasniju poruku
-    if (s[0] == '-')
-        throw invalid_argument("negativni brojevi nisu dozvoljeni: " + s);
-
-    // dozvoljene su samo znamenke: tako otpadaju slova, decimalni brojevi,
-    // predznak '+', razmaci... (cast u unsigned char: isdigit nije definiran
-    // za negativne vrijednosti char-a, npr. za znakove izvan ASCII-ja)
-    for (char c : s)
-        if (!isdigit(static_cast<unsigned char>(c)))
+    // 1) oblik: eventualni vodeci '-' pa barem jedna znamenka i NISTA drugo;
+    //    tako otpadaju slova, decimalni brojevi, predznak '+', sam '-'...
+    //    (cast u unsigned char: isdigit nije definiran za negativne vrijednosti
+    //    char-a, npr. za znakove izvan ASCII-ja)
+    size_t pocetak = (s[0] == '-') ? 1 : 0;
+    if (pocetak == s.size())   // prazan string ili sam '-' - nema znamenki
+        throw invalid_argument("'" + s + "' nije pozitivan cijeli broj");
+    for (size_t i = pocetak; i < s.size(); ++i)
+        if (!isdigit(static_cast<unsigned char>(s[i])))
             throw invalid_argument("'" + s + "' nije pozitivan cijeli broj");
 
-    // stoi sam baca std::out_of_range ako broj ne stane u int; tu iznimku
-    // "prevodimo" u nasu s razumljivom porukom (poruka od stoi je samo "stoi")
+    // 2) sada znamo da je s cijeli broj - provjeravamo dodatna pravila zadatka
+    if (pocetak == 1)
+        throw invalid_argument("negativni brojevi nisu dozvoljeni: " + s);
+    if (s.size() > 1 && s[0] == '0')   // "007", "00": nula smije biti samo sama
+        throw invalid_argument("broj ne smije pocinjati nulom: " + s);
+
+    // 3) stoi sam baca std::out_of_range ako broj ne stane u int; tu iznimku
+    //    "prevodimo" u nasu s razumljivom porukom (poruka od stoi je samo "stoi")
     try {
         return stoi(s);
     }
